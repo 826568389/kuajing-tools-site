@@ -294,14 +294,30 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>UTM 能追踪每个渠道的效果。</p>
-  <h2>一、参数</h2>
+<p>UTM 参数用来追踪流量来源。这篇讲清楚：常用参数、怎么用、常见错误。</p>
+<h2>UTM 参数是什么</h2>
+  <p>UTM 参数是加在链接后面的标记，用来追踪流量来源。</p>
+  <h2>常用参数</h2>
   <table>
-    <tr><th>参数</th><th>作用</th></tr>
-    <tr><td>utm_source</td><td>来源</td></tr>
-    <tr><td>utm_medium</td><td>媒介</td></tr>
-    <tr><td>utm_campaign</td><td>活动</td></tr>
+    <tr><th>参数</th><th>说明</th></tr>
+    <tr><td>utm_source</td><td>来源（如 google）</td></tr>
+    <tr><td>utm_medium</td><td>媒介（如 cpc）</td></tr>
+    <tr><td>utm_campaign</td><td>活动名</td></tr>
   </table>
+  <h2>怎么用</h2>
+  <ol>
+    <li>给每个渠道加 UTM</li>
+    <li>在分析工具看来源</li>
+    <li>对比效果</li>
+  </ol>
+  <h2>常见错误</h2>
+  <ul>
+    <li>不加 UTM，不知道来源</li>
+    <li>参数命名不统一</li>
+  </ul>
+  <p>UTM 参数要「命名统一」——utm_source 统一用小写、统一用「google」不用「Google」。命名混乱，数据没法对比。</p>
+  <h2>详细说明</h2>
+  <p>UTM 参数：utm_source（来源）、utm_medium（媒介）、utm_campaign（活动名）。给每个渠道加 UTM，在分析工具看来源，对比效果。</p>
 
     </article>
     <aside class="article-aside">

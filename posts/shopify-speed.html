@@ -294,22 +294,39 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>加载速度每慢 1 秒，转化率下降明显。</p>
-  <h2>一、优化清单</h2>
+<p>加载速度每慢 1 秒，转化率下降明显。这篇讲清楚：优化清单、检测工具、优化目标。</p>
+<h2>速度为什么影响转化</h2>
+  <p>加载速度每慢 1 秒，转化率下降明显。移动端用户尤其没耐心，3 秒打不开就走了。</p>
+  <h2>优化清单</h2>
   <ol>
-    <li>压缩图片（WebP）</li>
+    <li>压缩图片（WebP 格式）</li>
     <li>减少插件</li>
     <li>开启 CDN</li>
-    <li>懒加载</li>
+    <li>懒加载图片</li>
     <li>精简主题</li>
   </ol>
-  <h2>二、检测工具</h2>
+  <h2>检测工具</h2>
   <table>
-    <tr><th>工具</th><th>作用</th></tr>
-    <tr><td>PageSpeed Insights</td><td>Google 官方</td></tr>
-    <tr><td>GTmetrix</td><td>详细报告</td></tr>
-    <tr><td>WebPageTest</td><td>多地点测试</td></tr>
+    <tr><th>工具</th><th>作用</th><th>地址</th></tr>
+    <tr><td>PageSpeed Insights</td><td>Google 官方评分</td><td>pagespeed.web.dev</td></tr>
+    <tr><td>GTmetrix</td><td>详细报告</td><td>gtmetrix.com</td></tr>
+    <tr><td>WebPageTest</td><td>多地点测试</td><td>webpagetest.org</td></tr>
   </table>
+  <h2>优化目标</h2>
+  <table>
+    <tr><th>指标</th><th>目标</th></tr>
+    <tr><td>LCP</td><td>< 2.5 秒</td></tr>
+    <tr><td>FID</td><td>< 100 毫秒</td></tr>
+    <tr><td>CLS</td><td>< 0.1</td></tr>
+  </table>
+  <h2>常见错误</h2>
+  <ul>
+    <li>图片没压缩，几 MB 一张</li>
+    <li>装太多插件</li>
+    <li>主题太复杂</li>
+  </ul>
+  <h2>详细说明</h2>
+  <p>速度优化：压缩图片（WebP）、减少插件、开启 CDN、懒加载、精简主题。目标：LCP < 2.5 秒、FID < 100 毫秒、CLS < 0.1。</p>
 
     </article>
     <aside class="article-aside">

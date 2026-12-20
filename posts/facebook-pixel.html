@@ -294,14 +294,32 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Pixel 是 FB 广告追踪的基础。</p>
-  <h2>一、事件</h2>
+<p>Pixel 是 Facebook 广告的「眼睛」。这篇讲清楚：怎么装、事件类型、常见错误。</p>
+<h2>Facebook Pixel 是什么</h2>
+  <p>Facebook Pixel 是装在你网站上的代码，用来追踪用户行为，帮广告优化。</p>
+  <h2>怎么装</h2>
+  <ol>
+    <li>在 Facebook 广告后台获取代码</li>
+    <li>加到网站 <head></li>
+    <li>设置事件（浏览、加购、购买）</li>
+    <li>验证</li>
+  </ol>
+  <h2>事件类型</h2>
   <table>
     <tr><th>事件</th><th>触发</th></tr>
-    <tr><td>PageView</td><td>浏览</td></tr>
+    <tr><td>PageView</td><td>浏览页面</td></tr>
     <tr><td>AddToCart</td><td>加购</td></tr>
     <tr><td>Purchase</td><td>购买</td></tr>
   </table>
+  <h2>常见错误</h2>
+  <ul>
+    <li>不装 Pixel</li>
+    <li>事件设置不全</li>
+    <li>不验证</li>
+  </ul>
+  <h2>详细说明</h2>
+  <p>Facebook Pixel 要装对「事件」：PageView（浏览）、AddToCart（加购）、Purchase（购买）。装好后用「事件测试工具」验证。没有 Pixel，广告优化就是盲投。</p>
+  <p>另外，Pixel 要「验证」——用「事件测试工具」看有没有触发。</p>
 
     </article>
     <aside class="article-aside">

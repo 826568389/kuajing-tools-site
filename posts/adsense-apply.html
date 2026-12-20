@@ -294,20 +294,35 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>AdSense 是内容站最常见的变现方式。</p>
-  <h2>一、条件</h2>
-  <ul>
-    <li>原创内容</li>
-    <li>有流量</li>
-    <li>合规页面</li>
-  </ul>
-  <h2>二、审核</h2>
+<p>AdSense 申请被拒，多半是「内容不够」或「页面不全」。这篇讲清楚：申请条件、审核要点、被拒后怎么补救。</p>
+<h2>AdSense 是什么</h2>
+  <p>Google AdSense 是内容站最常见的广告变现方式：在你的网站上展示 Google 的广告，访客点击或展示，Google 给你分成。</p>
+  <p>门槛低、操作简单，适合刚起步的内容站。</p>
+  <h2>申请条件</h2>
   <table>
-    <tr><th>项</th><th>要求</th></tr>
-    <tr><td>内容</td><td>原创</td></tr>
-    <tr><td>导航</td><td>清晰</td></tr>
-    <tr><td>隐私政策</td><td>有</td></tr>
+    <tr><th>条件</th><th>要求</th><th>说明</th></tr>
+    <tr><td>内容</td><td>原创、有价值</td><td>不能是搬运或低质内容</td></tr>
+    <tr><td>页面</td><td>有隐私政策、联系方式</td><td>合规要求</td></tr>
+    <tr><td>流量</td><td>有一定的访问量</td><td>没有硬性门槛，但太少容易被拒</td></tr>
+    <tr><td>网站</td><td>能正常访问、结构清晰</td><td>导航、页面完整</td></tr>
   </table>
+  <h2>申请流程</h2>
+  <ol>
+    <li>用 Google 账号登录 adsense.google.com</li>
+    <li>填写站点地址 kuajingtools.top</li>
+    <li>选择收款国家/地区</li>
+    <li>提交申请，等待审核（几天到两周）</li>
+    <li>审核通过后，获取 ca-pub-XXXX 发布商 ID</li>
+  </ol>
+  <h2>审核不通过怎么办</h2>
+  <ul>
+    <li>检查内容是否原创、是否有价值</li>
+    <li>补全隐私政策、关于我们、联系方式页面</li>
+    <li>确保网站能正常访问、加载速度正常</li>
+    <li>重新提交申请</li>
+  </ul>
+  <h2>通过后怎么接入</h2>
+  <p>把发布商 ID 填到 .intermediate/monetization.py 的 ADSENSE_CLIENT，并把 ADSENSE_ENABLED 改成 True，然后重建页面即可。广告位已预留在文章正文、文章底部、首页和列表页。</p>
 
     </article>
     <aside class="article-aside">
