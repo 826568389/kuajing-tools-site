@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>静态站建站指南：GitHub Pages + 自定义域名，零成本上线</title>
+<meta name="description" content="从零搭建静态内容站的完整步骤。">
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#1a1a1a;line-height:1.8;}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 24px 80px;}
+  h1{font-size:28px;line-height:1.35;margin:0 0 8px;}
+  .meta{color:#666;font-size:13px;margin-bottom:28px;}
+  h2{font-size:20px;margin:32px 0 12px;}
+  h3{font-size:17px;margin:24px 0 8px;}
+  p{font-size:16px;}
+  ul,ol{font-size:16px;}
+  table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;}
+  th,td{border:1px solid #e5e5e5;padding:8px 10px;text-align:left;}
+  th{background:#fafafa;}
+  a{color:#2563eb;}
+  .back{display:inline-block;margin-bottom:24px;font-size:14px;color:#666;text-decoration:none;}
+  .note{color:#666;font-size:13px;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/">← 返回首页</a>
+  <h1>静态站建站指南：GitHub Pages + 自定义域名，零成本上线</h1>
+  <div class="meta">2026-12-20 · 跨境工具测评 · 约 6 分钟阅读</div>
+  <p>静态站是内容站的最低成本方案，本文记录完整流程。</p>
+  <h2>一、步骤</h2>
+  <ol>
+    <li>注册域名（阿里云万网，.top 约 14 元/年）。</li>
+    <li>建 GitHub 仓库，推送 HTML 文件。</li>
+    <li>仓库 Settings → Pages → 选 main 分支。</li>
+    <li>在域名控制台添加 4 条 A 记录指向 GitHub Pages IP。</li>
+    <li>Pages 设置里填自定义域名，等证书签发后勾选 Enforce HTTPS。</li>
+  </ol>
+  <h2>二、注意</h2>
+  <ul>
+    <li>A 记录是 185.199.108/109/110/111.153 四条。</li>
+    <li>CNAME 文件要带换行符。</li>
+    <li>证书签发通常 10 分钟到几小时。</li>
+  </ul>
+  <p class="note">注：本文由数字人内容系统生成并人工抽检，用于验证「算力无限 + 内容矩阵」的可行性。</p>
+</div>
+</body>
+</html>
