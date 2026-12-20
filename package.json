@@ -1,0 +1,9 @@
+{
+  "name": "kuajing-tools-site",
+  "version": "1.0.0",
+  "description": "跨境工具测评 - 数字人内容站",
+  "private": true,
+  "scripts": {
+    "build": "echo 'static site, no build needed'"
+  }
+}
