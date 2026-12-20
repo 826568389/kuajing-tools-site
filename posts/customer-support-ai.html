@@ -3,31 +3,179 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI 客服落地：从 FAQ 到工单自动分派</title>
+<title>AI 客服落地：从 FAQ 到工单自动分派 · 跨境工具志</title>
 <meta name="description" content="AI 客服的落地路径与效果评估。">
+<meta property="og:title" content="AI 客服落地：从 FAQ 到工单自动分派">
+<meta property="og:description" content="AI 客服的落地路径与效果评估。">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://kuajingtools.top/posts/customer-support-ai.html">
 <style>
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#1a1a1a;line-height:1.8;}
-  .wrap{max-width:760px;margin:0 auto;padding:40px 24px 80px;}
-  h1{font-size:28px;line-height:1.35;margin:0 0 8px;}
-  .meta{color:#666;font-size:13px;margin-bottom:28px;}
-  h2{font-size:20px;margin:32px 0 12px;}
-  h3{font-size:17px;margin:24px 0 8px;}
-  p{font-size:16px;}
-  ul,ol{font-size:16px;}
-  table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;}
-  th,td{border:1px solid #e5e5e5;padding:8px 10px;text-align:left;}
-  th{background:#fafafa;}
-  a{color:#2563eb;}
-  .back{display:inline-block;margin-bottom:24px;font-size:14px;color:#666;text-decoration:none;}
-  .note{color:#666;font-size:13px;margin-top:40px;}
+:root{
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-2:#f1f5f9; --bg:#ffffff; --bg-soft:#f8fafc;
+  --accent:#1d4ed8; --accent-2:#3b82f6; --accent-soft:#eff6ff;
+  --gold:#b45309; --radius:14px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;font-size:16px;
+}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.2px;}
+.brand:hover{text-decoration:none;}
+.brand .logo{
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
+}
+.brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
+.site-nav{display:flex;align-items:center;gap:6px;}
+.site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
+.site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
+.site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+
+/* hero */
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
+.hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
+.hero .stat span{font-size:13px;color:var(--muted);}
+
+/* section */
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-size:22px;margin:0;letter-spacing:-.2px;}
+.section-head .more{font-size:13.5px;color:var(--muted);}
+
+/* topic chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;}
+.chip{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);
+  padding:7px 14px;border-radius:999px;}
+.chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
+}
+.card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;margin-bottom:12px;align-self:flex-start;}
+.card h3{font-size:17px;line-height:1.45;margin:0 0 8px;font-weight:700;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--accent);text-decoration:none;}
+.card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+
+/* list (all articles) */
+.post-list{display:flex;flex-direction:column;}
+.post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);}
+.post-item .tag{flex:none;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;height:fit-content;margin-top:3px;}
+.post-item .body{min-width:0;}
+.post-item a.title{color:var(--ink);font-size:17px;font-weight:650;}
+.post-item a.title:hover{color:var(--accent);text-decoration:none;}
+.post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
+
+/* article */
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.breadcrumb a{color:var(--muted);}
+.breadcrumb a:hover{color:var(--accent);}
+.article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
+.article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
+  padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+.article-meta .pill{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px;}
+.article-body h2{font-size:23px;margin:38px 0 14px;letter-spacing:-.2px;line-height:1.4;}
+.article-body h3{font-size:18px;margin:26px 0 10px;}
+.article-body p{margin:0 0 16px;}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px;}
+.article-body li{margin:7px 0;}
+.article-body table{border-collapse:collapse;width:100%;margin:18px 0 22px;font-size:14.5px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+.article-body th{background:var(--bg-soft);font-weight:700;color:var(--ink-2);}
+.article-body tr:last-child td{border-bottom:none;}
+.article-body blockquote{margin:20px 0;padding:14px 18px;background:var(--bg-soft);border-left:3px solid var(--accent);
+  border-radius:0 8px 8px 0;color:var(--ink-2);}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;}
+
+/* cta */
+.cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.cta h3{margin:0 0 8px;font-size:18px;}
+.cta p{margin:0;color:var(--muted);font-size:14px;}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
+.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+.site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
+.site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .site-footer .cols{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:32px;}
+}
+@media(max-width:640px){
+  .grid{grid-template-columns:1fr;}
+  .site-nav{display:none;}
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:27px;}
+  .hero .stats{gap:22px;}
+  .article-head h1{font-size:26px;}
+  .site-footer .cols{grid-template-columns:1fr;}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="/">← 返回首页</a>
-  <h1>AI 客服落地：从 FAQ 到工单自动分派</h1>
-  <div class="meta">2026-12-20 · 跨境工具测评 · 约 6 分钟阅读</div>
-  <p>客服是人力成本大头，AI 可以接管大部分重复问题。</p>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><span class="logo">跨</span>跨境工具志<span class="en">KUATOOLS</span></a>
+    <nav class="site-nav">
+      <a href="/">首页</a>
+      <a href="/posts.html">全部文章</a>
+      <a href="/about.html">关于我们</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/posts.html">全部文章</a> / AI</div>
+  <div class="article-head">
+    <h1>AI 客服落地：从 FAQ 到工单自动分派</h1>
+    <div class="article-meta">
+      <span class="pill">AI</span>
+      <span>2026-12-20</span>
+      <span>约 6 分钟阅读</span>
+    </div>
+  </div>
+  <article class="article-body">
+<p>客服是人力成本大头，AI 可以接管大部分重复问题。</p>
   <h2>一、落地路径</h2>
   <ol>
     <li>整理高频 FAQ</li>
@@ -43,7 +191,38 @@
     <tr><td>响应时间</td><td>< 10 秒</td></tr>
     <tr><td>满意度</td><td>> 85%</td></tr>
   </table>
-  <p class="note">注：本文由数字人内容系统生成并人工抽检，用于验证「算力无限 + 内容矩阵」的可行性。</p>
-</div>
+  </article>
+  <div class="cta">
+    <h3>想第一时间看到新内容？</h3>
+    <p>本站持续更新跨境出海工具测评与增长方法，收藏书签 <strong>kuajingtools.top</strong>，或从「全部文章」按主题浏览。</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px;"><span class="logo">跨</span>跨境工具志</a>
+        <p class="about">跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="/posts.html">全部文章</a>
+        <a href="/posts.html?tag=跨境">跨境平台</a>
+        <a href="/posts.html?tag=独立站">独立站</a>
+        <a href="/posts.html?tag=SEO">SEO 增长</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="/about.html">关于我们</a>
+        <a href="/about.html#contact">联系我们</a>
+        <a href="/about.html#disclaimer">免责声明</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 跨境工具志 · kuajingtools.top</span>
+      <span>专注跨境出海工具与增长方法</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

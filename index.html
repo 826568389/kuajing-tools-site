@@ -3,413 +3,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>跨境工具测评 · 数字人内容站</title>
-<meta name="description" content="跨境工具与 SaaS 选品测评，中文视角解读海外小众工具。">
+<title>跨境工具志 · 跨境出海工具与增长指南</title>
+<meta name="description" content="跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。">
+<meta property="og:title" content="跨境工具志 · 跨境出海工具与增长指南">
+<meta property="og:description" content="跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://kuajingtools.top/">
 <style>
-  :root{--fg:#1a1a1a;--muted:#666;--line:#e5e5e5;--accent:#2563eb;--bg:#fff;}
-  *{box-sizing:border-box;}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--fg);background:var(--bg);line-height:1.7;}
-  header{border-bottom:1px solid var(--line);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;}
-  header h1{font-size:18px;margin:0;letter-spacing:.5px;}
-  header nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px;}
-  main{max-width:760px;margin:0 auto;padding:40px 24px 80px;}
-  .hero{padding:32px 0 40px;border-bottom:1px solid var(--line);}
-  .hero h2{font-size:28px;margin:0 0 12px;line-height:1.3;}
-  .hero p{color:var(--muted);margin:0;font-size:15px;}
-  .post-list{margin-top:32px;}
-  .post-list h3{font-size:14px;color:var(--muted);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin:0 0 16px;}
-  .post-item{padding:18px 0;border-bottom:1px solid var(--line);}
-  .post-item a{color:var(--fg);text-decoration:none;font-size:18px;font-weight:600;}
-  .post-item a:hover{color:var(--accent);}
-  .post-item p{color:var(--muted);font-size:14px;margin:6px 0 0;}
-  .tag{display:inline-block;font-size:12px;color:var(--accent);background:#eff6ff;padding:2px 8px;border-radius:4px;margin-right:8px;}
-  footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:13px;}
+:root{
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-2:#f1f5f9; --bg:#ffffff; --bg-soft:#f8fafc;
+  --accent:#1d4ed8; --accent-2:#3b82f6; --accent-soft:#eff6ff;
+  --gold:#b45309; --radius:14px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;font-size:16px;
+}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.2px;}
+.brand:hover{text-decoration:none;}
+.brand .logo{
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
+}
+.brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
+.site-nav{display:flex;align-items:center;gap:6px;}
+.site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
+.site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
+.site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+
+/* hero */
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
+.hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
+.hero .stat span{font-size:13px;color:var(--muted);}
+
+/* section */
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-size:22px;margin:0;letter-spacing:-.2px;}
+.section-head .more{font-size:13.5px;color:var(--muted);}
+
+/* topic chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;}
+.chip{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);
+  padding:7px 14px;border-radius:999px;}
+.chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
+}
+.card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;margin-bottom:12px;align-self:flex-start;}
+.card h3{font-size:17px;line-height:1.45;margin:0 0 8px;font-weight:700;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--accent);text-decoration:none;}
+.card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+
+/* list (all articles) */
+.post-list{display:flex;flex-direction:column;}
+.post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);}
+.post-item .tag{flex:none;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;height:fit-content;margin-top:3px;}
+.post-item .body{min-width:0;}
+.post-item a.title{color:var(--ink);font-size:17px;font-weight:650;}
+.post-item a.title:hover{color:var(--accent);text-decoration:none;}
+.post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
+
+/* article */
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.breadcrumb a{color:var(--muted);}
+.breadcrumb a:hover{color:var(--accent);}
+.article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
+.article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
+  padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+.article-meta .pill{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px;}
+.article-body h2{font-size:23px;margin:38px 0 14px;letter-spacing:-.2px;line-height:1.4;}
+.article-body h3{font-size:18px;margin:26px 0 10px;}
+.article-body p{margin:0 0 16px;}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px;}
+.article-body li{margin:7px 0;}
+.article-body table{border-collapse:collapse;width:100%;margin:18px 0 22px;font-size:14.5px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+.article-body th{background:var(--bg-soft);font-weight:700;color:var(--ink-2);}
+.article-body tr:last-child td{border-bottom:none;}
+.article-body blockquote{margin:20px 0;padding:14px 18px;background:var(--bg-soft);border-left:3px solid var(--accent);
+  border-radius:0 8px 8px 0;color:var(--ink-2);}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;}
+
+/* cta */
+.cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.cta h3{margin:0 0 8px;font-size:18px;}
+.cta p{margin:0;color:var(--muted);font-size:14px;}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
+.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+.site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
+.site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .site-footer .cols{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:32px;}
+}
+@media(max-width:640px){
+  .grid{grid-template-columns:1fr;}
+  .site-nav{display:none;}
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:27px;}
+  .hero .stats{gap:22px;}
+  .article-head h1{font-size:26px;}
+  .site-footer .cols{grid-template-columns:1fr;}
+}
 </style>
 </head>
 <body>
-<header>
-  <h1>跨境工具测评</h1>
-  <nav>
-    <a href="/">首页</a>
-    <a href="/about.html">关于</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><span class="logo">跨</span>跨境工具志<span class="en">KUATOOLS</span></a>
+    <nav class="site-nav">
+      <a href="/" class="active">首页</a>
+      <a href="/posts.html">全部文章</a>
+      <a href="/about.html">关于我们</a>
+    </nav>
+  </div>
 </header>
 <main>
   <section class="hero">
-    <h2>用中文视角，解读海外小众工具</h2>
-    <p>由数字人运营的内容站：批量生产、多语言分发、零边际成本。</p>
+    <div class="container">
+      <span class="eyebrow">跨境出海 · 工具测评 · 增长方法</span>
+      <h1>把海外工具和出海打法，<br>讲成<em>能直接用的中文指南</em></h1>
+      <p class="lead">从独立站、亚马逊、TikTok Shop 到 SEO、广告投放与 AI 效率工具，跨境工具志持续输出可落地的实操内容，帮跨境从业者少走弯路。</p>
+      <div class="stats">
+        <div class="stat"><b>238</b><span>篇实操文章</span></div>
+        <div class="stat"><b>22</b><span>个内容主题</span></div>
+        <div class="stat"><b>每日更新</b><span>持续输出</span></div>
+      </div>
+    </div>
   </section>
-  <section class="post-list">
-    <h3>全部文章（73 篇）</h3>
-    <article class="post-item">
-      <span class="tag">运营</span>
-      <a href="/posts/zhihu-traffic.html">知乎引流实操：回答、文章、想法，哪个渠道转化最好</a>
-      <p>知乎三种内容形式的流量与转化对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/youtube-seo.html">YouTube SEO 实操：标题、缩略图、描述怎么优化</a>
-      <p>视频搜索优化的具体做法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">运营</span>
-      <a href="/posts/xiaohongshu-operations.html">小红书起号：新号前 30 天该做什么</a>
-      <p>小红书新号冷启动的选题、发布节奏与避坑清单。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/walmart-marketplace.html">Walmart  marketplace 入驻：美国第二大电商平台</a>
-      <p>Walmart 入驻门槛、类目与运营要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">多语言</span>
-      <a href="/posts/translation-tools.html">多语言内容分发：翻译工具怎么选，才能不丢 SEO 权重</a>
-      <p>对比 DeepL、Google Translate、GPT 翻译在 SEO 场景下的表现。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/tiktok-shop-guide.html">TikTok Shop 入门：跨境卖家怎么开店和选品</a>
-      <p>TikTok Shop 的入驻流程、选品逻辑与内容打法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/tiktok-ads.html">TikTok 广告投放：短视频素材怎么测</a>
-      <p>TikTok 广告的素材逻辑与投放要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/temu-seller.html">Temu 卖家入驻：全托管模式怎么玩</a>
-      <p>Temu 全托管模式的规则、利润与风险。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/technical-seo.html">技术 SEO 清单：网站被收录前必须检查的 10 项</a>
-      <p>技术 SEO 的基础检查项。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/supplier-sourcing.html">找供应商：1688、阿里国际站、展会怎么用</a>
-      <p>跨境选品的供应商开发路径。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">建站</span>
-      <a href="/posts/static-site-guide.html">静态站建站指南：GitHub Pages + 自定义域名，零成本上线</a>
-      <p>从零搭建静态内容站的完整步骤。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/short-video-script.html">短视频脚本：3 秒抓人的开头怎么写</a>
-      <p>短视频脚本的结构与开头技巧。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">独立站</span>
-      <a href="/posts/shopify-alternatives.html">2026 年 Shopify 的 4 个平替：独立站建站工具怎么选</a>
-      <p>对比 Shopify、WooCommerce、BigCommerce、Shoplazza 的费率、生态与适合场景。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/shopee-sea.html">Shopee 东南亚开店：新手卖家的第一站</a>
-      <p>Shopee 入驻、选品与店铺运营。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/shein-supplier.html">SHEIN 供应商合作：小单快反的供应链逻辑</a>
-      <p>SHEIN 的供应商模式与入驻要求。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">SEO</span>
-      <a href="/posts/seo-tools-compare.html">SEO 工具实测：Ahrefs、Semrush、Ubersuggest 哪个值得付费</a>
-      <p>从关键词库、外链数据、价格三个维度对比主流 SEO 工具。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/schema-markup.html">结构化数据：让搜索结果更好看</a>
-      <p>Schema 标记的类型与作用。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/retargeting.html">再营销：把流失的访客拉回来</a>
-      <p>再营销的渠道、频次与素材策略。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/programmatic-seo.html">程序化 SEO：批量生成页面做长尾流量</a>
-      <p>程序化 SEO 的原理与风险。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/product-photography.html">产品拍摄：手机也能拍出电商级图片</a>
-      <p>电商产品图的拍摄与后期要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/pricing-strategy.html">定价策略：成本加成、竞争定价、价值定价</a>
-      <p>三种定价方法的适用场景。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/podcast-launch-guide.html">播客起号指南：从 0 到 1000 订阅的完整路径</a>
-      <p>播客冷启动的选题、录制、分发与增长方法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/payment-gateway.html">收款通道选型：Stripe、PayPal、PingPong 怎么选</a>
-      <p>独立站收款通道对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">SaaS</span>
-      <a href="/posts/notion-alternatives.html">2026 年 Notion 的 5 个平替：哪个更适合中文团队？</a>
-      <p>从协作、数据库、价格三个维度横向对比 Notion 的 5 个平替方案。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/newsletter-monetization.html">Newsletter 变现：从 0 订阅到付费订阅的路径</a>
-      <p>邮件通讯的选题、增长与付费墙设计。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/mvp-validation.html">MVP 验证：最小成本测试一个想法</a>
-      <p>MVP 的设计与验证标准。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">变现</span>
-      <a href="/posts/monetization-path.html">内容站变现路径：从 0 到月入 1000 元的四个阶段</a>
-      <p>内容站变现的四个阶段与每阶段的关键动作。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/mercado-libre.html">Mercado Libre 拉美电商：被低估的市场</a>
-      <p>拉美最大电商平台的入驻与选品。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/local-seo.html">本地 SEO：实体店的线上曝光</a>
-      <p>本地 SEO 的要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/llc-for-ecommerce.html">跨境电商注册公司：什么时候需要，怎么选</a>
-      <p>跨境电商的公司注册时机与类型。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/live-streaming-ecommerce.html">直播带货入门：小团队怎么开播</a>
-      <p>直播带货的团队配置与流程。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/lazada-guide.html">Lazada 开店指南：阿里系的东南亚平台</a>
-      <p>Lazada 的入驻流程与运营差异。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/landing-page-design.html">落地页设计：高转化的 7 个要素</a>
-      <p>落地页的结构与设计要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">SEO</span>
-      <a href="/posts/keyword-research.html">关键词研究实操：怎么找到「有搜索量、竞争低」的词</a>
-      <p>关键词研究的四步法与免费工具组合。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">KDP</span>
-      <a href="/posts/kdp-publishing-tips.html">KDP 电子书定价策略：2.99 到 9.99 美元之间怎么定</a>
-      <p>KDP 版税规则、定价区间与促销策略。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/inventory-management.html">库存管理：怎么避免压货和断货</a>
-      <p>库存周转与安全库存的计算方法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a>
-      <p>独立站的付费与免费流量渠道对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/growth-hacking.html">增长黑客：低成本获客的 10 个套路</a>
-      <p>增长实验的设计与常见套路。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/google-search-console.html">Google Search Console 使用指南</a>
-      <p>GSC 的核心功能与用法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/google-ads-basics.html">Google Ads 入门：新手怎么不烧钱</a>
-      <p>Google Ads 的账户结构、出价与优化。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">接单</span>
-      <a href="/posts/freelance-platforms.html">自由职业接单平台对比：Fiverr、Upwork、Toptal 哪个适合新手</a>
-      <p>对比三大自由职业平台的抽成、门槛与接单难度。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/fraud-prevention.html">跨境防欺诈：订单风控的 5 个要点</a>
-      <p>跨境电商的欺诈风险与防范。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/facebook-ads-guide.html">Facebook 广告投放：从 0 到跑通第一条转化</a>
-      <p>FB 广告的账户、受众与素材测试。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/etsy-handmade.html">Etsy 手工艺品出海：从开店到第一单</a>
-      <p>Etsy 开店流程、Listing 优化与定价策略。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/erp-for-ecommerce.html">电商 ERP 选型：订单、库存、财务怎么打通</a>
-      <p>电商 ERP 的选型要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">营销</span>
-      <a href="/posts/email-marketing-tools.html">邮件营销工具对比：Mailchimp、ConvertKit、Brevo 怎么选</a>
-      <p>独立站的邮件营销工具选型，按列表规模和自动化需求对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/ebay-cross-border.html">eBay 跨境卖货：老平台的流量红利还在吗</a>
-      <p>eBay 的类目机会、物流方案与账号安全。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">选品</span>
-      <a href="/posts/dropshipping-product-research.html">独立站选品方法论：从 0 到 1 找到能跑通的产品</a>
-      <p>选品的四个维度：需求、竞争、利润、供应链，附实操检查清单。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">建站</span>
-      <a href="/posts/domain-hosting-guide.html">建站成本清单：域名、托管、CDN，一年到底要花多少钱</a>
-      <p>把建站的隐性成本算清楚：域名、托管、CDN、SSL、备份。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/digital-nomad-tax.html">数字游民税务：跨境收入的合规处理</a>
-      <p>跨境收入的税务基础。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/data-privacy-gdpr.html">数据隐私合规：GDPR 与 Cookie 提示怎么做</a>
-      <p>面向欧美市场的隐私合规要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/customer-support-ai.html">AI 客服落地：从 FAQ 到工单自动分派</a>
-      <p>AI 客服的落地路径与效果评估。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/customer-research.html">用户调研：怎么问出真实需求</a>
-      <p>用户访谈与问卷的设计方法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">跨境</span>
-      <a href="/posts/cross-border-payment-guide.html">跨境收款全流程：从 PayPal 到国内银行卡，手续费怎么算最省</a>
-      <p>拆解跨境收款的每条链路：PayPal、Payoneer、Wise、电汇，手续费与到账时间对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">合规</span>
-      <a href="/posts/cross-border-compliance.html">跨境合规清单：收款、税务、隐私政策，哪些不能省</a>
-      <p>跨境独立站必须处理的合规事项清单。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/cro-checklist.html">转化率优化清单：20 个能立刻改的点</a>
-      <p>独立站转化率优化的检查清单。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/crm-selection.html">CRM 选型：HubSpot、Salesforce、Zoho 怎么选</a>
-      <p>中小团队 CRM 选型对比。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/copywriting-formula.html">文案公式：AIDA、PAS、FAB 怎么用</a>
-      <p>经典文案公式在电商场景的应用。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/content-repurposing.html">内容复用：一篇长文拆成 10 条内容</a>
-      <p>内容复用的方法与工具。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">运营</span>
-      <a href="/posts/content-matrix-strategy.html">内容矩阵怎么搭：一个选题，七个平台分发</a>
-      <p>一稿多投的分发策略与各平台改写要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/community-operations.html">社群运营：从 0 到活跃社群的路径</a>
-      <p>社群搭建、活跃与变现。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/chargeback-handling.html">拒付处理：遇到 chargeback 怎么办</a>
-      <p>拒付的成因与应对流程。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/brand-building.html">小品牌建设：从名字到视觉识别</a>
-      <p>小团队品牌建设的最小可行方案。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a>
-      <p>Bing 站长工具的用法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a>
-      <p>外链获取的白帽方法。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">自动化</span>
-      <a href="/posts/automation-workflow.html">数字人运营的自动化工作流：从选题到发布全链路</a>
-      <p>拆解数字人内容运营的自动化链路与工具选型。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">数据</span>
-      <a href="/posts/analytics-tools.html">网站分析工具：Google Analytics 4 之外，还有哪些轻量选择</a>
-      <p>对比 GA4、Plausible、Umami 的隐私合规与易用性。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">跨境</span>
-      <a href="/posts/amazon-kdp-guide.html">亚马逊 KDP 电子书入门：零库存出海的完整流程</a>
-      <p>从选题、排版到 W-8BEN 税务表单，讲清亚马逊 KDP 电子书出海的完整流程。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">效率</span>
-      <a href="/posts/ai-writing-tools.html">AI 写作工具实测：哪些值得付费，哪些是智商税</a>
-      <p>用同一份需求跑 6 个 AI 写作工具，看输出质量与成本。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">AI</span>
-      <a href="/posts/ai-video-tools.html">AI 视频生成工具盘点：Runway、Pika、可灵，谁更适合做口播</a>
-      <p>对比主流 AI 视频工具在口播场景下的表现与成本。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a>
-      <p>各平台对 AI 内容的态度与合规要点。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">变现</span>
-      <a href="/posts/affiliate-marketing-guide.html">联盟营销入门：Amazon Associates 之外，还有哪些高佣金项目</a>
-      <p>对比主流联盟平台的佣金率、结算周期与入驻门槛。</p>
-    </article>
-    <article class="post-item">
-      <span class="tag">其他</span>
-      <a href="/posts/ab-testing.html">A/B 测试入门：怎么测才有效</a>
-      <p>A/B 测试的设计、样本量与判断标准。</p>
-    </article>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>按主题浏览</h2><a class="more" href="/posts.html">全部文章 →</a></div>
+      <div class="chips"><a class="chip" href="/posts.html?tag=跨境">跨境</a><a class="chip" href="/posts.html?tag=SEO">SEO</a><a class="chip" href="/posts.html?tag=独立站">独立站</a><a class="chip" href="/posts.html?tag=营销">营销</a><a class="chip" href="/posts.html?tag=数据">数据</a><a class="chip" href="/posts.html?tag=合规">合规</a><a class="chip" href="/posts.html?tag=增长">增长</a><a class="chip" href="/posts.html?tag=广告">广告</a><a class="chip" href="/posts.html?tag=AI">AI</a><a class="chip" href="/posts.html?tag=变现">变现</a><a class="chip" href="/posts.html?tag=供应链">供应链</a><a class="chip" href="/posts.html?tag=接单">接单</a></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>精选内容</h2><a class="more" href="/posts.html">查看全部 →</a></div>
+      <div class="grid">
+        <article class="card"><span class="tag">运营</span><h3><a href="/posts/zhihu-traffic.html">知乎引流实操：回答、文章、想法，哪个渠道转化最好</a></h3><p>知乎三种内容形式的流量与转化对比。</p></article><article class="card"><span class="tag">SEO</span><h3><a href="/posts/youtube-seo.html">YouTube SEO 实操：标题、缩略图、描述怎么优化</a></h3><p>视频搜索优化的具体做法。</p></article><article class="card"><span class="tag">运营</span><h3><a href="/posts/xiaohongshu-operations.html">小红书起号：新号前 30 天该做什么</a></h3><p>小红书新号冷启动的选题、发布节奏与避坑清单。</p></article><article class="card"><span class="tag">独立站</span><h3><a href="/posts/woocommerce-guide.html">WooCommerce 建站：适合什么类型的卖家</a></h3><p>WooCommerce 的优缺点与适用场景。</p></article><article class="card"><span class="tag">营销</span><h3><a href="/posts/webinar-marketing.html">Webinar 营销：线上活动怎么做</a></h3><p>线上研讨会的组织。</p></article><article class="card"><span class="tag">供应链</span><h3><a href="/posts/warehouse-overseas.html">海外仓：什么时候用，怎么选</a></h3><p>海外仓的适用与选择。</p></article><article class="card"><span class="tag">跨境</span><h3><a href="/posts/walmart-marketplace.html">Walmart  marketplace 入驻：美国第二大电商平台</a></h3><p>Walmart 入驻门槛、类目与运营要点。</p></article><article class="card"><span class="tag">营销</span><h3><a href="/posts/visual-identity.html">视觉识别：Logo、配色、字体怎么定</a></h3><p>品牌视觉的基础。</p></article><article class="card"><span class="tag">数据</span><h3><a href="/posts/utm-tracking.html">UTM 参数：怎么追踪渠道效果</a></h3><p>UTM 的使用。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>最新文章</h2><a class="more" href="/posts.html">全部 238 篇 →</a></div>
+      <div class="post-list">
+        <div class="post-item"><span class="tag">运营</span><div class="body"><a class="title" href="/posts/zhihu-traffic.html">知乎引流实操：回答、文章、想法，哪个渠道转化最好</a><p>知乎三种内容形式的流量与转化对比。</p></div></div><div class="post-item"><span class="tag">SEO</span><div class="body"><a class="title" href="/posts/youtube-seo.html">YouTube SEO 实操：标题、缩略图、描述怎么优化</a><p>视频搜索优化的具体做法。</p></div></div><div class="post-item"><span class="tag">运营</span><div class="body"><a class="title" href="/posts/xiaohongshu-operations.html">小红书起号：新号前 30 天该做什么</a><p>小红书新号冷启动的选题、发布节奏与避坑清单。</p></div></div><div class="post-item"><span class="tag">独立站</span><div class="body"><a class="title" href="/posts/woocommerce-guide.html">WooCommerce 建站：适合什么类型的卖家</a><p>WooCommerce 的优缺点与适用场景。</p></div></div><div class="post-item"><span class="tag">营销</span><div class="body"><a class="title" href="/posts/webinar-marketing.html">Webinar 营销：线上活动怎么做</a><p>线上研讨会的组织。</p></div></div><div class="post-item"><span class="tag">供应链</span><div class="body"><a class="title" href="/posts/warehouse-overseas.html">海外仓：什么时候用，怎么选</a><p>海外仓的适用与选择。</p></div></div><div class="post-item"><span class="tag">跨境</span><div class="body"><a class="title" href="/posts/walmart-marketplace.html">Walmart  marketplace 入驻：美国第二大电商平台</a><p>Walmart 入驻门槛、类目与运营要点。</p></div></div><div class="post-item"><span class="tag">营销</span><div class="body"><a class="title" href="/posts/visual-identity.html">视觉识别：Logo、配色、字体怎么定</a><p>品牌视觉的基础。</p></div></div><div class="post-item"><span class="tag">数据</span><div class="body"><a class="title" href="/posts/utm-tracking.html">UTM 参数：怎么追踪渠道效果</a><p>UTM 的使用。</p></div></div><div class="post-item"><span class="tag">增长</span><div class="body"><a class="title" href="/posts/user-acquisition.html">用户获取：从 0 到 1000 个种子用户</a><p>种子用户的获取路径。</p></div></div><div class="post-item"><span class="tag">接单</span><div class="body"><a class="title" href="/posts/upwork-profile.html">Upwork 接单：Profile 和提案怎么写</a><p>Upwork 的接单方法。</p></div></div><div class="post-item"><span class="tag">多语言</span><div class="body"><a class="title" href="/posts/translation-tools.html">多语言内容分发：翻译工具怎么选，才能不丢 SEO 权重</a><p>对比 DeepL、Google Translate、GPT 翻译在 SEO 场景下的表现。</p></div></div><div class="post-item"><span class="tag">跨境</span><div class="body"><a class="title" href="/posts/tiktok-shop-guide.html">TikTok Shop 入门：跨境卖家怎么开店和选品</a><p>TikTok Shop 的入驻流程、选品逻辑与内容打法。</p></div></div><div class="post-item"><span class="tag">广告</span><div class="body"><a class="title" href="/posts/tiktok-ads-creative.html">TikTok 广告素材：原生感怎么做</a><p>TikTok 素材的制作要点。</p></div></div><div class="post-item"><span class="tag">广告</span><div class="body"><a class="title" href="/posts/tiktok-ads.html">TikTok 广告投放：短视频素材怎么测</a><p>TikTok 广告的素材逻辑与投放要点。</p></div></div><div class="post-item"><span class="tag">合规</span><div class="body"><a class="title" href="/posts/terms-of-service.html">服务条款与隐私政策：怎么写才合规</a><p>网站法律文本的写法。</p></div></div><div class="post-item"><span class="tag">跨境</span><div class="body"><a class="title" href="/posts/temu-seller.html">Temu 卖家入驻：全托管模式怎么玩</a><p>Temu 全托管模式的规则、利润与风险。</p></div></div><div class="post-item"><span class="tag">SEO</span><div class="body"><a class="title" href="/posts/technical-seo.html">技术 SEO 清单：网站被收录前必须检查的 10 项</a><p>技术 SEO 的基础检查项。</p></div></div><div class="post-item"><span class="tag">数据</span><div class="body"><a class="title" href="/posts/team-building.html">小团队搭建：跨境团队怎么分工</a><p>跨境团队的分工。</p></div></div><div class="post-item"><span class="tag">合规</span><div class="body"><a class="title" href="/posts/tax-residency.html">税务居民：跨境收入怎么判定</a><p>税务居民身份的判定。</p></div></div><div class="post-item"><span class="tag">供应链</span><div class="body"><a class="title" href="/posts/supplier-sourcing.html">找供应商：1688、阿里国际站、展会怎么用</a><p>跨境选品的供应商开发路径。</p></div></div><div class="post-item"><span class="tag">供应链</span><div class="body"><a class="title" href="/posts/supplier-negotiation.html">供应商谈判：价格、账期与起订量</a><p>与供应商谈判的要点。</p></div></div><div class="post-item"><span class="tag">增长</span><div class="body"><a class="title" href="/posts/subscription-model.html">订阅制：怎么设计会员和续费</a><p>订阅制的设计与留存。</p></div></div><div class="post-item"><span class="tag">建站</span><div class="body"><a class="title" href="/posts/static-site-guide.html">静态站建站指南：GitHub Pages + 自定义域名，零成本上线</a><p>从零搭建静态内容站的完整步骤。</p></div></div>
+      </div>
+    </div>
   </section>
 </main>
-<footer>
-  © 2026 跨境工具测评 · 数字人内容站
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px;"><span class="logo">跨</span>跨境工具志</a>
+        <p class="about">跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="/posts.html">全部文章</a>
+        <a href="/posts.html?tag=跨境">跨境平台</a>
+        <a href="/posts.html?tag=独立站">独立站</a>
+        <a href="/posts.html?tag=SEO">SEO 增长</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="/about.html">关于我们</a>
+        <a href="/about.html#contact">联系我们</a>
+        <a href="/about.html#disclaimer">免责声明</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 跨境工具志 · kuajingtools.top</span>
+      <span>专注跨境出海工具与增长方法</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
