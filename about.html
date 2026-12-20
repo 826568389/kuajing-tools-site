@@ -5,7 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>关于我们 · 跨境工具志</title>
 <meta name="description" content="关于跨境工具志：我们专注跨境出海工具测评与增长方法，为跨境从业者提供可落地、可验证的中文指南。">
+<meta property="og:title" content="关于我们 · 跨境工具志">
+<meta property="og:description" content="专注跨境出海工具测评与增长方法。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
 <link rel="canonical" href="https://kuajingtools.top/about.html">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="跨境工具志 RSS" href="/feed.xml">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -39,6 +47,7 @@ img{max-width:100%;}
   width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
   background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
 }
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
 .brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
 .site-nav{display:flex;align-items:center;gap:6px;}
 .site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
@@ -47,11 +56,15 @@ img{max-width:100%;}
 .lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
   padding:5px 10px;border-radius:999px;margin-left:10px;}
 .lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
 
 /* hero */
 .hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
   radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
   radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
 .hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
   background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
 .hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
@@ -60,6 +73,7 @@ img{max-width:100%;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
 
 /* section */
 .section{padding:44px 0;}
@@ -75,6 +89,7 @@ img{max-width:100%;}
 
 /* card grid */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
 .card{
   display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
   border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
@@ -86,6 +101,7 @@ img{max-width:100%;}
 .card h3 a{color:var(--ink);}
 .card h3 a:hover{color:var(--accent);text-decoration:none;}
 .card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
 .card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
 
 /* list (all articles) */
@@ -127,6 +143,20 @@ img{max-width:100%;}
 .cta h3{margin:0 0 8px;font-size:18px;}
 .cta p{margin:0;color:var(--muted);font-size:14px;}
 
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
 /* footer */
 .site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
 .site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
@@ -134,6 +164,10 @@ img{max-width:100%;}
 .site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
 .site-footer a:hover{color:var(--accent);}
 .site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
 .site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
 
@@ -143,8 +177,32 @@ img{max-width:100%;}
   .hero h1{font-size:32px;}
 }
 @media(max-width:640px){
-  .grid{grid-template-columns:1fr;}
-  .site-nav{display:none;}
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
+  .site-header .container{height:56px;}
+  .hero h1{font-size:25px;letter-spacing:-.2px;}
+  .hero p.lead{font-size:15.5px;}
+  .hero .stats{gap:18px;}
+  .hero .stat b{font-size:22px;}
+  .container{padding:0 18px;}
+  .card{padding:16px;}
+  .card h3{font-size:16px;}
+  .article-wrap{padding:24px 18px 56px;}
+  .article-body h2{font-size:20px;margin:28px 0 10px;}
+  .article-body p,.article-body li{font-size:15.5px;}
+  .article-body table{font-size:13.5px;}
+  .subscribe{padding:22px 18px;}
+  .subscribe h2{font-size:19px;}
+  .prevnext{grid-template-columns:1fr;}
+  .pn-next{text-align:left;}
+  .related-grid{grid-template-columns:1fr;}
+
   .hero{padding:40px 0 32px;}
   .hero h1{font-size:27px;}
   .hero .stats{gap:22px;}
@@ -152,54 +210,79 @@ img{max-width:100%;}
   .site-footer .cols{grid-template-columns:1fr;}
 }
 
-.about-page{max-width:760px;margin:0 auto;padding:48px 24px 80px;}
-.about-page h1{font-size:34px;margin:0 0 18px;letter-spacing:-.4px;}
+.about-hero{padding:56px 0 40px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%);}
+.about-hero h1{font-size:36px;margin:0 0 14px;letter-spacing:-.5px;}
+.about-hero p{color:var(--muted);font-size:17px;max-width:680px;margin:0;}
+.about-page{max-width:760px;margin:0 auto;padding:40px 24px 80px;}
 .about-page h2{font-size:22px;margin:36px 0 12px;}
 .about-page p{color:var(--ink-2);font-size:16px;margin:0 0 16px;}
 .about-page ul{color:var(--ink-2);}
 .about-page li{margin:8px 0;}
+.about-stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap;}
+.about-stats .stat b{display:block;font-size:26px;font-weight:800;}
+.about-stats .stat span{font-size:13px;color:var(--muted);}
 </style>
 </head>
 <body>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/"><span class="logo">跨</span>跨境工具志<span class="en">KUATOOLS</span></a>
-    <nav class="site-nav">
+    <a class="brand" href="/"><img class="logo-img" src="/assets/logo.svg" alt="跨境工具志" width="32" height="32">跨境工具志<span class="en">KUATOOLS</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="菜单">☰</button>
+    <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
       <a href="/about.html" class="active">关于我们</a>
+      <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
     </nav>
   </div>
 </header>
-<main class="about-page">
-  <h1>关于 跨境工具志</h1>
-  <p>跨境工具志（kuajingtools.top）是一个专注跨境出海领域的内容站点。我们围绕海外工具、跨境平台、独立站运营、SEO 增长、广告投放与 AI 效率工具，持续输出结构清晰、可以直接上手的实操指南。</p>
-  <h2>我们写什么</h2>
-  <ul>
-    <li><strong>跨境平台攻略</strong>：亚马逊、TikTok Shop、Etsy、eBay、Walmart、Shopee、Lazada、Temu 等平台的入驻、选品与运营要点。</li>
-    <li><strong>独立站与增长</strong>：建站、流量获取、转化率优化、邮件营销、再营销与 A/B 测试。</li>
-    <li><strong>SEO 与内容</strong>：关键词研究、技术 SEO、外链建设、内容分发与复用。</li>
-    <li><strong>AI 效率工具</strong>：写作、客服、自动化工作流等提效工具的选型与落地方法。</li>
-    <li><strong>合规与财务</strong>：收款通道、税务、隐私合规、风控与拒付处理。</li>
-  </ul>
-  <h2>我们的原则</h2>
-  <ul>
-    <li>只写可验证的框架与方法，不编造具体数据。</li>
-    <li>以中文视角做横向对比与选型建议，降低信息差。</li>
-    <li>持续更新，内容按主题归档，方便检索。</li>
-  </ul>
-  <h2 id="contact">联系我们</h2>
-  <p>如果你有选题建议、合作意向或内容纠错，欢迎通过站点邮箱与我们联系。</p>
-  <h2 id="disclaimer">免责声明</h2>
-  <p>本站内容仅供学习与参考，不构成投资、税务或法律建议。涉及具体业务决策时，请结合自身情况并咨询专业人士。</p>
+<main>
+  <section class="about-hero">
+    <div class="container">
+      <h1>关于 跨境工具志</h1>
+      <p>跨境工具志（kuajingtools.top）是一个专注跨境出海领域的内容站点。我们围绕海外工具、跨境平台、独立站运营、SEO 增长、广告投放与 AI 效率工具，持续输出结构清晰、可以直接上手的实操指南。</p>
+      <div class="about-stats">
+        <div class="stat"><b>238</b><span>篇中文文章</span></div>
+        <div class="stat"><b>41</b><span>篇英文文章</span></div>
+        <div class="stat"><b>22</b><span>个内容主题</span></div>
+        <div class="stat"><b>每日</b><span>持续更新</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="about-page">
+    <h2>我们写什么</h2>
+    <ul>
+      <li><strong>跨境平台攻略</strong>：亚马逊、TikTok Shop、Etsy、eBay、Walmart、Shopee、Lazada、Temu 等平台的入驻、选品与运营要点。</li>
+      <li><strong>独立站与增长</strong>：建站、流量获取、转化率优化、邮件营销、再营销与 A/B 测试。</li>
+      <li><strong>SEO 与内容</strong>：关键词研究、技术 SEO、外链建设、内容分发与复用。</li>
+      <li><strong>AI 效率工具</strong>：写作、客服、自动化工作流等提效工具的选型与落地方法。</li>
+      <li><strong>合规与财务</strong>：收款通道、税务、隐私合规、风控与拒付处理。</li>
+    </ul>
+    <h2>我们的原则</h2>
+    <ul>
+      <li>只写可验证的框架与方法，不编造具体数据。</li>
+      <li>以中文视角做横向对比与选型建议，降低信息差。</li>
+      <li>持续更新，内容按主题归档，方便检索。</li>
+    </ul>
+    <h2 id="contact">联系我们</h2>
+    <p>如果你有选题建议、合作意向或内容纠错，欢迎通过站点邮箱与我们联系。</p>
+    <h2 id="disclaimer">免责声明</h2>
+    <p>本站内容仅供学习与参考，不构成投资、税务或法律建议。涉及具体业务决策时，请结合自身情况并咨询专业人士。</p>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="/" style="margin-bottom:12px;"><span class="logo">跨</span>跨境工具志</a>
+        <a class="brand" href="/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo.svg" alt="跨境工具志" width="28" height="28">跨境工具志</a>
         <p class="about">跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+        <div class="social-row">
+          <a href="/feed.xml" title="RSS">RSS</a>
+          <a href="/en/" title="English site">EN</a>
+          <a href="/author.html" title="编辑部">编辑部</a>
+        </div>
       </div>
       <div>
         <h4>内容</h4>
@@ -213,6 +296,7 @@ img{max-width:100%;}
         <a href="/about.html">关于我们</a>
         <a href="/about.html#contact">联系我们</a>
         <a href="/about.html#disclaimer">免责声明</a>
+        <a href="/feed.xml">RSS 订阅</a>
       </div>
     </div>
     <div class="copy">
@@ -221,5 +305,12 @@ img{max-width:100%;}
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
 </body>
 </html>

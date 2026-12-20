@@ -8,6 +8,11 @@
 <meta property="og:title" content="Pricing Strategy: Cost-Plus, Competitive and Value-Based">
 <meta property="og:description" content="Which pricing method fits your product and market.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="KuaTools RSS" href="/en/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/en/posts/pricing-strategy-guide.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/pricing-strategy-guide.html">
 <link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/pricing-strategy-guide.html">
@@ -39,6 +44,7 @@ img{max-width:100%;}
 .brand:hover{text-decoration:none;}
 .brand .logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
   background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:14px;font-weight:800;}
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
 .brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
 .site-nav{display:flex;align-items:center;gap:6px;}
 .site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
@@ -47,6 +53,8 @@ img{max-width:100%;}
 .lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
   padding:5px 10px;border-radius:999px;margin-left:10px;}
 .lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
 
 .hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
   radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
@@ -59,6 +67,9 @@ img{max-width:100%;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
 
 .section{padding:44px 0;}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
@@ -71,6 +82,7 @@ img{max-width:100%;}
 .chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
 
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
 .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
   border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;}
 .card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
@@ -80,6 +92,7 @@ img{max-width:100%;}
 .card h3 a{color:var(--ink);}
 .card h3 a:hover{color:var(--accent);text-decoration:none;}
 .card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
 
 .post-list{display:flex;flex-direction:column;}
 .post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);}
@@ -113,12 +126,30 @@ img{max-width:100%;}
 .cta h3{margin:0 0 8px;font-size:18px;}
 .cta p{margin:0;color:var(--muted);font-size:14px;}
 
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
 .site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
 .site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
 .site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
 .site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
 .site-footer a:hover{color:var(--accent);}
 .site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:360px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
 .site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
 
@@ -128,23 +159,79 @@ img{max-width:100%;}
   .hero h1{font-size:32px;}
 }
 @media(max-width:640px){
-  .grid{grid-template-columns:1fr;}
-  .site-nav{display:none;}
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
   .hero{padding:40px 0 32px;}
   .hero h1{font-size:27px;}
   .article-head h1{font-size:26px;}
   .site-footer .cols{grid-template-columns:1fr;}
 }
+
+
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
+  background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:36px;align-items:start;}
+.article-aside{position:sticky;top:88px;}
+.toc{border-left:2px solid var(--line);padding:2px 0 2px 16px;}
+.toc-title{font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
+.toc ul{list-style:none;margin:0;padding:0;}
+.toc li{margin:7px 0;line-height:1.45;}
+.toc a{color:var(--muted);font-size:13px;text-decoration:none;}
+.toc a:hover{color:var(--accent);}
+.toc .toc-sub{padding-left:12px;}
+.toc .toc-sub a{font-size:12.5px;}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:36px 0 0;
+  padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.share-label{font-size:13px;color:var(--muted);}
+.share-btn{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);
+  border:1px solid var(--line);padding:7px 14px;border-radius:999px;cursor:pointer;text-decoration:none;}
+.share-btn:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.related{margin:36px 0 0;}
+.related h2{font-size:19px;margin:0 0 16px;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.related-item{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;transition:.18s ease;}
+.related-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);}
+.related-item .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:2px 8px;border-radius:5px;margin-bottom:8px;}
+.related-item a{display:block;color:var(--ink);font-size:14.5px;font-weight:650;line-height:1.5;}
+.related-item a:hover{color:var(--accent);text-decoration:none;}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 0;}
+.pn-item{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;background:#fff;text-decoration:none;transition:.18s ease;}
+.pn-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
+.pn-label{font-size:12px;color:var(--muted-2);font-weight:600;}
+.pn-title{font-size:14.5px;color:var(--ink);font-weight:650;line-height:1.45;}
+.pn-next{text-align:right;}
+.back-top{position:fixed;right:24px;bottom:24px;width:42px;height:42px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:18px;line-height:1;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;}
+.back-top.show{display:flex;}
+@media(max-width:900px){
+  .article-layout{grid-template-columns:1fr;}
+  .article-aside{display:none;}
+  .related-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
+<div class="read-progress" id="readProgress"></div>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/en/"><span class="logo">K</span>KuaTools<span class="en">CROSS-BORDER</span></a>
-    <nav class="site-nav">
+    <a class="brand" href="/en/"><img class="logo-img" src="/assets/logo-en.svg" alt="KuaTools" width="32" height="32">KuaTools<span class="en">CROSS-BORDER</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+    <nav class="site-nav" id="siteNav">
       <a href="/en/">Home</a>
       <a href="/en/posts.html">Articles</a>
       <a href="/en/about.html">About</a>
+      <a href="/en/author.html">Team</a>
       <a class="lang-switch" href="/">中文</a>
     </nav>
   </div>
@@ -159,8 +246,9 @@ img{max-width:100%;}
       <span>About 6 min read</span>
     </div>
   </div>
-  <article class="article-body">
-  <p>Pricing is a profit lever. The wrong method leaves money on the table.</p>
+  <div class="article-layout">
+    <article class="article-body" id="articleBody">
+<p>Pricing is a profit lever. The wrong method leaves money on the table.</p>
   <h2>Three methods</h2>
   <table>
     <tr><th>Method</th><th>Logic</th><th>Best for</th></tr>
@@ -168,18 +256,39 @@ img{max-width:100%;}
     <tr><td>Competitive</td><td>Match the market</td><td>Red oceans</td></tr>
     <tr><td>Value-based</td><td>Charge for outcomes</td><td>Differentiated products</td></tr>
   </table>
-  </article>
+    </article>
+    <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">Contents</div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
+  </div>
+  <div class="share-row">
+    <span class="share-label">Share:</span>
+    <button class="share-btn" id="copyLink" type="button">Copy link</button>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?text=Pricing Strategy: Cost-Plus, Competitive and Value-Based&url=https://kuajingtools.top/en/posts/pricing-strategy-guide.html" target="_blank" rel="noopener">X / Twitter</a>
+    <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https://kuajingtools.top/en/posts/pricing-strategy-guide.html" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/en/posts/mvp-validation-guide.html"><span class="pn-label">← Previous</span><span class="pn-title">MVP Validation: Test an Idea at Minimum Cost</span></a><a class="pn-item pn-next" href="/en/posts/print-on-demand-guide.html"><span class="pn-label">Next →</span><span class="pn-title">Print on Demand: Sell Custom Products Without Inventory</span></a></nav>
+  <section class="related"><h2>Related reading</h2><div class="related-grid"><div class="related-item"><span class="tag">Ecommerce</span><a href="/en/posts/conversion-rate-optimization.html">CRO Checklist: 20 Fixes You Can Ship This Week</a></div><div class="related-item"><span class="tag">Ecommerce</span><a href="/en/posts/inventory-management-guide.html">Inventory Management: Avoid Stockouts and Overstock</a></div><div class="related-item"><span class="tag">Ecommerce</span><a href="/en/posts/live-streaming-ecommerce.html">Live Commerce: How Small Teams Can Start Streaming</a></div></div></section>
   <div class="cta">
     <h3>Want the next guide in your inbox?</h3>
     <p>We publish practical cross-border playbooks every week. Bookmark <strong>kuajingtools.top</strong> or browse all articles by topic.</p>
   </div>
 </main>
+<button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="/en/" style="margin-bottom:12px;"><span class="logo">K</span>KuaTools</a>
+        <a class="brand" href="/en/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo-en.svg" alt="KuaTools" width="28" height="28">KuaTools</a>
         <p class="about">KuaTools is a practical guide for cross-border sellers and founders: tool reviews, marketplace playbooks and growth methods covering Shopify, Amazon, TikTok Shop, SEO, paid ads and AI productivity tools.</p>
+        <div class="social-row">
+          <a href="/en/feed.xml" title="RSS">RSS</a>
+          <a href="/" title="Chinese site">中文</a>
+          <a href="/en/author.html" title="Team">Team</a>
+        </div>
       </div>
       <div>
         <h4>Content</h4>
@@ -193,6 +302,7 @@ img{max-width:100%;}
         <a href="/en/about.html">About us</a>
         <a href="/en/about.html#contact">Contact</a>
         <a href="/en/about.html#disclaimer">Disclaimer</a>
+        <a href="/en/feed.xml">RSS feed</a>
       </div>
     </div>
     <div class="copy">
@@ -201,5 +311,66 @@ img{max-width:100%;}
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+<script>
+(function(){
+  var bar = document.getElementById('readProgress');
+  var body = document.getElementById('articleBody');
+  function onScroll(){
+    if(!bar || !body) return;
+    var top = body.getBoundingClientRect().top + window.pageYOffset;
+    var h = body.offsetHeight - window.innerHeight;
+    var p = h > 0 ? (window.pageYOffset - top) / h : 0;
+    bar.style.width = Math.max(0, Math.min(1, p)) * 100 + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var tocList = document.getElementById('tocList');
+  var heads = body ? body.querySelectorAll('h2, h3') : [];
+  if(tocList && heads.length){
+    for(var i=0;i<heads.length;i++){
+      var h = heads[i];
+      var id = 'sec-' + i;
+      h.id = id;
+      var li = document.createElement('li');
+      li.className = h.tagName === 'H3' ? 'toc-sub' : 'toc-item';
+      var a = document.createElement('a');
+      a.href = '#' + id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      tocList.appendChild(li);
+    }
+  } else if(document.getElementById('toc')){
+    document.getElementById('toc').style.display = 'none';
+  }
+
+  var btn = document.getElementById('copyLink');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = 'Copied';
+          setTimeout(function(){ btn.textContent = 'Copy link'; }, 1600);
+        });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(t);
+        btn.textContent = 'Copied';
+        setTimeout(function(){ btn.textContent = 'Copy link'; }, 1600);
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>

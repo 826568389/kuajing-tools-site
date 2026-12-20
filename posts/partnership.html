@@ -8,7 +8,14 @@
 <meta property="og:title" content="异业合作：找谁合作能共赢">
 <meta property="og:description" content="合作营销的搭建。">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="跨境工具志 RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/partnership.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/partnership.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/partnership.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -42,16 +49,24 @@ img{max-width:100%;}
   width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
   background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
 }
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
 .brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
 .site-nav{display:flex;align-items:center;gap:6px;}
 .site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
 .site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
 .site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+.lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;margin-left:10px;}
+.lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
 
 /* hero */
 .hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
   radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
   radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
 .hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
   background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
 .hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
@@ -60,6 +75,7 @@ img{max-width:100%;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
 
 /* section */
 .section{padding:44px 0;}
@@ -75,6 +91,7 @@ img{max-width:100%;}
 
 /* card grid */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
 .card{
   display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
   border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
@@ -86,6 +103,7 @@ img{max-width:100%;}
 .card h3 a{color:var(--ink);}
 .card h3 a:hover{color:var(--accent);text-decoration:none;}
 .card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
 .card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
 
 /* list (all articles) */
@@ -127,6 +145,20 @@ img{max-width:100%;}
 .cta h3{margin:0 0 8px;font-size:18px;}
 .cta p{margin:0;color:var(--muted);font-size:14px;}
 
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
 /* footer */
 .site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
 .site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
@@ -134,6 +166,10 @@ img{max-width:100%;}
 .site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
 .site-footer a:hover{color:var(--accent);}
 .site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
 .site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
 
@@ -143,24 +179,99 @@ img{max-width:100%;}
   .hero h1{font-size:32px;}
 }
 @media(max-width:640px){
-  .grid{grid-template-columns:1fr;}
-  .site-nav{display:none;}
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
+  .site-header .container{height:56px;}
+  .hero h1{font-size:25px;letter-spacing:-.2px;}
+  .hero p.lead{font-size:15.5px;}
+  .hero .stats{gap:18px;}
+  .hero .stat b{font-size:22px;}
+  .container{padding:0 18px;}
+  .card{padding:16px;}
+  .card h3{font-size:16px;}
+  .article-wrap{padding:24px 18px 56px;}
+  .article-body h2{font-size:20px;margin:28px 0 10px;}
+  .article-body p,.article-body li{font-size:15.5px;}
+  .article-body table{font-size:13.5px;}
+  .subscribe{padding:22px 18px;}
+  .subscribe h2{font-size:19px;}
+  .prevnext{grid-template-columns:1fr;}
+  .pn-next{text-align:left;}
+  .related-grid{grid-template-columns:1fr;}
+
   .hero{padding:40px 0 32px;}
   .hero h1{font-size:27px;}
   .hero .stats{gap:22px;}
   .article-head h1{font-size:26px;}
   .site-footer .cols{grid-template-columns:1fr;}
 }
+
+
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
+  background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:36px;align-items:start;}
+.article-aside{position:sticky;top:88px;}
+.toc{border-left:2px solid var(--line);padding:2px 0 2px 16px;}
+.toc-title{font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
+.toc ul{list-style:none;margin:0;padding:0;}
+.toc li{margin:7px 0;line-height:1.45;}
+.toc a{color:var(--muted);font-size:13px;text-decoration:none;}
+.toc a:hover{color:var(--accent);}
+.toc .toc-sub{padding-left:12px;}
+.toc .toc-sub a{font-size:12.5px;}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:36px 0 0;
+  padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.share-label{font-size:13px;color:var(--muted);}
+.share-btn{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);
+  border:1px solid var(--line);padding:7px 14px;border-radius:999px;cursor:pointer;text-decoration:none;}
+.share-btn:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.related{margin:36px 0 0;}
+.related h2{font-size:19px;margin:0 0 16px;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.related-item{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;transition:.18s ease;}
+.related-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);}
+.related-item .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:2px 8px;border-radius:5px;margin-bottom:8px;}
+.related-item a{display:block;color:var(--ink);font-size:14.5px;font-weight:650;line-height:1.5;}
+.related-item a:hover{color:var(--accent);text-decoration:none;}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 0;}
+.pn-item{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;background:#fff;text-decoration:none;transition:.18s ease;}
+.pn-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
+.pn-label{font-size:12px;color:var(--muted-2);font-weight:600;}
+.pn-title{font-size:14.5px;color:var(--ink);font-weight:650;line-height:1.45;}
+.pn-next{text-align:right;}
+.back-top{position:fixed;right:24px;bottom:24px;width:42px;height:42px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:18px;line-height:1;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;}
+.back-top.show{display:flex;}
+@media(max-width:900px){
+  .article-layout{grid-template-columns:1fr;}
+  .article-aside{display:none;}
+  .related-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
+<div class="read-progress" id="readProgress"></div>
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/"><span class="logo">跨</span>跨境工具志<span class="en">KUATOOLS</span></a>
-    <nav class="site-nav">
+    <a class="brand" href="/"><img class="logo-img" src="/assets/logo.svg" alt="跨境工具志" width="32" height="32">跨境工具志<span class="en">KUATOOLS</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="菜单">☰</button>
+    <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
       <a href="/about.html">关于我们</a>
+      <a href="/author.html">编辑部</a>
+      <a class="lang-switch" href="/en/">EN</a>
     </nav>
   </div>
 </header>
@@ -174,8 +285,9 @@ img{max-width:100%;}
       <span>约 5 分钟阅读</span>
     </div>
   </div>
-  <article class="article-body">
-  <p>合作能低成本触达新用户。</p>
+  <div class="article-layout">
+    <article class="article-body" id="articleBody">
+<p>合作能低成本触达新用户。</p>
   <h2>一、找谁</h2>
   <table>
     <tr><th>对象</th><th>方式</th></tr>
@@ -183,18 +295,39 @@ img{max-width:100%;}
     <tr><td>同类品牌</td><td>联名</td></tr>
     <tr><td>KOL</td><td>合作</td></tr>
   </table>
-  </article>
+    </article>
+    <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录</div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
+  </div>
+  <div class="share-row">
+    <span class="share-label">分享：</span>
+    <button class="share-btn" id="copyLink" type="button">复制链接</button>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?text=异业合作：找谁合作能共赢&url=https://kuajingtools.top/posts/partnership.html" target="_blank" rel="noopener">X / Twitter</a>
+    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=异业合作：找谁合作能共赢&url=https://kuajingtools.top/posts/partnership.html" target="_blank" rel="noopener">微博</a>
+  </div>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/packaging-design.html"><span class="pn-label">← 上一篇</span><span class="pn-title">包装设计：跨境运输怎么防损</span></a><a class="pn-item pn-next" href="/posts/payment-gateway.html"><span class="pn-label">下一篇 →</span><span class="pn-title">收款通道选型：Stripe、PayPal、PingPong 怎么选</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">营销</span><a href="/posts/brand-story.html">品牌故事：怎么讲才动人</a></div><div class="related-item"><span class="tag">营销</span><a href="/posts/case-study.html">案例研究：怎么写出有说服力的案例</a></div><div class="related-item"><span class="tag">营销</span><a href="/posts/cold-email.html">冷邮件：怎么写出高回复率</a></div></div></section>
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>
     <p>本站持续更新跨境出海工具测评与增长方法，收藏书签 <strong>kuajingtools.top</strong>，或从「全部文章」按主题浏览。</p>
   </div>
 </main>
+<button class="back-top" id="backTop" type="button" aria-label="返回顶部">↑</button>
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div>
-        <a class="brand" href="/" style="margin-bottom:12px;"><span class="logo">跨</span>跨境工具志</a>
+        <a class="brand" href="/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo.svg" alt="跨境工具志" width="28" height="28">跨境工具志</a>
         <p class="about">跨境工具志：面向跨境出海从业者的工具测评、平台攻略与增长方法。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+        <div class="social-row">
+          <a href="/feed.xml" title="RSS">RSS</a>
+          <a href="/en/" title="English site">EN</a>
+          <a href="/author.html" title="编辑部">编辑部</a>
+        </div>
       </div>
       <div>
         <h4>内容</h4>
@@ -208,6 +341,7 @@ img{max-width:100%;}
         <a href="/about.html">关于我们</a>
         <a href="/about.html#contact">联系我们</a>
         <a href="/about.html#disclaimer">免责声明</a>
+        <a href="/feed.xml">RSS 订阅</a>
       </div>
     </div>
     <div class="copy">
@@ -216,5 +350,68 @@ img{max-width:100%;}
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+<script>
+(function(){
+  var bar = document.getElementById('readProgress');
+  var body = document.getElementById('articleBody');
+  function onScroll(){
+    if(!bar || !body) return;
+    var top = body.getBoundingClientRect().top + window.pageYOffset;
+    var h = body.offsetHeight - window.innerHeight;
+    var p = h > 0 ? (window.pageYOffset - top) / h : 0;
+    bar.style.width = Math.max(0, Math.min(1, p)) * 100 + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // 自动目录
+  var tocList = document.getElementById('tocList');
+  var heads = body ? body.querySelectorAll('h2, h3') : [];
+  if(tocList && heads.length){
+    for(var i=0;i<heads.length;i++){
+      var h = heads[i];
+      var id = 'sec-' + i;
+      h.id = id;
+      var li = document.createElement('li');
+      li.className = h.tagName === 'H3' ? 'toc-sub' : 'toc-item';
+      var a = document.createElement('a');
+      a.href = '#' + id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      tocList.appendChild(li);
+    }
+  } else if(document.getElementById('toc')){
+    document.getElementById('toc').style.display = 'none';
+  }
+
+  // 复制链接
+  var btn = document.getElementById('copyLink');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '已复制';
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+        });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(t);
+        btn.textContent = '已复制';
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>
