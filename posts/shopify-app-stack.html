@@ -304,39 +304,52 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p><a href="/posts/shopify-seo.html">Shopify</a> 插件不能乱装。这篇讲清楚：必备插件清单、选插件原则、常见错误。</p>
-<h2>插件为什么不能乱装</h2>
-  <p>Shopify 插件（App）能扩展功能，但装太多会拖慢网站、增加成本、甚至互相冲突。</p>
-  <p>原则是：少装、装对、能不用代码替代就不用插件。</p>
-  <h2>必备插件清单</h2>
+  <h2>Shopify 插件为什么不能乱装</h2>
+  <p>Shopify 应用市场有 8000 多个 App，但装得越多，网站越慢、月费越高、冲突越多。每个 App 都会往页面注入 JavaScript 和 CSS，装 20 个 App 的店铺，首屏加载时间可能从 1.5 秒涨到 4 秒以上。</p>
+  <p>选插件的原则是：先问「这个问题能不能用主题自带功能或一段代码解决」，能就不用插件；必须用插件时，选「一个功能只装一个」。</p>
+  <h2>必备插件清单（按优先级）</h2>
   <table>
-    <tr><th>类型</th><th>推荐</th><th>作用</th></tr>
-    <tr><td>评价</td><td>Judge.me</td><td>收集商品评价</td></tr>
-    <tr><td>邮件</td><td>Klaviyo</td><td><a href="/posts/email-marketing-tools.html">邮件营销</a><a href="/posts/automation-workflow.html">自动化</a></td></tr>
-    <tr><td><a href="/posts/customer-support-ai.html">客服</a></td><td>Tidio</td><td>在线客服</td></tr>
-    <tr><td>SEO</td><td>Plug in SEO</td><td>SEO 优化</td></tr>
+    <tr><th>类型</th><th>推荐</th><th>月费参考</th><th>作用</th></tr>
+    <tr><td>评价</td><td>Judge.me</td><td>$15 起</td><td>收集商品评价、星级展示</td></tr>
+    <tr><td>邮件</td><td>Klaviyo</td><td>免费到 $20 起</td><td>邮件<a href="/posts/automation-workflow.html">自动化</a>、弃单挽回</td></tr>
+    <tr><td>客服</td><td>Tidio</td><td>免费起</td><td>在线聊天、AI 客服</td></tr>
+    <tr><td>SEO</td><td>Plug in SEO</td><td>免费</td><td>标题、描述、<a href="/posts/schema-markup.html">结构化数据</a>检查</td></tr>
+    <tr><td><a href="/posts/cross-border-logistics.html">物流</a>追踪</td><td>AfterShip</td><td>免费起</td><td>物流追踪页，减少客服咨询</td></tr>
+    <tr><td>退货</td><td>Loop Returns</td><td>$99 起</td><td>退货管理（单量大才需要）</td></tr>
   </table>
-  <h2>选插件的原则</h2>
+  <h2>选插件的 4 个判断标准</h2>
   <ol>
-    <li>先问：它解决什么问题？</li>
-    <li>能不能用代码或主题自带功能替代？</li>
-    <li>看评价和更新频率</li>
-    <li>先试用，再决定是否付费</li>
+    <li>它解决什么问题？——如果说不清，就不装</li>
+    <li>能不能用主题自带功能或代码替代？——能替代就不装</li>
+    <li>看评价数和更新频率——低于 4 星或半年没更新的不装</li>
+    <li>先试用再付费——大部分 App 有 7-14 天试用期，跑一遍再决定</li>
   </ol>
+  <p>还有一个容易被忽略的标准：看 App 的「性能影响」。Shopify 应用商店里有些 App 会标注「可能影响页面速度」，装之前先看有没有这个提示。</p>
+  <h2>装完插件后要做的检查</h2>
+  <ul>
+    <li>用 PageSpeed Insights 测一次速度，对比装之前的数据</li>
+    <li>检查有没有 JS 报错——浏览器控制台（F12）看 Console</li>
+    <li>检查移动端显示——很多 App 在移动端会破坏布局</li>
+    <li>检查结账流程——有些 App 会往结账页注入脚本，影响转化</li>
+    <li>记录月费总额——每月复盘一次，砍掉没在用的 App</li>
+  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>装了一堆插件，网站变慢</li>
-    <li>插件之间冲突，功能异常</li>
-    <li>付费插件没用到，白花钱</li>
+    <li>装了一堆插件，网站变慢——每个 App 都在加载脚本</li>
+    <li>插件之间冲突——比如两个评价 App 同时装，星级显示错乱</li>
+    <li>付费插件没用到，白花钱——每月复盘一次订阅</li>
+    <li>用插件做主题自带的功能——比如用 App 做「倒计时」，其实主题自带</li>
+    <li>不看 App 的性能影响提示——装完才发现 LCP 从 2s 变 4s</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>Shopify 插件原则：少装、装对。必备：评价（Judge.me）、邮件（Klaviyo）、客服（Tidio）、SEO（Plug in SEO）。装之前问：能不能用代码或主题自带功能替代？</p>
+  <h2>最小可用插件栈：新手只装 4 个</h2>
+  <p>如果刚开店、预算有限，只需要 4 个 App：Judge.me（评价）、Klaviyo（邮件）、Tidio（客服）、Plug in SEO（SEO）。这四个覆盖了「信任、留存、服务、搜索」四个最基础的环节，月费合计不到 $40。</p>
+  <p>等单量起来后再考虑加：物流追踪（AfterShip）、退货管理（Loop）、<a href="/posts/affiliate-marketing-guide.html">联盟营销</a>（UpPromote）。不要一开始就装 20 个 App——先把基础跑通。</p>
 
     </article>
   </div>

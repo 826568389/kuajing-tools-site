@@ -304,30 +304,53 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">建站</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>静态站是内容站的最低成本方案，本文记录完整流程。</p>
-  <p>静态站建站指南：GitHub Pages + 自定义<a href="/posts/domain-hosting-guide.html">域名</a>。这篇讲清楚：零成本上线的完整流程、成本、常见错误。</p>
-<h2>一、步骤</h2>
+  <h2>静态站为什么适合内容站</h2>
+  <p>静态站是把 HTML 文件直接托管在 CDN 上，没有数据库、没有后端。它的优点是：速度快（纯静态文件，TTFB 通常 < 100ms）、成本低（GitHub Pages 免费，<a href="/posts/domain-hosting-guide.html">域名</a>约 14-60 元/年）、安全（没有数据库就没有注入攻击面）。</p>
+  <p>对内容站、博客、工具站来说，静态站几乎是最优解。缺点是没有后台——发文章要改文件、重新部署，但用脚本批量生成可以解决这个问题。</p>
+  <h2>成本对比：静态站 vs 动态站</h2>
+  <table>
+    <tr><th>方案</th><th>托管成本</th><th>域名</th><th>HTTPS</th><th>维护</th></tr>
+    <tr><td>GitHub Pages</td><td>免费</td><td>约 14-60 元/年</td><td>免费（Let's Encrypt）</td><td>低</td></tr>
+    <tr><td>Cloudflare Pages</td><td>免费（每月 500 次构建）</td><td>同上</td><td>免费</td><td>低</td></tr>
+    <tr><td>Vercel</td><td>免费（个人项目）</td><td>同上</td><td>免费</td><td>低</td></tr>
+    <tr><td>WordPress 主机</td><td>约 300-1000 元/年</td><td>同上</td><td>部分收费</td><td>要更新插件</td></tr>
+    <tr><td><a href="/posts/shopify-seo.html">Shopify</a></td><td>约 $29/月起</td><td>同上</td><td>包含</td><td>平台维护</td></tr>
+  </table>
+  <h2>从零上线：6 个步骤</h2>
   <ol>
-    <li>注册域名（阿里云万网，.top 约 14 元/年）。</li>
-    <li>建 GitHub 仓库，推送 HTML 文件。</li>
-    <li>仓库 Settings → Pages → 选 main 分支。</li>
-    <li>在域名控制台添加 4 条 A 记录指向 GitHub Pages IP。</li>
-    <li>Pages 设置里填自定义域名，等证书签发后勾选 Enforce HTTPS。</li>
+    <li>注册域名：阿里云万网 .top 约 14 元/年，.com 约 60 元/年</li>
+    <li>建 GitHub 仓库：新建 public 仓库，把 HTML 文件推送到 main 分支</li>
+    <li>开启 Pages：仓库 Settings → Pages → Source 选 main 分支 → Save</li>
+    <li>配置 DNS：在域名控制台添加 4 条 A 记录，指向 185.199.108.153、185.199.109.153、185.199.110.153、185.199.111.153</li>
+    <li>绑定自定义域名：Pages 设置里填域名，等证书签发（10 分钟到几小时）</li>
+    <li>开启 HTTPS：证书签发后勾选 Enforce HTTPS</li>
   </ol>
-  <h2>二、注意</h2>
+  <p>GitHub Pages 的 4 个 IP 是固定的，不要填错。CNAME 文件要放在仓库根目录，内容是你的域名，末尾要有换行符——这是最常见的坑。</p>
+  <h2>部署后要检查的 5 件事</h2>
   <ul>
-    <li>A 记录是 185.199.108/109/110/111.153 四条。</li>
-    <li>CNAME 文件要带换行符。</li>
-    <li>证书签发通常 10 分钟到几小时。</li>
+    <li>访问 https://你的域名 能打开，且是 HTTPS（浏览器地址栏有锁）</li>
+    <li>访问 http:// 会自动跳转到 https://</li>
+    <li>404 页面能正常显示（GitHub Pages 默认用 404.html）</li>
+    <li>sitemap.xml 和 robots.txt 能被访问</li>
+    <li>页面加载速度：用 PageSpeed Insights 测，LCP < 2.5s</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>静态站建站：GitHub Pages（免费托管）+ 自定义域名（约 60-100 元/年）+ Let's Encrypt（免费 HTTPS）。适合内容站、博客——速度快、成本低。</p>
+  <h2>内容怎么更新</h2>
+  <p>静态站没有后台，更新内容有两种方式：一是直接改 HTML 文件再 git push；二是用脚本批量生成——比如把文章内容写在 Python 脚本里，跑一遍脚本生成 HTML，再 push。本站 400 多篇文章就是用脚本批量生成的。</p>
+  <p>如果不想碰代码，可以用 Git 的网页编辑器直接改文件，或者用 Decap CMS、TinaCMS 这类「静态站 CMS」——它们提供一个后台界面，保存后自动提交到 Git。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>CNAME 文件末尾没有换行符——自定义域名绑定失败</li>
+    <li>A 记录填错 IP——域名解析不到 GitHub Pages</li>
+    <li>仓库是私有的——GitHub Pages 免费版不支持私有仓库</li>
+    <li>忘记开 Enforce HTTPS——站点同时能通过 http 访问</li>
+    <li>把大图片直接放进仓库——仓库变大、克隆变慢，图片应该压缩后再放</li>
+  </ul>
 
     </article>
   </div>

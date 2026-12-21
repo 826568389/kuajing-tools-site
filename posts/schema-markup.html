@@ -304,37 +304,54 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p><a href="/posts/technical-seo.html">结构化数据</a>能让<a href="/posts/google-search-console.html">搜索</a>结果出现富摘要。这篇讲清楚：常用类型、怎么加、注意事项。</p>
-<h2>结构化数据是什么</h2>
-  <p>结构化数据（Schema Markup）是给页面加的一段代码，告诉搜索引擎「这是什么内容」。它能让搜索结果出现富摘要（评分、价格、FAQ 等），提升点击率。</p>
-  <h2>常用类型</h2>
+  <h2>结构化数据是什么</h2>
+  <p>结构化数据（Schema Markup）是加在网页 HTML 里的一段代码，用<a href="/posts/google-search-console.html">搜索</a>引擎能理解的格式描述页面内容：这是什么类型的页面、标题是什么、作者是谁、评分多少、价格多少。它不直接提升排名，但能让搜索结果出现「富摘要」——星级、价格、FAQ 展开，显著提升点击率。</p>
+  <p>最常见的格式是 JSON-LD，放在 <head> 或 <body> 里，用 <script type="application/ld+json"> 包裹。Google 官方推荐 JSON-LD。</p>
+  <h2>最常用的 6 种 schema 类型</h2>
   <table>
-    <tr><th>类型</th><th>作用</th><th>例子</th></tr>
-    <tr><td>Article</td><td>文章</td><td>新闻、博客</td></tr>
-    <tr><td>Product</td><td>商品</td><td>价格、评分</td></tr>
-    <tr><td>FAQ</td><td>问答</td><td>常见问题</td></tr>
-    <tr><td>Breadcrumb</td><td>导航</td><td>面包屑</td></tr>
+    <tr><th>类型</th><th>用在哪</th><th>富摘要效果</th></tr>
+    <tr><td>Article</td><td>博客文章、新闻</td><td>作者、日期、缩略图</td></tr>
+    <tr><td>Product</td><td>产品页</td><td>价格、<a href="/posts/inventory-management.html">库存</a>、评分</td></tr>
+    <tr><td>FAQPage</td><td>FAQ 页面</td><td>搜索结果里展开问答</td></tr>
+    <tr><td>BreadcrumbList</td><td>所有页面</td><td>显示面包屑路径</td></tr>
+    <tr><td>Organization</td><td>首页</td><td><a href="/posts/brand-building.html">品牌</a>信息、logo</td></tr>
+    <tr><td>Review</td><td>评价页</td><td>星级评分</td></tr>
   </table>
-  <h2>怎么加</h2>
-  <ol>
-    <li>用 Google 的「结构化数据标记助手」生成代码</li>
-    <li>把代码加到页面 <head> 或 <body></li>
-    <li>用「富媒体搜索结果测试」验证</li>
-  </ol>
-  <h2>注意事项</h2>
+  <h2>JSON-LD 示例：一篇文章</h2>
+  <p>下面是一个 Article schema 的最小示例，可以直接套用：</p>
   <ul>
-    <li>只标记页面真实存在的内容</li>
-    <li>不要标记虚假信息（会被惩罚）</li>
-    <li>定期检查 Search Console 的「增强」报告</li>
+    <li>"@context": "https://schema.org"</li>
+    <li>"@type": "Article"</li>
+    <li>"headline": "文章标题"</li>
+    <li>"author": {"@type": "Person", "name": "作者名"}</li>
+    <li>"datePublished": "2026-12-21"</li>
+    <li>"image": "https://example.com/cover.jpg"</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>结构化数据能让搜索结果出现富摘要（评分、价格、FAQ），提升点击率。常用类型：Article、Product、FAQ、Breadcrumb。</p>
+  <p>把这段 JSON 放进 <script type="application/ld+json"> 标签里即可。注意：schema 里的内容必须和页面可见内容一致——页面没写的评分，schema 里也不能写。</p>
+  <h2>怎么加：3 种方式</h2>
+  <ol>
+    <li>手动写：在 HTML 模板里加 JSON-LD 代码（适合静态站，本站就是这样做的）</li>
+    <li>用插件：WordPress 装 Yoast <a href="/posts/seo-ranking-factors.html">SEO</a> 或 Rank Math，自动生成 schema</li>
+    <li>用工具生成：Google 的 Structured Data Markup Helper，填表后生成代码</li>
+  </ol>
+  <p>加完后用 Google 的 Rich Results Test（search.google.com/test/rich-results）测试，看有没有错误或警告。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>schema 内容和页面不一致——比如页面没有评分，schema 里写了 4.9 星，会被判作弊</li>
+    <li>用错类型——产品页用了 Article schema，Google 不会展示富摘要</li>
+    <li>JSON 格式错误——少一个逗号或引号，整个 schema 失效</li>
+    <li>重复标记——同一页面多个 schema 冲突</li>
+    <li>加了不测试——用 Rich Results Test 跑一遍再上线</li>
+  </ul>
+  <h2>schema 对 SEO 的实际影响</h2>
+  <p>schema 不直接提升排名，但通过富摘要提升点击率（CTR）。行业数据：带星级评分的搜索结果，CTR 比普通结果高 20%-30%；带 FAQ 展开的结果，CTR 提升更明显。</p>
+  <p>对电商站来说，Product schema 的「价格 + 库存 + 评分」富摘要几乎必做——这是搜索结果里最显眼的差异化。对内容站来说，Article + FAQPage + BreadcrumbList 是最实用的组合。</p>
 
     </article>
   </div>

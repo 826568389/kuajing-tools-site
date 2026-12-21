@@ -304,39 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>视频也能被搜索。这篇讲清楚：视频 SEO 的要点、怎么让视频被 Google 收录、常见错误。</p>
-<h2>视频也能被搜索</h2>
-  <p>视频不只是发在 YouTube，它也能被 Google 收录、出现在搜索结果里。做好视频 SEO，能拿到额外流量。</p>
-  <h2>视频 SEO 的要点</h2>
+  <h2>视频 SEO 为什么值得做</h2>
+  <p>视频是搜索结果的「富媒体」——Google 会在搜索结果里直接展示视频缩略图，点击率比纯文字结果高。同时 YouTube 是全球第二大搜索引擎，很多产品词在 YouTube 上的竞争比网页搜索小。</p>
+  <p>对跨境卖家来说，视频 SEO 有两个入口：一是 YouTube 搜索，二是 Google 搜索里的视频结果。两个入口的优化逻辑类似：标题、描述、缩略图、观看时长。</p>
+  <h2>视频 SEO 的 6 个要点</h2>
   <table>
-    <tr><th>要素</th><th>做法</th><th>作用</th></tr>
-    <tr><td>标题</td><td>含关键词</td><td>被搜索到</td></tr>
-    <tr><td>描述</td><td>前两行放关键词和链接</td><td>补充信息</td></tr>
-    <tr><td>字幕</td><td>上传 SRT 文件</td><td>可检索</td></tr>
-    <tr><td>缩略图</td><td>高对比、有人脸</td><td>提升点击</td></tr>
-    <tr><td>嵌入网页</td><td>在文章里嵌入视频</td><td>增加停留时间</td></tr>
+    <tr><th>要点</th><th>做法</th><th>影响</th></tr>
+    <tr><td>标题</td><td>关键词放前面，如「How to choose running shoes」</td><td>搜索排名</td></tr>
+    <tr><td>描述</td><td>前 2 行含关键词 + 链接</td><td>搜索排名 + 点击</td></tr>
+    <tr><td>缩略图</td><td>高对比、有人脸、大字标题</td><td>点击率</td></tr>
+    <tr><td>观看时长</td><td>前 30 秒留住人</td><td>排名权重</td></tr>
+    <tr><td>字幕</td><td>上传 SRT 字幕文件</td><td>可被搜索 + 无障碍</td></tr>
+    <tr><td>标签</td><td>5-10 个相关标签</td><td>辅助分类</td></tr>
   </table>
-  <h2>怎么让视频被 Google 收录</h2>
+  <h2>YouTube 视频怎么优化：5 步</h2>
   <ol>
-    <li>上传到 YouTube</li>
-    <li>在文章里嵌入视频</li>
-    <li>给视频加<a href="/posts/schema-markup.html">结构化数据</a>（VideoObject）</li>
-    <li>在 Search Console 提交</li>
+    <li>标题：把核心关键词放在前 5 个词，如「Running Shoes Review: Nike vs Asics」</li>
+    <li>描述：前 2 行写关键词 + 链接，后面写 200-300 字的展开介绍</li>
+    <li>缩略图：用 Canva 做，高对比色 + 人脸 + 3-5 个大字</li>
+    <li>字幕：上传 SRT 文件——YouTube 会自动生成，但手动上传更准确</li>
+    <li>结尾：加「相关视频」卡片，引导观众看下一个视频</li>
   </ol>
+  <h2>网页里的视频怎么优化</h2>
+  <p>如果视频嵌在自己的网站上，要做三件事：一是给视频加 VideoObject schema，让 Google 知道这是视频；二是给视频加文字稿（transcript），放在视频下方；三是用 <video> 标签而不是 iframe，加载更快。</p>
+  <p>VideoObject schema 的关键字段：name、description、thumbnailUrl、uploadDate、duration、contentUrl。用 Rich Results Test 检查。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>标题和描述没有关键词</li>
-    <li>没有字幕</li>
-    <li>视频只发在社媒，没发 YouTube</li>
+    <li>标题不含关键词——搜不到</li>
+    <li>缩略图不吸引——没人点</li>
+    <li>前 30 秒无聊——观众划走，观看时长低</li>
+    <li>不更新——频道权重下降</li>
+    <li>视频没有字幕——浪费了可搜索的文字内容</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>视频 SEO 要点：标题含关键词、描述前两行放关键词和链接、上传字幕（SRT）、缩略图高对比、在文章里嵌入视频。</p>
+  <h2>视频 SEO 的数据怎么看</h2>
+  <p>YouTube Studio 里看三个指标：点击率（CTR，目标 4%-6%）、平均观看时长（目标 > 50% 视频长度）、观众<a href="/posts/retention-strategy.html">留存</a>曲线（看哪一段掉粉最多）。</p>
+  <p><a href="/posts/google-search-console.html">Google Search Console</a> 里看「视频」搜索类型的数据——能看到视频在 Google 搜索里的展示和点击。如果视频搜索流量为 0，说明 VideoObject schema 或视频页面优化没做到位。</p>
 
     </article>
   </div>

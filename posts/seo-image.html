@@ -304,43 +304,53 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p><a href="/posts/product-photography.html">图片</a> <a href="/posts/on-page-seo.html">SEO</a> 能带来搜索流量。这篇讲清楚：四个要点、alt 怎么写、常见错误。</p>
-<h2>图片 SEO 为什么重要</h2>
-  <p>图片既能提升加载速度，也能带来搜索流量（Google 图片搜索）。做好图片 SEO，一举两得。</p>
-  <h2>图片 SEO 的四个要点</h2>
+  <h2>图片 SEO 为什么重要</h2>
+  <p>图片 SEO 有两个价值：一是图片搜索流量——Google 图片搜索每月有数十亿次查询，很多产品词在图片搜索里竞争比网页搜索小；二是页面体验——图片是页面加载最大的资源，压缩不好会拖慢 LCP，影响排名。</p>
+  <p>对电商站来说，产品图既是<a href="/posts/cro-checklist.html">转化</a>要素，也是搜索流量入口。做好图片 SEO，一举两得。</p>
+  <h2>图片 SEO 的 5 个要点</h2>
   <table>
-    <tr><th>项</th><th>做法</th><th>作用</th></tr>
-    <tr><td>alt 文本</td><td>描述性文本</td><td>图片被搜索到</td></tr>
-    <tr><td>格式</td><td>WebP</td><td>体积小、加载快</td></tr>
-    <tr><td>压缩</td><td>工具压缩</td><td>提升速度</td></tr>
-    <tr><td>CDN</td><td>加速分发</td><td>全球访问快</td></tr>
+    <tr><th>要点</th><th>做法</th><th>作用</th></tr>
+    <tr><td>alt 文本</td><td>描述图片内容，含关键词但不堆砌</td><td>图片被搜索到 + 无障碍</td></tr>
+    <tr><td>文件名</td><td>用描述性文件名，如 nike-running-shoes.jpg</td><td>Google 读取文件名</td></tr>
+    <tr><td>格式</td><td>WebP（比 JPG 小 25%-35%）</td><td>加载更快</td></tr>
+    <tr><td>尺寸</td><td>按实际显示尺寸输出，不要放大</td><td>减少流量</td></tr>
+    <tr><td>CDN</td><td>用 CDN 分发图片</td><td>全球访问更快</td></tr>
   </table>
-  <h2>alt 文本怎么写</h2>
+  <h2>alt 文本怎么写：3 个原则</h2>
+  <ol>
+    <li>描述图片里有什么：「白色运动鞋侧面图，鞋底为橡胶材质」</li>
+    <li>自然包含关键词，不堆砌：「跑步鞋 男款 透气」比「跑步鞋 跑步鞋 跑步鞋」好</li>
+    <li>装饰性图片用空 alt（alt=""）——比如分隔线、背景图</li>
+  </ol>
+  <p>alt 文本的另一个作用是无障碍——屏幕阅读器会读 alt 文本给视障用户。所以写 alt 时想着「如果我看不见图片，这句话能不能让我知道图片内容」。</p>
+  <h2>图片压缩工具与流程</h2>
   <ul>
-    <li>描述图片内容，不要堆关键词</li>
-    <li>包含关键词但不牵强</li>
-    <li>装饰性图片用空 alt</li>
+    <li>TinyPNG / TinyJPG：在线压缩，免费版每次 20 张</li>
+    <li>Squoosh：Google 出品，可调压缩质量，支持 WebP</li>
+    <li>ImageOptim（Mac）：批量压缩，拖进去就行</li>
+    <li><a href="/posts/shopify-seo.html">Shopify</a> 自带：上传后在「图片」设置里开启 WebP 自动转换</li>
   </ul>
-  <h2>图片压缩工具</h2>
-  <ul>
-    <li>TinyPNG / TinyJPG</li>
-    <li>Squoosh</li>
-    <li>ImageOptim（Mac）</li>
-  </ul>
+  <p>压缩流程：先用 Squoosh 转 WebP，质量调到 75-80，再看文件大小——大部分产品图能压到 100KB 以内，同时肉眼看不出差别。</p>
+  <h2>图片文件名与结构化数据</h2>
+  <p>文件名是 Google 读取图片内容的信号之一。把 IMG_001.jpg 改成 nike-running-shoes-blue.jpg，比改 alt 更省事。批量改文件名可以用 macOS 的「访达」批量重命名，或者用脚本。</p>
+  <p>对电商产品图，可以加 ImageObject schema 标记，告诉 Google 图片的版权、描述、URL。用 Rich Results Test 检查是否有效。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>图片太大，拖慢页面</li>
-    <li>alt 为空或堆关键词</li>
-    <li>图片文件名是 IMG_001.jpg</li>
+    <li>图片太大——一张 5MB 的图能把 LCP 拖到 5 秒以上</li>
+    <li>alt 为空或堆关键词——空 alt 浪费流量，堆砌会被判作弊</li>
+    <li>文件名是 IMG_001.jpg——Google 读不到任何信息</li>
+    <li>用 JPG 存透明背景图——应该用 PNG 或 WebP</li>
+    <li>所有图片都用同一张 alt——重复内容，没有意义</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>图片 SEO 四要点：alt 文本（描述性）、格式（WebP）、压缩（TinyPNG）、CDN 加速。alt 别堆关键词——描述图片内容就好。</p>
+  <h2>图片 SEO 的检查清单</h2>
+  <p>上线前逐项检查：alt 是否描述性、文件名是否有意义、格式是否为 WebP、尺寸是否按显示尺寸、是否开启懒加载（首屏图不要懒加载）、是否在 sitemap 里（图片 sitemap 可选）。</p>
+  <p>用 <a href="/posts/google-search-console.html">Google Search Console</a> 的「效果」报告 → 搜索类型选「图片」，可以看到图片搜索的展示和点击数据。如果图片搜索流量为 0，说明图片 SEO 没做到位。</p>
 
     </article>
   </div>

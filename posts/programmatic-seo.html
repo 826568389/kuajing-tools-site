@@ -304,42 +304,52 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>程序化 SEO 是批量生成页面做长尾流量。这篇讲清楚：怎么运作、风险、适合什么场景。</p>
-<h2>程序化 SEO 是什么</h2>
-  <p>程序化 SEO（Programmatic SEO）是用「数据库 + 模板」批量生成页面，覆盖大量<a href="/posts/long-tail-keyword.html">长尾关键词</a>。</p>
-  <p>比如「XX 城市 + XX 服务」的页面，一次生成几百个。</p>
-  <h2>怎么运作</h2>
-  <ol>
-    <li>准备<a href="/posts/schema-markup.html">结构化数据</a>（如城市列表、产品列表）</li>
-    <li>设计页面模板</li>
-    <li>批量生成页面</li>
-    <li>提交 sitemap</li>
-  </ol>
-  <h2>风险</h2>
-  <ul>
-    <li><a href="/posts/content-quality.html">内容质量</a>低会被 Google 惩罚</li>
-    <li>需要真实数据支撑，不能凭空生成</li>
-    <li>生成节奏要控制，不要一次爆发</li>
-  </ul>
-  <h2>适合什么场景</h2>
+  <h2>程序化 SEO 是什么</h2>
+  <p>程序化 SEO（Programmatic SEO）是用「模板 + 数据」批量生成大量页面——比如「[城市] + [服务]」的页面、「[产品] + [型号] + 对比」的页面。它的价值是「用一套模板覆盖大量长尾词」。</p>
+  <p>典型例子：Zapier 的「[App A] + [App B] 集成」页面、TripAdvisor 的「[城市] 酒店」页面——都是程序化 SEO。</p>
+  <h2>程序化 SEO 的 3 个前提</h2>
   <table>
-    <tr><th>场景</th><th>例子</th><th>说明</th></tr>
-    <tr><td>本地服务</td><td>「城市 + 维修」</td><td>每个城市一个页面</td></tr>
-    <tr><td>产品对比</td><td>「A vs B」</td><td>每个组合一个页面</td></tr>
-    <tr><td>目录</td><td>「行业 + 公司」</td><td>每个分类一个页面</td></tr>
+    <tr><th>前提</th><th>说明</th><th>不满足的后果</th></tr>
+    <tr><td>有真实数据</td><td>每个页面有独特的数据（价格、评分、参数）</td><td>页面重复，被判低质</td></tr>
+    <tr><td>有搜索需求</td><td>每个组合都有搜索量</td><td>生成了没人搜的页面</td></tr>
+    <tr><td>有模板</td><td>页面结构统一，内容可替换</td><td>每页都要手写，成本高</td></tr>
   </table>
-  <h2>怎么降低风险</h2>
+  <h2>搭建步骤：5 步</h2>
+  <ol>
+    <li>找「变量」：比如「城市」「产品型号」「行业」——这些变量的组合就是页面</li>
+    <li>验证搜索量：用 Keyword Planner 看「变量 A + 变量 B」有没有搜索量</li>
+    <li>建模板：一个 HTML 模板，变量用占位符（如 {{city}}）</li>
+    <li>填数据：用 CSV/数据库填每个变量的值</li>
+    <li>批量生成：用脚本把模板 + 数据渲染成 HTML 页面</li>
+  </ol>
+  <h2>怎么避免「低质内容」</h2>
+  <p>程序化 SEO 最大的风险是「页面重复、内容空洞」——Google 的「有用内容更新」会打击这类页面。避免方式：每个页面要有「独特的数据」——比如不同的价格、评分、参数、用户评价。</p>
   <ul>
-    <li>每个页面要有独特内容</li>
-    <li>先小批量测试，看收录和排名</li>
-    <li>监控 Search Console 的「已抓取未编入索引」</li>
+    <li>每个页面至少 1 个「只有这个页面才有」的数据点</li>
+    <li>页面要有「人写的」部分——比如编辑的推荐、使用建议</li>
+    <li>不要生成「零搜索量」的页面——浪费抓取预算</li>
+    <li>定期清理「没流量」的页面</li>
   </ul>
+  <h2>常见错误</h2>
+  <ul>
+    <li>生成大量「零搜索量」的页面——浪费抓取预算</li>
+    <li>页面内容重复——被判低质</li>
+    <li>没有独特数据——每个页面都一样</li>
+    <li>不内链——页面之间没有链接，爬虫找不到</li>
+    <li>一次生成太多——Google 来不及抓取</li>
+  </ul>
+  <h2>程序化 SEO 适合什么场景</h2>
+  <p>适合「有大量结构化数据 + 有长尾搜索需求」的场景：电商的「产品对比页」、旅游的「城市指南」、招聘的「职位页面」、工具的「集成页面」。</p>
+  <p>不适合「需要深度原创」的场景——比如「行业分析」「深度测评」，这些需要人写。</p>
+  <h2>程序化 SEO 的工具</h2>
+  <p>常用工具：Google Sheets（存数据）、Python/Node.js（渲染模板）、Next.js（静态生成）、Airtable（数据管理）。</p>
+  <p>对新手来说，最简单的方式是「Google Sheets + 脚本」——把数据放在表格里，用脚本生成 HTML。</p>
 
     </article>
   </div>
