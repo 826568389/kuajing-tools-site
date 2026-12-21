@@ -304,13 +304,13 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>图片 SEO 是什么</h2>
+  <h2>图片 SEO 是什么</h2>
   <p>图片 SEO 是「让图片在 Google 图片搜索里被找到」。对电商，图片搜索能带来额外流量——尤其是服装、家居、饰品这类「看图买」的品类。</p>
   <p>两个关键：Alt 文本（图片描述）+ 文件命名。</p>
   <h2>Alt 文本规则</h2>
@@ -318,30 +318,38 @@ img{max-width:100%;}
     <tr><th>规则</th><th>正确</th><th>错误</th></tr>
     <tr><td>描述内容</td><td>「黑色跑步鞋 男款 42 码」</td><td>「产品图 1」</td></tr>
     <tr><td>含关键词</td><td>「跑步鞋」</td><td>堆砌关键词</td></tr>
-    <tr><td>简洁</td><td>< 125 字符</td><td>一大段</td></tr>
+    <tr><td>简洁</td><td>一句话</td><td>一大段</td></tr>
     <tr><td>不重复</td><td>每张图不同</td><td>所有图同一个 alt</td></tr>
   </table>
+  <p>Alt 文本的「第一作用」是「无障碍」——屏幕阅读器会读 Alt 文本给视障用户。所以 Alt 文本要「描述图片内容」，而不是「堆关键词」。</p>
   <h2>文件命名</h2>
-  <ul>
+  <ol>
     <li>用描述性文件名：running-shoes-black.jpg</li>
     <li>不要用：IMG_1234.jpg</li>
     <li>用连字符，不用下划线</li>
     <li>小写字母</li>
-  </ul>
+    <li>不含空格</li>
+  </ol>
+  <p>文件名是「Google 判断图片内容」的「第二信号」——「running-shoes-black.jpg」比「IMG_1234.jpg」更容易被「图片搜索」匹配。</p>
   <h2>批量修改步骤</h2>
   <ol>
-    <li><a href="/posts/shopify-seo.html">Shopify</a> 后台「内容 → 文件」改文件名</li>
+    <li>Shopify 后台「内容 → 文件」改文件名</li>
     <li>产品页图片设置里填 Alt 文本</li>
     <li>用批量编辑应用（Bulk Image Edit）</li>
     <li>用 Screaming Frog 检查缺 Alt 的图片</li>
   </ol>
+  <p>第 4 点「Screaming Frog」是「爬虫工具」——它可以「扫描整个网站」，列出「缺 Alt 的图片」「Alt 太长的图片」。免费版能扫 500 个 URL，够小站用。</p>
   <h2>常见错误</h2>
   <ul>
     <li>Alt 空着——丢图片搜索流量</li>
-    <li>Alt 堆关键词——被判作弊</li>
-    <li>文件名 IMG_1234——没 SEO 价值</li>
-    <li>图片太大——加载慢</li>
+    <li>Alt 堆关键词——被判定为「作弊」</li>
+    <li>文件名是 IMG_1234——图片搜索匹配不到</li>
+    <li>图片太大——加载慢，影响 SEO</li>
+    <li>不压缩——移动端加载 5 秒</li>
   </ul>
+  <h2>图片格式和大小</h2>
+  <p>格式：WebP（比 JPG 小 30%）、AVIF（更小，但兼容性差）。大小：宽度 1200px 以内，文件 < 200KB。</p>
+  <p>Shopify 会自动「压缩」和「转 WebP」，但「文件名」和「Alt」要手动改。</p>
 
     </article>
   </div>

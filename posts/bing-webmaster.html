@@ -304,46 +304,48 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>为什么要做 Bing 而不是只做 Google</h2>
-  <p>Bing 在全球搜索市场份额约 3%-4%，但在美国桌面端约 8%-10%，且 Bing 的数据同时驱动 ChatGPT 的联网搜索和 Copilot。对做北美市场的<a href="/posts/independent-site-traffic.html">独立站</a>，Bing 是被低估的流量来源。</p>
+  <h2>为什么要做 Bing 而不是只做 Google</h2>
+  <p>Bing 在全球搜索市场份额约 3%-4%，但在美国桌面端约 8%-10%，且 Bing 的数据同时驱动 ChatGPT 的联网搜索和 Copilot。对做北美市场的独立站，Bing 是被低估的流量来源。</p>
   <p>更实际的好处：Bing 的站长工具（Bing Webmaster Tools）审核比 Google 快，新站几天就能被收录。</p>
   <h2>Bing Webmaster Tools 的 5 个功能</h2>
   <table>
     <tr><th>功能</th><th>用途</th><th>怎么用</th></tr>
     <tr><td>URL 提交</td><td>主动提交新页面</td><td>每天最多 10,000 条</td></tr>
     <tr><td>站点扫描</td><td>抓取诊断，看有没有错误</td><td>「Site Scan」一键跑</td></tr>
-    <tr><td><a href="/posts/keyword-research.html">关键词研究</a></td><td>看 Bing 上的搜索量</td><td>「Keyword Research」免费</td></tr>
+    <tr><td>关键词研究</td><td>看 Bing 上的搜索量</td><td>「Keyword Research」免费</td></tr>
     <tr><td>反向链接</td><td>看谁链了你</td><td>「Backlinks」报告</td></tr>
     <tr><td>SEO 报告</td><td>站点健康度评分</td><td>每周看一眼</td></tr>
   </table>
+  <p>五个功能里，「URL 提交」最实用。新站「提交 sitemap」后，Google 可能要 2-4 周才收录，Bing 通常 3-7 天——所以「新站」可以先在 Bing 上「跑起来」。</p>
   <h2>接入步骤</h2>
   <ol>
-    <li>打开 bing.com/webmasters，用 Google 账号或 Microsoft 账号登录</li>
-    <li>添加站点，验证方式选「导入 <a href="/posts/google-search-console.html">Google Search Console</a>」（最快）或加 meta 标签</li>
-    <li>提交 sitemap.xml</li>
-    <li>在「URL 提交」里手动提交 10-20 个核心页面</li>
-    <li>开启「IndexNow」——WordPress/<a href="/posts/shopify-seo.html">Shopify</a> 插件可自动推送新内容</li>
+    <li>打开 bing.com/webmasters，用 Microsoft 账号登录</li>
+    <li>添加站点：输入域名，验证所有权（3 种方式：XML 文件、meta 标签、DNS）</li>
+    <li>提交 sitemap：在「Sitemap」里填 sitemap.xml 的 URL</li>
+    <li>提交 URL：在「URL Submission」里手动提交新页面</li>
+    <li>每周看「SEO 报告」：看「抓取错误」「索引状态」</li>
   </ol>
-  <h2>Bing 的排名逻辑差异</h2>
-  <ul>
-    <li>Bing 更看重「精确关键词匹配」，标题里含关键词权重更高</li>
-    <li>Bing 对社媒信号（尤其 <a href="/posts/linkedin-marketing.html">LinkedIn</a>、Twitter）更敏感</li>
-    <li>Bing 对页面加载速度的容忍度比 Google 高</li>
-    <li>Bing 的图片搜索流量占比更高，图片 alt 要写好</li>
-  </ul>
+  <p>第 2 步「验证所有权」有三种方式：XML 文件（上传到网站根目录）、meta 标签（加到 <head>）、DNS（加一条 TXT 记录）。最简单的是「meta 标签」——加一行代码就行。</p>
+  <h2>Bing 和 Google 的差异</h2>
+  <p>Bing 的「排名因素」和 Google 略有不同：Bing 更看重「关键词在标题和正文里的出现」「页面的「年龄」」「社交信号（Facebook/Twitter 的分享）」。</p>
+  <p>所以「在 Bing 上排名好」的内容，通常是「关键词明确、标题清晰、有社交分享」的内容——这和 Google 的「语义相关」略有差异。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只做 Google，忽略 Bing——白丢 5%-10% 的北美流量</li>
+    <li>只做 Google——错过 Bing 的流量</li>
     <li>不提交 sitemap——收录慢</li>
-    <li>不验证——看不到数据</li>
-    <li>不更新——Bing 也会降权长期不更新的站</li>
+    <li>不验证所有权——用不了工具</li>
+    <li>不看「SEO 报告」——不知道抓取错误</li>
+    <li>忽略「Bing 的社交信号」——社交分享对 Bing 的排名有影响</li>
   </ul>
+  <h2>Bing 的「IndexNow」是什么</h2>
+  <p>IndexNow 是「一个协议」——你「发布内容后」，主动「通知搜索引擎」——Bing、Yandex、Seznam 都支持。它的好处是「收录快」——不用等「爬虫」来抓。</p>
+  <p>做法：在网站根目录放一个「key 文件」，然后「发布内容时」调用「IndexNow API」提交 URL。很多 CMS（WordPress、Shopify）有插件可以自动做这件事。</p>
 
     </article>
   </div>
