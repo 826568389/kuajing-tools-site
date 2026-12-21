@@ -304,37 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>AI 工作流是什么</h2>
-  <p>AI 工作流（AI Workflow）是「把 AI 接到你的工作流程里」：不是「问 AI 一句话」，而是「让 AI 自动完成一串任务」。</p>
-  <p>例：客户发邮件 → AI 分类 → 自动回复 → 复杂问题转人工。</p>
+  <h2>AI 工作流是什么</h2>
+  <p>AI 工作流（AI Workflow）是「把 AI 嵌入到「重复工作」里」——用「AI + 自动化工具」替代「人工重复劳动」。</p>
+  <p>对跨境卖家来说，「可 AI 化」的工作：写产品描述、回复客服、生成图片、分析数据。</p>
   <h2>三个可落地的场景</h2>
   <table>
-    <tr><th>场景</th><th>流程</th><th>工具</th></tr>
-    <tr><td><a href="/posts/customer-support-ai.html">客服</a></td><td>邮件 → AI 分类 → 回复</td><td>Gorgias + AI</td></tr>
-    <tr><td>内容</td><td>关键词 → AI 大纲 → 人工</td><td>ChatGPT + <a href="/posts/notion-alternatives.html">Notion</a></td></tr>
-    <tr><td>数据</td><td>订单 → AI 总结 → 日报</td><td>n8n + GPT</td></tr>
+    <tr><th>场景</th><th>AI 做什么</th><th>工具</th></tr>
+    <tr><td>产品描述</td><td>批量生成「标题 + 五点」</td><td>ChatGPT + 表格</td></tr>
+    <tr><td>客服</td><td>自动回复「常见问题」</td><td>Tidio / Intercom</td></tr>
+    <tr><td>图片</td><td>生成「场景图」「白底图」</td><td>Midjourney / 可灵</td></tr>
   </table>
-  <h2>搭建步骤</h2>
+  <h2>搭建步骤：5 步</h2>
   <ol>
-    <li>先画流程图：输入 → 处理 → 输出</li>
-    <li>选一个「重复 3 次以上」的任务</li>
-    <li>用 n8n / <a href="/posts/automation-make.html">Make</a> 搭流程</li>
-    <li>加 AI 节点（OpenAI / Claude API）</li>
-    <li>先「人在回路」——AI 做完你检查</li>
+    <li>找「重复工作」——每天「重复做」的事</li>
+    <li>拆「流程」——把工作拆成「输入 → 处理 → 输出」</li>
+    <li>选「工具」——AI（ChatGPT）+ 自动化（Zapier/Make）</li>
+    <li>试运行——先「小范围」试</li>
+    <li>优化——「人工检查」+ 「迭代提示词」</li>
   </ol>
+  <h2>AI 工作流的「人机分工」</h2>
+  <p>AI 工作流不是「完全自动化」——是「人机分工」。AI 做「初稿」「重复」，人做「审核」「决策」。</p>
+  <p>举例：产品描述——AI 写「初稿」，人「审核 + 加「真实卖点」」。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>一上来就全自动——出错没人发现</li>
-    <li>流程太复杂——调试困难</li>
-    <li>不设错误处理——失败没通知</li>
-    <li>不看成本——API 费用超预算</li>
+    <li>「全自动」——没有「人工检查」，错误多</li>
+    <li>「提示词」不固定——输出不稳定</li>
+    <li>「不测试」——直接「上线」，出错</li>
+    <li>「不迭代」——「提示词」一次写死</li>
+    <li>「过度依赖」——「AI 说什么就是什么」</li>
   </ul>
+  <h2>AI 工作流的「成本」</h2>
+  <p>AI 工作流的成本：工具订阅（ChatGPT $20/月、Zapier $20/月）+ 「人工审核」时间。</p>
+  <p>对比「纯人工」——「AI 工作流」省「初稿时间」，但「审核」还是要「人」。</p>
+  <h2>AI 工作流的「示例」：产品描述</h2>
+  <p>示例：用「ChatGPT」批量写「产品描述」——一是「准备表格」（产品名、卖点、关键词）；二是「写提示词」（「你是电商文案，写一段 100 字的产品描述，含关键词」）；三是「批量生成」；四是「人工审核」。</p>
+  <p>「人工审核」的要点：检查「事实」（参数、尺寸）、「语气」（品牌调性）、「关键词」（是否自然）。</p>
 
     </article>
   </div>

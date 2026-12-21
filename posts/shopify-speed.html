@@ -304,15 +304,15 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>为什么加载速度重要</h2>
-  <p>加载速度直接影响<a href="/posts/cro-checklist.html">转化</a>率：页面加载每慢 1 秒，转化率下降约 7%（Akamai 研究）。Google 也把「Core Web Vitals」作为<a href="/posts/seo-ranking-factors.html">排名因素</a>。</p>
-  <p><a href="/posts/shopify-seo.html">Shopify</a> 的速度优化：图片、应用、主题、字体。</p>
+  <h2>为什么加载速度重要</h2>
+  <p>加载速度直接影响转化率：页面加载每慢 1 秒，转化率下降约 7%（Akamai 研究）。Google 也把「Core Web Vitals」作为排名因素。</p>
+  <p>Shopify 的速度优化：图片、应用、主题、字体——这四个是「最大的时间消耗」。</p>
   <h2>优化清单</h2>
   <table>
     <tr><th>项目</th><th>做法</th><th>效果</th></tr>
@@ -321,21 +321,37 @@ img{max-width:100%;}
     <tr><td>主题</td><td>选轻量主题</td><td>减少代码</td></tr>
     <tr><td>字体</td><td>少用自定义字体</td><td>减少请求</td></tr>
   </table>
-  <h2>优化步骤</h2>
+  <h2>优化步骤：6 步</h2>
   <ol>
-    <li>用 PageSpeed Insights 测速（看 LCP）</li>
+    <li>用 PageSpeed Insights 测速（看 LCP）——先测基线</li>
     <li>压缩图片：用 TinyPNG 或 Shopify 的「图片优化」</li>
-    <li>删掉不用的应用</li>
-    <li>换轻量主题（如 Dawn）</li>
+    <li>删掉不用的应用——每个应用都在加载脚本</li>
+    <li>换轻量主题（如 Dawn）——不要用「功能多但慢」的主题</li>
+    <li>减少自定义字体——每个字体文件都是请求</li>
     <li>再测一次，看 LCP 是否 < 2.5s</li>
   </ol>
+  <h2>LCP 是什么</h2>
+  <p>LCP（Largest Contentful Paint，最大内容绘制）是「页面最大元素加载完成的时间」——通常是首屏的大图或标题。LCP < 2.5s 算「好」，2.5-4s 算「需改进」，> 4s 算「差」。</p>
+  <p>优化 LCP 的关键：压缩首屏大图、用 CDN、延迟加载非首屏内容。</p>
   <h2>常见错误</h2>
   <ul>
     <li>图片太大——加载慢</li>
     <li>装太多应用——脚本多</li>
     <li>主题太重——代码多</li>
     <li>不测速——不知道慢在哪</li>
+    <li>只优化首页——产品页和结账页才是转化关键</li>
   </ul>
+  <h2>Shopify 速度优化的工具</h2>
+  <p>常用工具：PageSpeed Insights（Google 官方）、GTmetrix（详细瀑布图）、Shopify 的「在线商店速度」报告（后台 → 在线商店 → 速度）。</p>
+  <p>Shopify 后台的「速度」报告会直接告诉你「哪个应用拖慢了速度」——这是最直接的优化依据。</p>
+  <h2>速度优化的优先级</h2>
+  <ol>
+    <li>第一优先：图片——压缩、WebP、懒加载</li>
+    <li>第二优先：应用——删掉不用的</li>
+    <li>第三优先：主题——换轻量主题</li>
+    <li>第四优先：字体——减少自定义字体</li>
+    <li>第五优先：第三方脚本——延迟加载（如客服、分析工具）</li>
+  </ol>
 
     </article>
   </div>
