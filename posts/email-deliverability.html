@@ -304,38 +304,44 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">营销</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>邮件进垃圾箱，写得好也白搭。这篇讲清楚：送达率的影响因素、怎么提升、常见错误。</p>
-<h2>邮件送达率为什么重要</h2>
-  <p>邮件写得好，进垃圾箱也白搭。送达率（Deliverability）决定邮件能不能到收件箱。</p>
-  <h2>影响因素</h2>
+<h2>邮件为什么进垃圾箱</h2>
+  <p>邮件送达率（Deliverability）指邮件能不能进收件箱。行业平均：营销邮件进收件箱的比例约 80%-85%，剩下的进垃圾箱或被拦截。</p>
+  <p>进垃圾箱的三大原因：① 发件<a href="/posts/domain-hosting-guide.html">域名</a>没认证；② 内容像垃圾邮件；③ 收件人互动率低。</p>
+  <h2>三个认证（必做）</h2>
   <table>
-    <tr><th>因素</th><th>说明</th></tr>
-    <tr><td>发件人信誉</td><td>历史发送记录</td></tr>
-    <tr><td>内容</td><td>是否像垃圾邮件</td></tr>
-    <tr><td>退订率</td><td>用户是否退订</td></tr>
+    <tr><th>认证</th><th>作用</th><th>怎么配</th></tr>
+    <tr><td>SPF</td><td>证明发件服务器有权发信</td><td>DNS 加 TXT 记录</td></tr>
+    <tr><td>DKIM</td><td>邮件签名，防篡改</td><td>邮件平台给的密钥</td></tr>
+    <tr><td>DMARC</td><td>告诉收件方如何处理未认证邮件</td><td>DNS 加 TXT 记录</td></tr>
   </table>
-  <h2>怎么提升</h2>
+  <h2>配置步骤</h2>
   <ol>
-    <li>用专业发件<a href="/posts/domain-hosting-guide.html">域名</a></li>
-    <li>设置 SPF/DKIM/DMARC</li>
-    <li>清理无效邮箱</li>
-    <li>内容不要像广告</li>
+    <li>在邮件平台（Klaviyo/<a href="/posts/shopify-seo.html">Shopify</a> Email）找到「域名认证」设置</li>
+    <li>按提示在域名 DNS 里加 SPF、DKIM、DMARC 记录</li>
+    <li>等 24-48 小时生效，用 mail-tester.com 测试得分（目标 8/10 以上）</li>
+    <li>用独立子域名发营销邮件（如 mail.yourdomain.com），保护主域名</li>
+    <li>清理列表：6 个月没打开过的联系人单独分组，不要直接发</li>
   </ol>
+  <h2>内容上要避免的</h2>
+  <ul>
+    <li>标题全大写、过多感叹号</li>
+    <li>图片太多、文字太少（图片占 80% 以上容易被判垃圾）</li>
+    <li>用「免费」「中奖」「100%」等敏感词</li>
+    <li>一次发太多——新域名要「预热」，从每天 50 封开始逐步增加</li>
+  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>用免费邮箱群发</li>
-    <li>不清理无效邮箱</li>
-    <li>内容全是促销</li>
+    <li>不做 SPF/DKIM——直接进垃圾箱</li>
+    <li>买<a href="/posts/email-list-building.html">邮件列表</a>——退订率、投诉率飙升</li>
+    <li>不清理列表——不活跃用户拉低整体送达率</li>
+    <li>不测试——发之前不知道会不会进垃圾箱</li>
   </ul>
-  <p>发件域名要「专业」——用 yourdomain.com，别用 gmail.com 群发。免费邮箱群发，容易被判垃圾邮件。</p>
-  <h2>详细说明</h2>
-  <p>邮件进垃圾箱，多半是「发件人信誉」问题。提升方法：用专业发件域名、设置 SPF/DKIM/DMARC、清理无效邮箱、内容别太像广告。</p>
 
     </article>
   </div>

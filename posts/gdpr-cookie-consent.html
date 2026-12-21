@@ -304,36 +304,38 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>只要你的独立站有欧盟访客，GDPR 的 Cookie 规则就适用。没有合规的同意机制，可能面临投诉与罚款。好消息是，设置并不复杂，主流建站平台都有现成方案。</p>
-  <h2>一、核心要求</h2>
-  <ul>
-    <li>非必要 Cookie 需在用户同意后才能设置</li>
-    <li>同意必须是明确、可撤回的</li>
-    <li>隐私政策要说明收集哪些数据、用途是什么</li>
-    <li>用户有权访问、更正、删除自己的数据</li>
-  </ul>
-  <h2>二、常见配置</h2>
+<h2>GDPR 对 Cookie 的要求</h2>
+  <p>GDPR 要求：在用户「明确同意」之前，不能设置跟踪 Cookie（如 <a href="/posts/analytics-setup.html">GA4</a>、Meta Pixel）。也就是说，用户点「接受」之前，你的统计代码不能加载。</p>
+  <p>罚款上限：€2,000 万或全球营收 4%。</p>
+  <h2>合规做法</h2>
   <table>
-    <tr><th>组件</th><th>作用</th></tr>
-    <tr><td>Cookie 横幅</td><td>征得用户同意</td></tr>
-    <tr><td>分类开关</td><td>区分必要与营销/分析类</td></tr>
-    <tr><td>隐私政策页</td><td>说明数据处理方式</td></tr>
-    <tr><td>数据请求入口</td><td>响应用户的访问与删除请求</td></tr>
+    <tr><th>要求</th><th>做法</th><th>反例</th></tr>
+    <tr><td>明确同意</td><td>「接受」和「拒绝」同样显眼</td><td>只有「接受」按钮</td></tr>
+    <tr><td>同意前不跟踪</td><td>拒绝后不加载 GA4/Pixel</td><td>默认加载</td></tr>
+    <tr><td>可撤回</td><td>随时能改设置</td><td>没有入口</td></tr>
+    <tr><td>记录同意</td><td>保存同意日志</td><td>不记录</td></tr>
   </table>
-  <h2>三、实施步骤</h2>
+  <h2>设置步骤</h2>
   <ol>
-    <li>梳理站点使用的所有 Cookie 与追踪工具</li>
-    <li>接入同意管理工具（CMP）</li>
-    <li>更新隐私政策并链接到页脚</li>
-    <li>定期检查新增工具是否纳入同意范围</li>
+    <li>装 Cookie 同意工具（CookieYes 免费版）</li>
+    <li>设置「拒绝」和「接受」同样显眼</li>
+    <li>配置「同意前不加载」GA4 / Meta Pixel</li>
+    <li>在页脚加「Cookie 设置」入口</li>
+    <li>记录同意日志</li>
   </ol>
-  <p>合规不是一次性工作。每次新增分析工具或广告像素，都要回头确认它是否被同意机制覆盖。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>只有「接受」按钮——违反 GDPR</li>
+    <li>同意前就加载跟踪——违规</li>
+    <li>没有撤回入口</li>
+    <li>不记录同意</li>
+  </ul>
 
     </article>
   </div>

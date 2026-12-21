@@ -304,33 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>WooCommerce 是 WordPress 的电商插件。这篇讲清楚：优缺点、适合谁、和 <a href="/posts/shopify-seo.html">Shopify</a> 怎么选。</p>
 <h2>WooCommerce 是什么</h2>
-  <h2>优缺点</h2>
+  <p>WooCommerce 是 WordPress 的电商插件，免费开源。你可以完全控制网站代码、数据、设计，但需要自己负责服务器、安全、更新。</p>
+  <p>适合：有技术能力、想要完全控制权、做内容 + 电商结合的站点。</p>
+  <h2>WooCommerce vs Shopify</h2>
   <table>
-    <tr><th>优点</th><th>缺点</th></tr>
-    <tr><td>免费开源</td><td>要自己维护</td></tr>
-    <tr><td>插件丰富</td><td>性能需要优化</td></tr>
-    <tr><td>数据自主</td><td>学习成本高</td></tr>
-    <tr><td>高度可定制</td><td>安全要自己负责</td></tr>
+    <tr><th>维度</th><th>WooCommerce</th><th>Shopify</th></tr>
+    <tr><td>费用</td><td>插件免费 + 主机 $10-50/月</td><td>$39/月起</td></tr>
+    <tr><td>技术门槛</td><td>需要维护服务器/插件</td><td>开箱即用</td></tr>
+    <tr><td>定制</td><td>完全可控</td><td>受限于主题/应用</td></tr>
+    <tr><td>支付</td><td>需自己接 Stripe/PayPal</td><td>内置</td></tr>
+    <tr><td>SEO</td><td>插件强（Yoast/RankMath）</td><td>较好</td></tr>
   </table>
-  <h2>适合谁</h2>
+  <h2>搭建步骤</h2>
+  <ol>
+    <li>买主机（SiteGround、Cloudways，$10-30/月）+ <a href="/posts/domain-hosting-guide.html">域名</a></li>
+    <li>安装 WordPress，装 WooCommerce 插件</li>
+    <li>选主题（Astra、Storefront 免费）</li>
+    <li>装必备插件：Yoast SEO、Wordfence（安全）、WP Rocket（缓存）</li>
+    <li>配置支付（Stripe、PayPal）和运费</li>
+    <li>上架商品，测试下单</li>
+  </ol>
+  <h2>维护成本</h2>
   <ul>
-    <li>有技术能力、能自己维护服务器的人</li>
-    <li>需要深度定制的卖家</li>
-    <li>想完全掌控数据的团队</li>
+    <li>主机：$10-50/月</li>
+    <li>插件：$0-200/年</li>
+    <li>维护时间：每周 1-2 小时（更新、备份、安全检查）</li>
+    <li>出问题要自己排查——没有<a href="/posts/customer-support-ai.html">客服</a></li>
   </ul>
-  <h2>和 Shopify 怎么选</h2>
-  <p>追求省心选 Shopify，追求自由度和低成本选 WooCommerce。新手建议先用 Shopify，跑通后再考虑迁移。</p>
-  <h2>详细说明</h2>
-  <p>WooCommerce 适合「有技术能力、要深度定制」的卖家。优点：免费开源、插件丰富、数据自主。缺点：要自己维护服务器、性能要优化。</p>
-  <p>另外，WooCommerce 要「选好<a href="/posts/domain-hosting-guide.html">主机</a>」——主机慢，网站就慢。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>插件装太多——网站变慢</li>
+    <li>不备份——出问题数据全丢</li>
+    <li>不更新——安全漏洞</li>
+    <li>选便宜主机——加载慢，影响<a href="/posts/cro-checklist.html">转化</a></li>
+  </ul>
 
     </article>
   </div>

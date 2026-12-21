@@ -304,38 +304,43 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">跨境</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>账号健康度是亚马逊卖家的「生命线」。这篇讲清楚：核心指标怎么看、异常怎么处理、怎么预防。</p>
-<h2>账号健康度是什么</h2>
-  <p>亚马逊账号健康度（Account Health）是衡量卖家表现的指标。指标不达标，可能导致账号被限制或封禁。</p>
-  <h2>核心指标</h2>
+<h2>账号健康度到底是什么</h2>
+  <p>亚马逊卖家后台的「账户状况」（Account Health）页面，用 4 个指标判断你的账号有没有被停的风险。它不是一个分数，而是几条硬阈值：任何一项超标，账号就可能进入「审核中」，严重时直接停用、资金冻结 90 天。</p>
+  <p>2024 年起亚马逊还把「账户状况评级」（Account Health Rating, AHR）做成 0-1,000 分的绿/黄/红三色，绿区（200 分以上）安全，黄区（100-200）要整改，红区（100 以下）随时可能被停。</p>
+  <h2>四条硬阈值</h2>
   <table>
-    <tr><th>指标</th><th>红线</th><th>说明</th></tr>
-    <tr><td>订单缺陷率（ODR）</td><td>< 1%</td><td>差评、<a href="/posts/chargeback-handling.html">拒付</a>、<a href="/posts/cross-border-returns.html">退货</a></td></tr>
-    <tr><td>迟发率</td><td>< 4%</td><td>未按时发货</td></tr>
-    <tr><td>取消率</td><td>< 2.5%</td><td>卖家取消订单</td></tr>
+    <tr><th>指标</th><th>阈值</th><th>统计口径</th><th>超标后果</th></tr>
+    <tr><td>订单缺陷率 ODR</td><td>< 1%</td><td>60 天内差评 + A-to-Z 索赔 + <a href="/posts/chargeback-handling.html">拒付</a>，除以总订单</td><td>账号审核，严重停用</td></tr>
+    <tr><td>迟发率</td><td>< 4%</td><td>30 天内晚于承诺发货日确认发货的订单占比</td><td>警告，影响 Buy Box</td></tr>
+    <tr><td>预配送取消率</td><td>< 2.5%</td><td>30 天内卖家主动取消的订单占比</td><td>警告，影响曝光</td></tr>
+    <tr><td>有效追踪率</td><td>> 95%</td><td>30 天内带有效追踪号的订单占比</td><td>限制自发货权限</td></tr>
   </table>
-  <h2>异常怎么处理</h2>
+  <p>注意：ODR 是 60 天滚动窗口，一单差评要背 2 个月；迟发率和取消率是 30 天窗口，整改见效快。</p>
+  <h2>指标超标了怎么救</h2>
   <ol>
-    <li>先查原因（哪个指标出问题、哪个订单）</li>
-    <li>整改（改流程、改产品、改<a href="/posts/cross-border-logistics.html">物流</a>）</li>
-    <li>写申诉信（POA），说明原因、措施、预防</li>
-    <li>跟进结果</li>
+    <li>先定位：账户状况页面点进具体指标，看是哪几个订单触发的（订单号、原因）</li>
+    <li>止血：如果是<a href="/posts/cross-border-logistics.html">物流</a>问题，立刻换承运商或改发货时效设置；如果是产品问题，先下架该 SKU</li>
+    <li>处理源头：给差评买家发站内信（注意不要索评、不要提补偿换删评），走 A-to-Z 申诉</li>
+    <li>写 POA（行动计划）：三段式——根因（Root Cause）、即时纠正（Immediate Corrective Action）、预防措施（Preventive Measures），每段要有具体动作和数字</li>
+    <li>提交申诉：账户状况页面 → 「提交申诉」，一般 1-3 个工作日出结果，被拒可再补材料</li>
   </ol>
-  <h2>预防措施</h2>
+  <h2>POA 怎么写才不被拒</h2>
+  <p>亚马逊审核员每天看几百份 POA，最反感的是「我们会加强管理」这种空话。合格的一段长这样：「根因：我们 3 月 1-15 日使用某货代，其美国尾程平均延误 6 天，导致 14 单迟发。即时纠正：已更换为 XX 物流，承诺时效由 5 天改为 3 天，14 单已逐一联系买家致歉。预防措施：设置发货预警——订单超过 24 小时未出库自动提醒；每周一导出迟发报告复核。」</p>
+  <p>每条措施都要能被验证：有工具名、有频率、有负责人。</p>
+  <h2>常见错误</h2>
   <ul>
-    <li>及时发货</li>
-    <li>做好产品<a href="/posts/quality-control.html">质检</a></li>
-    <li>及时回复客户消息</li>
-    <li>定期看账号健康度</li>
+    <li>从来不看账户状况页面——超标了 2 周才发现</li>
+    <li>差评不回复——ODR 里的差评只要买家不改，就一直算</li>
+    <li>用「催好评」邮件——违反评论政策，直接吃违规</li>
+    <li>POA 只写态度不写数字——90% 会被模板化拒绝</li>
+    <li>被停后反复提交同一份 POA——每拒一次，下一次审核更严</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>账号健康度要「每周看一次」。重点看三个指标：订单缺陷率（ODR）、迟发率、取消率。如果某项接近红线，立刻查原因。整改后写一份 POA（行动计划）。</p>
 
     </article>
   </div>

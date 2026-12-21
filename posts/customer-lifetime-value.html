@@ -310,31 +310,31 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>LTV 怎么算</h2>
-  <p>LTV（客户终身价值）是一个客户在整个生命周期里给你带来的利润。公式：LTV = 客单价 × 购买频次 × 毛利率 × 生命周期。</p>
-  <p>LTV 是判断「能不能投广告」的核心指标：如果 LTV > 3 × CAC（获客成本），就可以放心投放。</p>
-  <h2>举个例子</h2>
+<h2>LTV 到底是什么</h2>
+  <p>LTV（Customer Lifetime Value，客户终身价值）是「一个客户在你这里总共会花多少钱」——不是一次订单的金额，而是他整个生命周期里所有订单的毛利总和。</p>
+  <p>它决定了「你能花多少钱获客」：LTV $60，获客成本 $20 就是健康的；LTV $20，获客成本 $20 就是白干。</p>
+  <h2>怎么算</h2>
   <table>
-    <tr><th>项目</th><th>数值</th></tr>
-    <tr><td>客单价</td><td>$50</td></tr>
-    <tr><td>年购买频次</td><td>2 次</td></tr>
-    <tr><td>毛利率</td><td>40%</td></tr>
-    <tr><td>平均生命周期</td><td>2 年</td></tr>
-    <tr><td>LTV</td><td>$50 × 2 × 40% × 2 = $80</td></tr>
+    <tr><th>算法</th><th>公式</th><th>示例</th></tr>
+    <tr><td>简单版</td><td>客单价 × 毛利率 × 复购次数</td><td>$60 × 40% × 2.5 = $60</td></tr>
+    <tr><td>按时间</td><td>客单价 × 毛利率 × (1 ÷ 流失率)</td><td>月流失 10% → 10 个月</td></tr>
+    <tr><td>分群</td><td>按首单渠道分别算</td><td>Meta 客户 vs Google 客户</td></tr>
   </table>
-  <p>如果 CAC 是 $25，LTV/CAC = 3.2，说明投放是健康的。</p>
-  <h2>提高 LTV 的 3 个方法</h2>
+  <p>注意：要用「毛利」而不是「营收」算——营收算出来的 LTV 虚高，会让你误判「还能加预算」。</p>
+  <h2>提升 LTV 的 4 个杠杆</h2>
   <ol>
-    <li>提高复购：邮件营销、会员体系、订阅制</li>
-    <li>提高客单价：捆绑销售、升级款、加购推荐</li>
-    <li>延长生命周期：售后关怀、社区运营</li>
+    <li>算清当前 LTV：从 <a href="/posts/shopify-seo.html">Shopify</a> 拉「订单数、客单价、毛利」</li>
+    <li>提高复购：购后<a href="/posts/shopify-email-flow.html">邮件流</a>（签收后 3/7/14 天）、<a href="/posts/membership-site.html">会员</a>积分、<a href="/posts/subscription-model.html">订阅</a>制</li>
+    <li>提高客单价：捆绑销售、结账加购、满减门槛</li>
+    <li>降低流失：60 天未购买发召回邮件，问原因 + 给优惠</li>
+    <li>每月看一次 LTV 趋势，对比上月</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>只看客单价——忽略了复购和生命周期</li>
-    <li>不算毛利率——用营收算 LTV，高估了价值</li>
-    <li>LTV/CAC < 1——投一单亏一单</li>
-    <li>不提高 LTV——只拉新，不留存</li>
+    <li>用营收算 LTV——数字虚高，实际在亏</li>
+    <li>只看首单——低估 LTV，不敢投放</li>
+    <li>不提升复购——LTV 永远只有一单</li>
+    <li>不追踪——不知道 LTV 在涨还是在跌</li>
   </ul>
 
     </article>

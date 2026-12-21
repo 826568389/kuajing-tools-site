@@ -304,35 +304,37 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>AI 工作流是把重复工作交给 AI。这篇讲清楚：哪些环节适合<a href="/posts/automation-workflow.html">自动化</a>、用什么工具、怎么从最简单的开始。</p>
 <h2>AI 工作流是什么</h2>
-  <p>AI 工作流是把重复的工作交给 AI 自动完成。比如自动写稿、自动翻译、自动回复客服。</p>
-  <h2>常见场景</h2>
+  <p>AI 工作流（AI Workflow）是「把 AI 接到你的工作流程里」：不是「问 AI 一句话」，而是「让 AI 自动完成一串任务」。</p>
+  <p>例：客户发邮件 → AI 分类 → 自动回复 → 复杂问题转人工。</p>
+  <h2>三个可落地的场景</h2>
   <table>
-    <tr><th>场景</th><th>工具</th><th>效果</th></tr>
-    <tr><td>客服</td><td>聊天机器人</td><td>自动回复常见问题</td></tr>
-    <tr><td>翻译</td><td>AI 翻译</td><td>多语言内容</td></tr>
-    <tr><td>写作</td><td><a href="/posts/ai-writing-tools.html">AI 写作</a></td><td>初稿</td></tr>
-    <tr><td>数据整理</td><td>脚本</td><td>自动处理</td></tr>
+    <tr><th>场景</th><th>流程</th><th>工具</th></tr>
+    <tr><td><a href="/posts/customer-support-ai.html">客服</a></td><td>邮件 → AI 分类 → 回复</td><td>Gorgias + AI</td></tr>
+    <tr><td>内容</td><td>关键词 → AI 大纲 → 人工</td><td>ChatGPT + <a href="/posts/notion-alternatives.html">Notion</a></td></tr>
+    <tr><td>数据</td><td>订单 → AI 总结 → 日报</td><td>n8n + GPT</td></tr>
   </table>
-  <h2>怎么搭建</h2>
+  <h2>搭建步骤</h2>
   <ol>
-    <li>找出重复性高的任务</li>
-    <li>选合适的工具</li>
-    <li>小范围测试</li>
-    <li>逐步扩展</li>
+    <li>先画流程图：输入 → 处理 → 输出</li>
+    <li>选一个「重复 3 次以上」的任务</li>
+    <li>用 n8n / <a href="/posts/automation-make.html">Make</a> 搭流程</li>
+    <li>加 AI 节点（OpenAI / Claude API）</li>
+    <li>先「人在回路」——AI 做完你检查</li>
   </ol>
-  <h2>建议</h2>
-  <p>从最简单的任务开始，跑通后再扩展。不要一开始就搭复杂的工作流。</p>
-  <h2>详细说明</h2>
-  <p>搭 AI 工作流，从「最耗时的环节」开始。比如你每天花 2 小时写邮件，那就先自动化邮件。用 <a href="/posts/automation-zapier.html">Zapier</a> 或 <a href="/posts/automation-make.html">Make</a> 把「收到询盘 → AI 生成回复草稿 → 你审核发送」串起来。</p>
-  <p>搭 AI 工作流，从「最耗时的环节」开始。用 Zapier 或 Make 把「收到询盘 → AI 生成回复草稿 → 你审核发送」串起来。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>一上来就全自动——出错没人发现</li>
+    <li>流程太复杂——调试困难</li>
+    <li>不设错误处理——失败没通知</li>
+    <li>不看成本——API 费用超预算</li>
+  </ul>
 
     </article>
   </div>

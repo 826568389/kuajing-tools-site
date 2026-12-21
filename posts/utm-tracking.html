@@ -304,36 +304,39 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p><a href="/posts/analytics-setup.html">UTM</a> 参数用来追踪流量来源。这篇讲清楚：常用参数、怎么用、常见错误。</p>
-<h2>UTM 参数是什么</h2>
-  <p>UTM 参数是加在链接后面的标记，用来追踪流量来源。</p>
-  <h2>常用参数</h2>
+<h2>UTM 参数怎么用</h2>
+  <p>UTM 是「给链接打标签」，让 <a href="/posts/analytics-setup.html">GA4</a> 知道流量从哪来。格式：`?utm_source=facebook&utm_medium=cpc&utm_campaign=black_friday`。</p>
+  <p>没有 UTM，GA4 会把所有社媒流量归为「referral」，分不清是哪个平台、哪条内容。</p>
+  <h2>五个参数</h2>
   <table>
-    <tr><th>参数</th><th>说明</th></tr>
-    <tr><td>utm_source</td><td>来源（如 google）</td></tr>
-    <tr><td>utm_medium</td><td>媒介（如 cpc）</td></tr>
-    <tr><td>utm_campaign</td><td>活动名</td></tr>
+    <tr><th>参数</th><th>必填</th><th>说明</th></tr>
+    <tr><td>utm_source</td><td>是</td><td>来源（facebook/google）</td></tr>
+    <tr><td>utm_medium</td><td>是</td><td>媒介（cpc/email/social）</td></tr>
+    <tr><td>utm_campaign</td><td>是</td><td>活动名</td></tr>
+    <tr><td>utm_content</td><td>否</td><td>区分素材</td></tr>
+    <tr><td>utm_term</td><td>否</td><td>关键词</td></tr>
   </table>
-  <h2>怎么用</h2>
+  <h2>使用步骤</h2>
   <ol>
-    <li>给每个渠道加 UTM</li>
-    <li>在分析工具看来源</li>
-    <li>对比效果</li>
+    <li>用 Google 的 Campaign URL Builder 生成链接</li>
+    <li>把链接放到社媒/邮件/广告里</li>
+    <li>在 GA4「流量获取」报告里看数据</li>
+    <li>统一命名规范（小写、下划线）</li>
+    <li>每月检查「未设置」的流量</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>不加 UTM，不知道来源</li>
-    <li>参数命名不统一</li>
+    <li>大小写混用——数据分散</li>
+    <li>用中文——部分工具不识别</li>
+    <li>不统一命名——数据乱</li>
+    <li>忘记加——流量归为 referral</li>
   </ul>
-  <p>UTM 参数要「命名统一」——utm_source 统一用小写、统一用「google」不用「Google」。命名混乱，数据没法对比。</p>
-  <h2>详细说明</h2>
-  <p>UTM 参数：utm_source（来源）、utm_medium（媒介）、utm_campaign（活动名）。给每个渠道加 UTM，在分析工具看来源，对比效果。</p>
 
     </article>
   </div>

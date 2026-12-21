@@ -310,37 +310,33 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>跨境订单欺诈的 5 个信号</h2>
-  <p>跨境卖家最常见的欺诈是「信用卡盗刷」和「虚假退货」。前者导致拒付（chargeback），后者直接损失货物。识别欺诈的关键是看「订单行为是否异常」。</p>
+<h2>欺诈为什么防不住</h2>
+  <p>跨境卖家的支付欺诈主要有三种：盗刷卡下单、<a href="/posts/chargeback-handling.html">拒付</a>（Chargeback）、<a href="/posts/cross-border-returns.html">退货</a>欺诈。行业数据：<a href="/posts/independent-site-traffic.html">独立站</a>拒付率平均 0.5%-1%，电子/虚拟品类可达 2%-5%。</p>
+  <p>一次拒付，你损失的不仅是货值，还有 $15-25 的拒付手续费，拒付率超过 1% 还可能被支付网关封号。</p>
+  <h2>六个欺诈信号</h2>
   <table>
-    <tr><th>信号</th><th>说明</th><th>风险</th></tr>
-    <tr><td>订单金额突然变大</td><td>新客户第一单就买高价商品</td><td>高</td></tr>
-    <tr><td>收货地址与账单地址不符</td><td>尤其是跨州、跨国的地址</td><td>中</td></tr>
-    <tr><td>要求加急发货</td><td>骗子希望在你反应过来前发货</td><td>高</td></tr>
-    <tr><td>邮箱是临时邮箱</td><td>如 @mailinator.com 等</td><td>高</td></tr>
-    <tr><td>同一 IP 多个订单</td><td>可能是盗刷团伙</td><td>高</td></tr>
+    <tr><th>信号</th><th>说明</th><th>处理</th></tr>
+    <tr><td>大额订单</td><td>突然下大单，且是新客户</td><td>人工审核</td></tr>
+    <tr><td>地址不符</td><td>账单地址和收货地址完全不同</td><td>发验证邮件</td></tr>
+    <tr><td>多张卡</td><td>同一 IP / 同一邮箱多张卡</td><td>拒绝</td></tr>
+    <tr><td>加急</td><td>要求最快发货、催得急</td><td>警惕</td></tr>
+    <tr><td>邮箱异常</td><td>临时邮箱、随机字符</td><td>降级处理</td></tr>
+    <tr><td>高客单+低客单混买</td><td>一次买很多件</td><td>人工确认</td></tr>
   </table>
-  <h2>5 个风控要点</h2>
+  <h2>防欺诈步骤</h2>
   <ol>
-    <li>地址验证（AVS）：要求信用卡账单地址与收货地址一致</li>
-    <li>3D Secure：对高风险订单强制验证</li>
-    <li>设置金额阈值：超过 $200 的订单人工审核</li>
-    <li>黑名单：把拒付过的邮箱、地址、IP 加入黑名单</li>
-    <li>物流签收：高客单商品要求签收确认（Signature Confirmation）</li>
+    <li>开 3D Secure——Stripe 的 Radar 可自动判断风险</li>
+    <li>设置「高风险订单」人工审核：大额、地址不符的订单先审</li>
+    <li>保留发货凭证：<a href="/posts/cross-border-logistics.html">物流</a>单号、签收记录、沟通记录</li>
+    <li>收到拒付 7 天内提交证据申诉</li>
+    <li>拒付率 > 1% 时检查是不是有盗刷团伙</li>
   </ol>
-  <h2>工具</h2>
-  <ul>
-    <li>Stripe Radar：内置风控，按交易额收费</li>
-    <li>Signifyd：专门的电商风控，拒付包赔</li>
-    <li>Shopify Fraud Filter：免费，基础规则</li>
-    <li>NoFraud：按订单收费，适合中小卖家</li>
-  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>只看订单金额——小额订单也可能是测试盗刷</li>
-    <li>不设人工审核——高客单订单自动发货，拒付后追不回来</li>
-    <li>不记录拒付原因——同样的欺诈模式会重复出现</li>
-    <li>不做地址验证——AVS 是最基础也最有效的风控</li>
+    <li>不开 3D Secure——盗刷拒付率翻倍</li>
+    <li>不审核大额订单——被骗</li>
+    <li>不保留凭证——拒付申诉失败</li>
+    <li>拒付不申诉——默认认输</li>
   </ul>
 
     </article>

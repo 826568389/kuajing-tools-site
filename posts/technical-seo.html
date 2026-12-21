@@ -304,42 +304,40 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>技术 SEO 是网站能被收录的基础。这篇讲清楚：10 项检查、怎么检查、常见错误。</p>
-<h2>技术 SEO 清单</h2>
-  <p>技术 SEO 是网站能被收录、被理解的基础。网站被收录前必须检查这 10 项。</p>
-  <h2>10 项检查</h2>
+<h2>技术 SEO 是什么</h2>
+  <p>技术 SEO（Technical SEO）是「让搜索引擎能爬取、理解、索引你的网站」。它不直接提升排名，但做不好，内容再好也排不上去。</p>
+  <p>核心：可抓取、可索引、速度快、移动友好、<a href="/posts/schema-markup.html">结构化数据</a>。</p>
+  <h2>技术 SEO 清单</h2>
+  <table>
+    <tr><th>项目</th><th>检查</th><th>工具</th></tr>
+    <tr><td>robots.txt</td><td>不屏蔽重要页面</td><td>Search Console</td></tr>
+    <tr><td>sitemap</td><td>提交 sitemap.xml</td><td>Search Console</td></tr>
+    <tr><td>HTTPS</td><td>全站 HTTPS</td><td>浏览器</td></tr>
+    <tr><td>速度</td><td>LCP < 2.5s</td><td>PageSpeed Insights</td></tr>
+    <tr><td>移动</td><td>移动友好</td><td>Search Console</td></tr>
+    <tr><td>结构化数据</td><td>Schema 标记</td><td>Rich Results Test</td></tr>
+  </table>
+  <h2>排查步骤</h2>
   <ol>
-    <li>robots.txt 正确</li>
-    <li>sitemap 提交</li>
-    <li>HTTPS</li>
-    <li>移动适配</li>
-    <li>加载速度</li>
-    <li>无死链</li>
-    <li>canonical 正确</li>
-    <li><a href="/posts/schema-markup.html">结构化数据</a></li>
-    <li>hreflang（<a href="/posts/shopify-multilingual.html">多语言</a>）</li>
-    <li>404 页面</li>
+    <li>在 Search Console 看「网页索引」：哪些没被索引</li>
+    <li>用 Screaming Frog 扫一遍：死链、重定向、缺 meta</li>
+    <li>用 PageSpeed Insights 看速度</li>
+    <li>修「未索引」的原因（robots、noindex、重复内容）</li>
+    <li>提交 sitemap，等 1-2 周看收录</li>
   </ol>
-  <h2>怎么检查</h2>
-  <ul>
-    <li>Search Console</li>
-    <li>Screaming Frog</li>
-    <li>PageSpeed Insights</li>
-  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>robots.txt 屏蔽了整站</li>
-    <li>没有 sitemap</li>
-    <li>死链不清理</li>
+    <li>robots.txt 屏蔽了重要页面</li>
+    <li>不提交 sitemap</li>
+    <li>页面加载慢</li>
+    <li>重复内容没 canonical</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>技术 SEO 10 项检查：robots.txt、sitemap、HTTPS、移动适配、加载速度、死链、canonical、结构化数据、hreflang、404 页面。用 Search Console 和 Screaming Frog 检查。</p>
 
     </article>
   </div>

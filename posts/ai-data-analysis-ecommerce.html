@@ -304,46 +304,43 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>数据本身不会说话，关键是能否从中得出结论。AI 可以辅助分析，帮你更快地从报表里找到问题与机会。</p>
-  <h2>一、分析流程</h2>
-  <ol>
-    <li>明确要回答的问题</li>
-    <li>准备干净的数据</li>
-    <li>用 AI 做初步解读</li>
-    <li>验证结论并制定行动</li>
-  </ol>
-  <h2>二、提问示例</h2>
+<h2>AI 能帮你分析什么数据</h2>
+  <p>AI（ChatGPT、Claude）擅长做三件事：① 解释数据（「这个转化率算高还是低」）；② 找规律（「哪个渠道的<a href="/posts/customer-lifetime-value.html">复购</a>率最高」）；③ 写公式/脚本（<a href="/posts/excel-vs-sheets.html">Excel</a>、SQL、Python）。</p>
+  <p>它不擅长：替你做决策、预测未来（没有你的业务背景）。</p>
+  <h2>三个实用场景</h2>
   <table>
-    <tr><th>问题</th><th>目的</th></tr>
-    <tr><td>哪个渠道转化率下降最多</td><td>定位问题</td></tr>
-    <tr><td>客单价与复购的关系</td><td>发现机会</td></tr>
-    <tr><td>广告花费与销售额的关联</td><td>评估投放</td></tr>
+    <tr><th>场景</th><th>怎么用</th><th>工具</th></tr>
+    <tr><td>看懂报表</td><td>把 <a href="/posts/analytics-setup.html">GA4</a>/<a href="/posts/shopify-seo.html">Shopify</a> 导出 CSV，让 AI 总结「3 个异常」</td><td>ChatGPT + 上传文件</td></tr>
+    <tr><td>写 Excel 公式</td><td>描述需求，AI 给公式</td><td>ChatGPT</td></tr>
+    <tr><td>分群分析</td><td>让 AI 按 RFM 给客户分群</td><td>Python / Excel</td></tr>
   </table>
-  <h2>三、注意事项</h2>
-  <ul>
-    <li>数据要准确，垃圾进垃圾出</li>
-    <li>AI 的结论需要人工验证</li>
-    <li>关注相关性不等于因果</li>
-    <li>敏感数据注意脱敏</li>
-  </ul>
-  <p>AI 是分析助手，最终决策仍要基于业务理解。把 AI 的解读当作「第二意见」，能帮你发现容易忽略的角度。</p>
-  <h2>四、详细说明：AI 能做什么、不能做什么</h2>
-  <p>AI 擅长的是「快速整理和初步解读」：把一堆数据总结成几个要点，指出异常值，提出可能的原因。但它不擅长「判断业务优先级」——哪个问题最值得解决，需要结合你的业务理解和资源情况。</p>
-  <p>所以，用 AI 做分析的正确方式是：让它帮你快速看懂数据，然后你来做决策。把 AI 的结论当作「第二意见」，而不是「最终答案」。</p>
-  <h2>五、实操补充</h2>
+  <h2>一个可复用的分析流程</h2>
   <ol>
-    <li>先明确你要回答的业务问题；</li>
-    <li>准备干净的数据表，去掉无关字段；</li>
-    <li>让 AI 做初步解读，列出关键发现；</li>
-    <li>人工验证结论，避免「相关性当因果」；</li>
-    <li>把有效的分析模板保存下来复用。</li>
+    <li>从 Shopify 导出订单 CSV（订单号、日期、金额、渠道、客户邮箱）</li>
+    <li>上传给 AI，提示：「按渠道统计订单数、客单价、复购率，找出表现最好和最差的渠道」</li>
+    <li>让 AI 输出表格 + 3 条结论</li>
+    <li>人工核对数字（AI 偶尔算错）</li>
+    <li>把结论变成行动：砍掉差的渠道，加大好的渠道预算</li>
   </ol>
+  <h2>提示词模板</h2>
+  <ul>
+    <li>「这是我 Shopify 的订单数据，请按 [维度] 统计 [指标]，用表格输出，并指出 3 个异常」</li>
+    <li>「帮我写一个 Excel 公式，计算每个客户的复购次数」</li>
+    <li>「用 RFM 模型给这些客户分群，给出每群的运营建议」</li>
+  </ul>
+  <h2>常见错误</h2>
+  <ul>
+    <li>直接信 AI 的数字——要人工核对</li>
+    <li>数据没清洗——重复订单、测试订单混进去</li>
+    <li>问太宽泛——「帮我分析一下」得不到有用答案</li>
+    <li>不做行动——分析完不落地，等于没分析</li>
+  </ul>
 
     </article>
   </div>

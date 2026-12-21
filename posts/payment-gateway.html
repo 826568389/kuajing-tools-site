@@ -310,29 +310,31 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>收款通道怎么选</h2>
-  <p>跨境收款通道主要有三类：信用卡通道（Stripe、PayPal）、平台收款（PingPong、Payoneer）、本地钱包（东南亚、拉美）。选哪个看你的市场、客单价、客户习惯。</p>
-  <h2>对比</h2>
+<h2>支付网关怎么选</h2>
+  <p>支付网关（Payment Gateway）是「处理信用卡支付的工具」。<a href="/posts/independent-site-traffic.html">独立站</a>常用的：Stripe、PayPal、Square、2Checkout。</p>
+  <p>选网关看：费率、支持的支付方式、<a href="/posts/risk-management.html">风控</a>、结算周期。</p>
+  <h2>主流网关对比</h2>
   <table>
-    <tr><th>通道</th><th>费率</th><th>适合</th><th>特点</th></tr>
-    <tr><td>Stripe</td><td>2.9% + $0.30</td><td>欧美、独立站</td><td>信用卡、Apple Pay</td></tr>
-    <tr><td>PayPal</td><td>3.4%-4.4% + 固定费</td><td>欧美、中等客单</td><td>买家信任度高</td></tr>
-    <tr><td>PingPong</td><td>0.3%-1%</td><td>平台回款、B2B</td><td>提现便宜</td></tr>
-    <tr><td>Payoneer</td><td>0-1%</td><td>平台回款、B2B</td><td>多币种账户</td></tr>
+    <tr><th>网关</th><th>费率</th><th>特点</th></tr>
+    <tr><td>Stripe</td><td>2.9% + $0.30</td><td>开发友好、风控强</td></tr>
+    <tr><td>PayPal</td><td>2.9%-3.49% + $0.49</td><td>买家信任度高</td></tr>
+    <tr><td>Square</td><td>2.9% + $0.30</td><td>线下 + 线上</td></tr>
+    <tr><td>2Checkout</td><td>5.5% + $0.50</td><td>支持高风险品类</td></tr>
   </table>
-  <h2>怎么组合</h2>
+  <h2>配置步骤</h2>
   <ol>
-    <li>独立站：Stripe + PayPal 同时开</li>
-    <li>东南亚：加 GrabPay、Mercado Pago 等本地钱包</li>
-    <li>平台回款：PingPong 或 Payoneer</li>
-    <li>高客单：加 3D Secure 验证</li>
+    <li>在 <a href="/posts/shopify-seo.html">Shopify</a> 后台「设置 → 付款」</li>
+    <li>选「添加支付方式」→ Stripe / PayPal</li>
+    <li>填 API 密钥</li>
+    <li>开启「3D Secure」</li>
+    <li>测试一笔订单</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>只开一个通道——用户想付钱付不了</li>
-    <li>不算法定费率——利润被手续费吃掉</li>
-    <li>不开 3D Secure——拒付率高</li>
-    <li>不对比费率——不同通道费率差 1%-2%</li>
+    <li>只接一个网关——流失客户</li>
+    <li>不开 3D Secure——<a href="/posts/chargeback-handling.html">拒付</a>率高</li>
+    <li>不测试——支付失败</li>
+    <li>不看费率——成本高</li>
   </ul>
 
     </article>

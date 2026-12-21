@@ -304,47 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>GA4 取代了旧版 Universal Analytics，数据模型和报表方式都有变化。做好电商追踪设置，才能看清用户行为与转化路径。</p>
-  <h2>一、关键事件</h2>
+<h2>GA4 电商跟踪要装什么</h2>
+  <p>GA4 的电商跟踪（Ecommerce）能看：商品曝光、加购、结账、购买，以及每个环节的<a href="/posts/churn-reduction.html">流失</a>。装好之后，你才知道「钱花在哪、流失在哪」。</p>
+  <p><a href="/posts/shopify-seo.html">Shopify</a> 卖家最简单的方式：用 Google & YouTube 官方插件，自动装 GA4 并开启电商事件。</p>
+  <h2>必须开启的事件</h2>
   <table>
-    <tr><th>事件</th><th>含义</th></tr>
-    <tr><td>view_item</td><td>浏览产品</td></tr>
-    <tr><td>add_to_cart</td><td>加入购物车</td></tr>
-    <tr><td>begin_checkout</td><td>开始结账</td></tr>
-    <tr><td>purchase</td><td>完成购买</td></tr>
+    <tr><th>事件</th><th>触发</th><th>用途</th></tr>
+    <tr><td>view_item</td><td>浏览商品页</td><td>看商品页流量</td></tr>
+    <tr><td>add_to_cart</td><td>加入购物车</td><td>加购率</td></tr>
+    <tr><td>begin_checkout</td><td>进入结账</td><td>结账率</td></tr>
+    <tr><td>purchase</td><td>完成购买</td><td><a href="/posts/cro-checklist.html">转化</a>、营收</td></tr>
+    <tr><td>view_item_list</td><td>浏览分类页</td><td>分类页效果</td></tr>
   </table>
-  <h2>二、设置步骤</h2>
+  <h2>安装步骤（Shopify）</h2>
   <ol>
-    <li>在网站安装 GA4 代码</li>
-    <li>开启增强型电商</li>
-    <li>配置转化事件</li>
-    <li>验证数据是否正常上报</li>
+    <li>Shopify 后台「应用」搜索「Google & YouTube」，安装</li>
+    <li>在插件里连接 GA4 媒体资源（Measurement ID: G-XXXXXXX）</li>
+    <li>开启「增强型电商」（Enhanced Ecommerce）</li>
+    <li>在 GA4 后台「管理 → 数据流」确认事件已收到</li>
+    <li>用 GA4 的「调试视图」（DebugView）测试一笔订单</li>
+    <li>设置转化事件：把 purchase 标记为「关键事件」</li>
   </ol>
-  <h2>三、常见问题</h2>
+  <h2>验证与排错</h2>
   <ul>
-    <li>事件重复上报</li>
-    <li>转化事件未标记</li>
-    <li>数据延迟导致误判</li>
-    <li>跨域追踪未配置</li>
+    <li>GA4 实时报告看有没有 purchase 事件</li>
+    <li>对比 Shopify 订单数和 GA4 的 purchase 数，差异 > 10% 要查</li>
+    <li>常见原因：广告拦截插件、Cookie 同意未接受、跳转支付页面丢参数</li>
+    <li>用 Google Tag Assistant 检查标签是否触发</li>
   </ul>
-  <p>设置完成后，用实时报表验证数据。数据准确是分析的前提。</p>
-  <h2>四、详细说明：GA4 和旧版的最大区别</h2>
-  <p>GA4 采用「事件驱动」的数据模型，所有用户行为都记录为事件，而不是像旧版那样分成页面浏览、会话等不同类型。这意味着你可以更灵活地定义转化，但也需要重新配置追踪。</p>
-  <p>另一个区别是 GA4 不保留历史数据的长周期明细，所以设置完成后要尽快验证数据准确性，避免上线很久才发现数据有问题。</p>
-  <h2>五、实操补充</h2>
-  <ol>
-    <li>在网站安装 GA4 代码，确认实时报表有数据；</li>
-    <li>开启增强型电商，配置 view_item、add_to_cart、purchase 等事件；</li>
-    <li>把关键事件标记为转化；</li>
-    <li>用调试工具验证事件是否正确上报；</li>
-    <li>设置数据保留期限，避免数据过期。</li>
-  </ol>
+  <h2>常见错误</h2>
+  <ul>
+    <li>只装 GA4 不开电商事件——看不到转化</li>
+    <li>不设关键事件——GA4 不知道什么是转化</li>
+    <li>不验证——装完就以为好了</li>
+    <li>不看数据——装了不看等于没装</li>
+  </ul>
 
     </article>
   </div>

@@ -304,48 +304,39 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>UTM 参数是追踪流量来源的标准方法。但如果命名不统一，同一个渠道会出现多种写法，数据就没法对比分析。</p>
-  <h2>一、五个参数</h2>
+<h2>为什么需要 UTM 命名规范</h2>
+  <p>UTM 参数是「给链接打标签」，让 <a href="/posts/analytics-setup.html">GA4</a> 知道流量从哪来。但如果命名不统一——「Facebook」「facebook」「fb」——GA4 会把它们当成 3 个不同渠道，数据就乱了。</p>
+  <p>统一命名规范，是「数据可对比」的前提。</p>
+  <h2>命名规范表</h2>
   <table>
-    <tr><th>参数</th><th>含义</th></tr>
-    <tr><td>utm_source</td><td>来源平台</td></tr>
-    <tr><td>utm_medium</td><td>媒介类型</td></tr>
-    <tr><td>utm_campaign</td><td>活动名称</td></tr>
-    <tr><td>utm_content</td><td>内容变体</td></tr>
-    <tr><td>utm_term</td><td>关键词</td></tr>
+    <tr><th>参数</th><th>规范</th><th>示例</th></tr>
+    <tr><td>utm_source</td><td>小写、平台名</td><td>facebook、google、newsletter</td></tr>
+    <tr><td>utm_medium</td><td>小写、媒介类型</td><td>cpc、email、social、referral</td></tr>
+    <tr><td>utm_campaign</td><td>小写、下划线、含时间</td><td>black_friday_2026</td></tr>
+    <tr><td>utm_content</td><td>区分素材</td><td>ad_1、button_top</td></tr>
+    <tr><td>utm_term</td><td>关键词（付费搜索）</td><td>running_shoes</td></tr>
   </table>
-  <h2>二、命名规范</h2>
+  <h2>执行步骤</h2>
+  <ol>
+    <li>建一个「命名规范」文档，团队共享</li>
+    <li>用 Google 的 Campaign URL Builder 生成链接</li>
+    <li>在 GA4 的「流量获取」报告里检查有没有「未设置」的 source/medium</li>
+    <li>每月清理一次：把不规范的命名统一</li>
+    <li>用 Looker Studio 做报表，按规范维度看数据</li>
+  </ol>
+  <h2>常见错误</h2>
   <ul>
-    <li>统一使用小写</li>
-    <li>用下划线或连字符分隔</li>
-    <li>建立命名表，团队共用</li>
-    <li>避免使用中文与特殊字符</li>
+    <li>大小写混用——GA4 区分大小写</li>
+    <li>用中文——部分工具不识别</li>
+    <li>同一渠道多种写法——数据分散</li>
+    <li>不记录——下次又忘了怎么命名</li>
   </ul>
-  <h2>三、使用建议</h2>
-  <ol>
-    <li>每次投放前先查命名表</li>
-    <li>定期检查数据中的异常值</li>
-    <li>把规范写进团队文档</li>
-    <li>新成员入职时培训</li>
-  </ol>
-  <p>UTM 规范是数据治理的基础。前期多花点时间统一，后面分析会省很多事。</p>
-  <h2>四、详细说明：命名混乱会让数据无法对比</h2>
-  <p>如果同一个渠道一会儿写「facebook」、一会儿写「FB」、一会儿写「Facebook」，在报表里就会变成三个不同的来源，数据被拆散，无法看出真实效果。</p>
-  <p>所以，团队要建立统一的命名规范：全部小写、用下划线分隔、固定字段顺序，并写进文档，新成员入职时培训。</p>
-  <h2>五、实操补充</h2>
-  <ol>
-    <li>制定命名表，列出常用来源与媒介；</li>
-    <li>每次投放前先查命名表；</li>
-    <li>定期检查数据中的异常值；</li>
-    <li>把规范写进团队文档；</li>
-    <li>新成员入职时培训。</li>
-  </ol>
 
     </article>
   </div>

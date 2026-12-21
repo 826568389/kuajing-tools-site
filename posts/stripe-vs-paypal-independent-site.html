@@ -310,7 +310,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>独立站最怕的不是没流量，而是客户想付钱却付不了。Stripe 和 PayPal 是出海独立站的两大主力通道，前者主打信用卡，后者主打账户余额与买家信任。把两者搭配好，支付成功率能明显提升。</p>
+<p><a href="/posts/independent-site-traffic.html">独立站</a>最怕的不是没流量，而是客户想付钱却付不了。Stripe 和 PayPal 是出海独立站的两大主力通道，前者主打信用卡，后者主打账户余额与买家信任。把两者搭配好，支付成功率能明显提升。</p>
   <h2>一、两个通道的分工</h2>
   <ul>
     <li>Stripe：信用卡、Apple Pay、Google Pay，适合欧美主流市场</li>
@@ -322,17 +322,17 @@ img{max-width:100%;}
     <li>同时展示两个按钮，不要默认隐藏其中一个</li>
     <li>开启失败自动重试，Stripe 的 Smart Retries 能挽回部分漏单</li>
     <li>在结算页显示币种与最终金额，减少汇率误解导致的放弃</li>
-    <li>对高风险订单做 3D Secure 验证，降低拒付率</li>
+    <li>对高风险订单做 3D Secure 验证，降低<a href="/posts/chargeback-handling.html">拒付</a>率</li>
   </ol>
   <h2>三、风控与拒付</h2>
-  <p>拒付（chargeback）是独立站最大的隐性成本。建议设置清晰的退款政策、保留物流签收凭证、对异常订单（新邮箱、大额、加急）人工复核。Stripe 的 Radar 规则可以自定义拦截条件，PayPal 则要留意争议时限。</p>
+  <p>拒付（chargeback）是独立站最大的隐性成本。建议设置清晰的退款政策、保留<a href="/posts/cross-border-logistics.html">物流</a>签收凭证、对异常订单（新邮箱、大额、加急）人工复核。Stripe 的 Radar 规则可以自定义拦截条件，PayPal 则要留意争议时限。</p>
   <h2>四、上线检查清单</h2>
   <table>
     <tr><th>检查项</th><th>说明</th></tr>
     <tr><td>币种</td><td>是否支持目标市场本地币种</td></tr>
     <tr><td>测试支付</td><td>用测试卡跑通全流程</td></tr>
     <tr><td>退款流程</td><td>能否在后台一键退款</td></tr>
-    <tr><td>对账</td><td>订单号与收款流水能否对应</td></tr>
+    <tr><td>对账</td><td>订单号与<a href="/posts/payment-gateway.html">收款</a>流水能否对应</td></tr>
   </table>
   <p>收款通道不是接上就完事，要按月看支付成功率与拒付率两个指标，持续调优。</p>
 

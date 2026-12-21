@@ -304,38 +304,38 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>AI Agent 不只是「回答问题」，而是「能干活」。这篇讲清楚：Agent 的核心能力、典型应用场景、怎么从零搭一个。</p>
 <h2>AI Agent 是什么</h2>
-  <p>AI Agent（智能体）是能自己拆解任务、调用工具、完成流程的 AI。它不只是回答问题，还能「干活」。</p>
-  <h2>核心能力</h2>
-  <ul>
-    <li>理解目标</li>
-    <li>拆解任务</li>
-    <li>调用工具（搜索、代码、API）</li>
-    <li>自我修正</li>
-  </ul>
-  <h2>典型应用</h2>
+  <p>AI Agent（智能体）是「能自己规划、调用工具、完成多步任务」的 AI。和 Chatbot 的区别：Chatbot 你问一句它答一句；Agent 你给一个目标，它自己拆步骤、执行、检查。</p>
+  <p>2026 年主流 Agent 工具：Claude Code、Cursor、Devin、Manus、OpenAI Operator。</p>
+  <h2>Agent 能帮电商做什么</h2>
   <table>
-    <tr><th>场景</th><th>例子</th></tr>
-    <tr><td><a href="/posts/customer-support-ai.html">客服</a></td><td>自动处理常见问题</td></tr>
-    <tr><td>内容</td><td>自动写稿、排版</td></tr>
-    <tr><td>数据</td><td>自动抓取、整理</td></tr>
+    <tr><th>场景</th><th>做法</th><th>工具</th></tr>
+    <tr><td>客服自动回复</td><td>接 <a href="/posts/shopify-seo.html">Shopify</a> 订单数据，自动回答<a href="/posts/cross-border-logistics.html">物流</a>问题</td><td>GPT + API</td></tr>
+    <tr><td>选品调研</td><td>自动抓竞品价格、评论、销量</td><td>浏览器 Agent</td></tr>
+    <tr><td>内容生产</td><td>按关键词自动写文章 + 配图</td><td>Claude + 脚本</td></tr>
+    <tr><td>数据报表</td><td>每天自动拉数据、生成日报</td><td>n8n + AI</td></tr>
   </table>
-  <h2>怎么开始</h2>
+  <h2>怎么开始用</h2>
   <ol>
-    <li>先找一个重复性高的任务</li>
-    <li>用现成的 Agent 工具（如 Dify、Coze）</li>
-    <li>小范围测试，看效果</li>
-    <li>逐步扩展</li>
+    <li>先找一个「重复性高、规则明确」的任务（如每天整理订单报表）</li>
+    <li>用 n8n / <a href="/posts/automation-make.html">Make</a> 搭<a href="/posts/automation-workflow.html">自动化</a>流程，把 AI 节点接进去</li>
+    <li>给 Agent 明确的「目标 + 工具 + 边界」</li>
+    <li>先跑「人在回路」（human in the loop）——AI 做完你检查</li>
+    <li>稳定后再全自动</li>
   </ol>
-  <h2>详细说明</h2>
-  <p>搭 AI Agent 不要一上来就做「全能助手」。先选一个「重复性高、规则明确」的任务，比如「自动回复常见客服问题」。用 Dify、Coze 这类低代码平台，拖拽就能搭。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>一上来就全自动——出错没人发现</li>
+    <li>任务太模糊——Agent 不知道做到什么程度算完</li>
+    <li>不给工具——Agent 只能「说」，不能「做」</li>
+    <li>不设边界——Agent 可能做出危险操作</li>
+  </ul>
 
     </article>
   </div>

@@ -310,29 +310,39 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>GA4 怎么装</h2>
-  <p>Google Analytics 4（GA4）是免费的网站分析工具。装好 GA4 是「做增长」的第一步——没有数据，所有优化都是拍脑袋。</p>
-  <h2>安装步骤（Shopify）</h2>
-  <ol>
-    <li>在 GA4 创建媒体资源，拿到衡量 ID（G-XXXXXXX）</li>
-    <li>在 Shopify 后台「设置 → 客户事件」粘贴 GA4 ID</li>
-    <li>开启「增强型测量」（自动跟踪滚动、外链、搜索）</li>
-    <li>在 GA4 的「实时报告」确认有数据</li>
-  </ol>
-  <h2>必须设置的 4 个转化事件</h2>
+<h2>网站分析要装什么</h2>
+  <p>一个<a href="/posts/independent-site-traffic.html">独立站</a>的分析栈至少需要：① GA4（流量/<a href="/posts/cro-checklist.html">转化</a>）；② Search Console（搜索表现）；③ 一个行为工具（Clarity 录屏）；④ 广告平台的 Pixel。</p>
+  <p>装完不算完——要验证数据对不对。</p>
+  <h2>分析栈清单</h2>
   <table>
-    <tr><th>事件</th><th>触发</th><th>用途</th></tr>
-    <tr><td>purchase</td><td>下单成功</td><td>转化统计</td></tr>
-    <tr><td>add_to_cart</td><td>加购</td><td>漏斗分析</td></tr>
-    <tr><td>begin_checkout</td><td>进入结账</td><td>弃单分析</td></tr>
-    <tr><td>sign_up</td><td>注册/订阅</td><td>线索统计</td></tr>
+    <tr><th>工具</th><th>作用</th><th>安装</th></tr>
+    <tr><td>GA4</td><td>流量、转化、渠道</td><td><a href="/posts/shopify-seo.html">Shopify</a> 插件</td></tr>
+    <tr><td>Search Console</td><td>搜索词、排名、索引</td><td>HTML 验证</td></tr>
+    <tr><td>Microsoft Clarity</td><td>录屏、热力图</td><td>一段代码</td></tr>
+    <tr><td>Meta Pixel</td><td>广告归因</td><td>Shopify 插件</td></tr>
+    <tr><td><a href="/posts/google-ads-basics.html">Google Ads</a> 转化</td><td>广告归因</td><td>gtag</td></tr>
   </table>
+  <h2>安装步骤</h2>
+  <ol>
+    <li>Shopify 装「Google & YouTube」插件 → 连接 GA4</li>
+    <li>在 Search Console 添加站点（DNS 或 HTML 验证）</li>
+    <li>提交 sitemap.xml</li>
+    <li>装 Clarity：在主题里加代码</li>
+    <li>装 Meta Pixel：Shopify 装「Facebook & Instagram」插件</li>
+    <li>测试：下一笔测试单，看 GA4 有没有 purchase 事件</li>
+  </ol>
+  <h2>验证</h2>
+  <ul>
+    <li>GA4 实时报告看事件</li>
+    <li>对比 Shopify 订单数和 GA4 的 purchase 数（差异 < 10%）</li>
+    <li>用 Tag Assistant 检查标签</li>
+  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>只装代码不设转化——数据有了，但不知道转化率</li>
-    <li>不看实时报告——装完不验证，可能没生效</li>
-    <li>不设目标——GA4 的「转化」要手动标记</li>
-    <li>数据不清理——内部流量（自己访问）混进去，数据不准</li>
+    <li>装完不验证——数据不准</li>
+    <li>不设转化事件——看不到转化</li>
+    <li>不装 Search Console——看不到搜索词</li>
+    <li>装太多工具——数据打架</li>
   </ul>
 
     </article>

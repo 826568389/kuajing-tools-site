@@ -304,32 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>同样的 AI，Prompt 写得好不好，输出质量差很多。这篇讲清楚：写好 Prompt 的五个原则，以及一个具体的对比示例。</p>
-<h2>Prompt 写得好，输出质量差很多</h2>
-  <h2>五个原则</h2>
+<h2>写好 Prompt 的 5 个原则</h2>
+  <p>Prompt（提示词）的质量决定 AI 输出的质量。同一个模型，好的提示词和差的提示词，输出差距可能是 10 倍。</p>
+  <p>核心原则：把 AI 当成「聪明但不知道你背景的新员工」——你要把背景、目标、格式都说清楚。</p>
+  <h2>5 个原则</h2>
+  <table>
+    <tr><th>原则</th><th>做法</th><th>反例</th></tr>
+    <tr><td>给角色</td><td>「你是一个电商<a href="/posts/copywriting-formula.html">文案</a>专家」</td><td>直接问「写个文案」</td></tr>
+    <tr><td>给背景</td><td>产品、人群、场景</td><td>没有上下文</td></tr>
+    <tr><td>给格式</td><td>「用表格输出」「分 3 点」</td><td>不指定格式</td></tr>
+    <tr><td>给例子</td><td>「参考这个风格：…」</td><td>只说「写得好一点」</td></tr>
+    <tr><td>给约束</td><td>「不超过 100 字」「不要用夸张词」</td><td>没有限制</td></tr>
+  </table>
+  <h2>一个完整的 Prompt 模板</h2>
   <ol>
-    <li>明确角色（你是资深<a href="/posts/copywriting-formula.html">文案</a>）</li>
-    <li>给足背景（产品、<a href="/posts/facebook-ads-audience.html">受众</a>、目标）</li>
-    <li>指定格式（表格、列表、字数）</li>
-    <li>给例子（few-shot）</li>
-    <li>要求分步思考</li>
+    <li>角色：「你是一个有 10 年经验的跨境<a href="/posts/seo-ecommerce.html">电商 SEO</a> 专家」</li>
+    <li>任务：「为一篇关于 [主题] 的文章写大纲」</li>
+    <li>背景：「目标读者是 [人群]，他们最关心 [问题]」</li>
+    <li>要求：「5 个 H2，每个 H2 下 3 个要点，包含 1 个对比表」</li>
+    <li>约束：「不要用『首先其次最后』，不要编造数据」</li>
+    <li>输出格式：「Markdown」</li>
   </ol>
-  <h2>示例</h2>
-  <p>差：「写一篇产品文案」。好：「你是资深电商文案，为 25-35 岁女性写一篇防晒霜的产品描述，突出轻薄不油腻，200 字以内，用三个卖点分点呈现」。</p>
+  <h2>进阶技巧</h2>
+  <ul>
+    <li>让 AI「先思考再回答」：「先列出你的思路，再给答案」</li>
+    <li>让 AI「自我批评」：「检查上面的答案，指出 3 个问题并修正」</li>
+    <li>给 few-shot 例子：给 2-3 个输入输出示例</li>
+    <li>分步拆解：复杂任务拆成多个 Prompt 依次执行</li>
+  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>Prompt 太短，信息不足</li>
-    <li>不指定格式，输出乱</li>
-    <li>一次问太多，质量下降</li>
+    <li>Prompt 太短——「帮我写篇文章」得不到好结果</li>
+    <li>一次问太多——AI 顾此失彼</li>
+    <li>不给例子——风格不可控</li>
+    <li>不检查——AI 会编造事实</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>写好 Prompt 的捷径是「给例子」。与其解释「我要什么风格」，不如直接给一段你满意的范文，让 AI 照着写。</p>
 
     </article>
   </div>

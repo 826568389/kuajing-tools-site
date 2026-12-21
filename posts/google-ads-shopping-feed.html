@@ -304,47 +304,40 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">广告</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Google Shopping 广告靠产品数据匹配用户搜索。Feed 的质量直接决定广告能否展示、展示给谁。</p>
-  <h2>一、Feed 关键字段</h2>
+<h2>Shopping Feed 是什么</h2>
+  <p>Google Shopping 的广告靠「商品 Feed」驱动：你把产品信息（标题、描述、图片、价格、GTIN）上传到 Google Merchant Center，Google 自动匹配搜索词展示。</p>
+  <p>Feed 的质量直接决定「能不能展示」和「展示得好不好」。</p>
+  <h2>Feed 必填字段</h2>
   <table>
-    <tr><th>字段</th><th>重要性</th></tr>
-    <tr><td>标题</td><td>决定匹配与点击</td></tr>
-    <tr><td>描述</td><td>补充信息</td></tr>
-    <tr><td>图片</td><td>影响点击率</td></tr>
-    <tr><td>价格与库存</td><td>影响展示资格</td></tr>
+    <tr><th>字段</th><th>要求</th><th>常见错误</th></tr>
+    <tr><td>title</td><td><a href="/posts/brand-building.html">品牌</a> + 关键词 + 属性</td><td>堆关键词</td></tr>
+    <tr><td>description</td><td>150-500 字</td><td>太短</td></tr>
+    <tr><td>image_link</td><td>白底、1000×1000+</td><td>带水印</td></tr>
+    <tr><td>price</td><td>含税价</td><td>和<a href="/posts/landing-page-design.html">落地页</a>不一致</td></tr>
+    <tr><td>GTIN</td><td>条形码</td><td>缺失</td></tr>
+    <tr><td>availability</td><td>in_stock</td><td>缺货还投</td></tr>
   </table>
-  <h2>二、优化方法</h2>
+  <h2>优化步骤</h2>
+  <ol>
+    <li>在 <a href="/posts/shopify-seo.html">Shopify</a> 装「Google & YouTube」插件，自动同步 Feed</li>
+    <li>在 Merchant Center 看「诊断」：哪些产品被拒</li>
+    <li>修「被拒」的原因（图片、价格、GTIN）</li>
+    <li>优化标题：把最重要的关键词放前面</li>
+    <li>每周看「效果」报告，把高点击的产品单独建组</li>
+  </ol>
+  <h2>常见错误</h2>
   <ul>
-    <li>标题包含品牌、产品、属性</li>
-    <li>图片清晰，背景干净</li>
-    <li>价格与库存及时更新</li>
-    <li>使用 GTIN 等唯一标识</li>
+    <li>Feed 和落地页价格不一致——被拒</li>
+    <li>图片不<a href="/posts/cross-border-compliance.html">合规</a>——被拒</li>
+    <li>标题堆关键词——被降权</li>
+    <li>不修「被拒」——产品不展示</li>
   </ul>
-  <h2>三、常见问题</h2>
-  <ol>
-    <li>标题堆砌关键词</li>
-    <li>图片不符合规范</li>
-    <li>价格与落地页不一致</li>
-    <li>库存信息滞后</li>
-  </ol>
-  <p>Feed 优化是持续工作。定期查看诊断报告，修复被拒登的产品，才能保证广告正常运行。</p>
-  <h2>四、详细说明：Feed 是购物广告的「地基」</h2>
-  <p>Google Shopping 广告不是靠关键词竞价，而是靠产品数据匹配用户的搜索。系统会读取你的产品标题、描述、图片、价格等信息，判断这个产品应该展示给谁。所以，Feed 的质量直接决定了广告能不能跑、跑得好不好。</p>
-  <p>最常见的问题是标题写得太随意，比如只写「男士钱包」，没有品牌、材质、颜色等属性。这样的产品很难匹配到具体的搜索词，曝光自然少。</p>
-  <h2>五、实操补充</h2>
-  <ol>
-    <li>标题按「品牌 + 产品 + 关键属性 + 场景」的结构写；</li>
-    <li>图片用纯白背景，产品占画面 75% 以上；</li>
-    <li>价格和库存实时同步，避免被拒登；</li>
-    <li>填写 GTIN、品牌、MPN 等唯一标识；</li>
-    <li>每周查看诊断报告，修复被拒登的产品。</li>
-  </ol>
 
     </article>
   </div>

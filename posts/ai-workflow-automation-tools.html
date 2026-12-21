@@ -304,46 +304,44 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">自动化</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>跨境运营中有大量重复性工作：订单同步、库存更新、客服回复、数据汇总。把这些环节自动化，能把时间留给更需要判断的事情。</p>
-  <h2>一、适合自动化的环节</h2>
-  <ul>
-    <li>订单与库存同步</li>
-    <li>客服常见问题自动回复</li>
-    <li>数据报表定时生成</li>
-    <li>内容发布与分发</li>
-  </ul>
-  <h2>二、工具思路</h2>
+<h2>AI 工作流自动化是什么</h2>
+  <p>AI 工作流自动化是「把重复的任务用 AI + 自动化工具串起来」：比如「每天自动拉订单数据 → AI 总结 → 发到 Slack」。</p>
+  <p>2026 年主流工具：n8n（开源）、<a href="/posts/automation-make.html">Make</a>、<a href="/posts/automation-zapier.html">Zapier</a>、Dify。</p>
+  <h2>工具对比</h2>
   <table>
-    <tr><th>类型</th><th>作用</th></tr>
-    <tr><td>流程编排工具</td><td>连接多个应用</td></tr>
-    <tr><td>AI 助手</td><td>处理文本与判断</td></tr>
-    <tr><td>定时任务</td><td>按计划执行</td></tr>
+    <tr><th>工具</th><th>价格</th><th>特点</th><th>适合</th></tr>
+    <tr><td>Zapier</td><td>$19.99/月起</td><td>简单、集成多</td><td>新手</td></tr>
+    <tr><td>Make</td><td>$9/月起</td><td>可视化、便宜</td><td>中等复杂度</td></tr>
+    <tr><td>n8n</td><td>免费（自托管）</td><td>开源、可定制</td><td>技术型</td></tr>
+    <tr><td>Dify</td><td>免费/云版</td><td>AI 应用搭建</td><td>AI 工作流</td></tr>
   </table>
-  <h2>三、落地步骤</h2>
+  <h2>三个电商场景</h2>
   <ol>
-    <li>列出每周重复三次以上的工作</li>
-    <li>评估自动化收益与成本</li>
-    <li>先做一个最小流程跑通</li>
-    <li>逐步扩展并监控异常</li>
+    <li>客服自动回复：<a href="/posts/shopify-seo.html">Shopify</a> 订单 → AI 生成回复 → 发邮件</li>
+    <li><a href="/posts/product-selection-method.html">选品</a>监控：每天抓竞品价格 → 存表格 → 异常提醒</li>
+    <li>内容生产：关键词 → AI 写大纲 → 人工审核 → 发布</li>
   </ol>
-  <p>自动化不是越复杂越好。先解决最耗时、最规则的那一个环节，看到效果再继续。</p>
-  <h2>四、详细说明：先找「重复且规则」的工作</h2>
-  <p>不是所有工作都适合自动化。判断标准有两个：一是「重复」，每周要做三次以上；二是「规则明确」，每次的判断逻辑基本一致。满足这两点的工作，最适合交给自动化工具。</p>
-  <p>相反，需要大量主观判断、涉及复杂沟通的工作，自动化往往效果不好，反而增加维护成本。所以，先做盘点，找出那些「重复且规则」的环节，再动手。</p>
-  <h2>五、实操补充</h2>
-  <ol>
-    <li>记录一周的工作，标记出重复出现三次以上的任务；</li>
-    <li>评估每个任务的自动化收益与搭建成本；</li>
-    <li>先做一个最简单的流程（如订单通知）跑通；</li>
-    <li>设置异常提醒，避免自动化出错无人发现；</li>
-    <li>每季度复盘一次，看哪些流程需要调整。</li>
-  </ol>
+  <h2>上手步骤</h2>
+  <ul>
+    <li>先找一个「重复 3 次以上」的任务</li>
+    <li>用 Zapier/Make 搭流程，先手动跑通</li>
+    <li>加 AI 节点（OpenAI / Claude）</li>
+    <li>先「人在回路」——AI 做完你检查</li>
+    <li>稳定后再全自动</li>
+  </ul>
+  <h2>常见错误</h2>
+  <ul>
+    <li>一上来就全自动——出错没人发现</li>
+    <li>流程太复杂——调试困难</li>
+    <li>不设错误处理——失败没通知</li>
+    <li>不看成本——API 调用费超预算</li>
+  </ul>
 
     </article>
   </div>
@@ -361,7 +359,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=AI 自动化工作流：哪些重复工作可以交给机器&url=https://kuajingtools.top/posts/ai-workflow-automation-tools.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/ai-workflow.html"><span class="pn-label">← 上一篇</span><span class="pn-title">AI 工作流：把重复工作自动化</span></a><a class="pn-item pn-next" href="/posts/ai-writing-tools.html"><span class="pn-label">下一篇 →</span><span class="pn-title">AI 写作工具实测：哪些值得付费，哪些是智商税</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">自动化</span><a href="/posts/automation-workflow.html">数字人运营的自动化工作流：从选题到发布全链路</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">自动化</span><a href="/posts/automation-workflow.html">内容运营的自动化工作流：从选题到发布全链路</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

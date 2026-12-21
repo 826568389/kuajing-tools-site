@@ -310,28 +310,37 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>Shopify 多币种怎么设置</h2>
-  <p>跨境独立站的用户来自不同国家，显示本地货币能提升转化率。Shopify 支持多币种：用户可以选择货币，结账时按实时汇率换算。</p>
+<h2>多币种为什么重要</h2>
+  <p>国际买家看到本币价格，转化率更高。数据：显示本地货币能提升转化率 10%-20%。<a href="/posts/shopify-seo.html">Shopify</a> 的「Shopify Payments」支持多币种展示和<a href="/posts/payment-gateway.html">收款</a>。</p>
+  <p>但多币种也带来问题：汇率波动、结算成本、价格不一致。</p>
+  <h2>三种方案</h2>
+  <table>
+    <tr><th>方案</th><th>做法</th><th>成本</th></tr>
+    <tr><td>Shopify Payments 多币种</td><td>后台开启，自动换算</td><td>汇率加价约 1%-2%</td></tr>
+    <tr><td>第三方换汇应用</td><td>如 Currency Converter</td><td>免费/月费</td></tr>
+    <tr><td>手动<a href="/posts/pricing-strategy.html">定价</a></td><td>每个市场单独定价</td><td>免费，但要维护</td></tr>
+  </table>
   <h2>设置步骤</h2>
   <ol>
-    <li>在 Shopify 后台「设置 → 商店货币」添加要支持的货币</li>
-    <li>在「设置 → 市场」为不同国家设置货币和定价</li>
-    <li>开启「货币转换器」：在主题设置里打开</li>
-    <li>设置汇率：自动汇率（按市场汇率）或手动加价 2%-5%</li>
+    <li>Shopify 后台「设置 → 商店货币」→ 开启「多币种」</li>
+    <li>选要展示的货币（USD、EUR、GBP、CAD、AUD）</li>
+    <li>设置「舍入规则」（如 9.99 而不是 9.987）</li>
+    <li>在主题里开启「货币选择器」</li>
+    <li>测试：用 VPN 切到不同地区，看价格是否正确</li>
   </ol>
-  <h2>汇率策略</h2>
-  <table>
-    <tr><th>策略</th><th>做法</th><th>适合</th></tr>
-    <tr><td>自动汇率</td><td>按实时汇率</td><td>大部分卖家</td></tr>
-    <tr><td>手动加价</td><td>自动汇率 + 2%-5%</td><td>抵消汇率波动</td></tr>
-    <tr><td>分市场定价</td><td>每个市场单独定价</td><td>大卖家</td></tr>
-  </table>
+  <h2>注意</h2>
+  <ul>
+    <li>汇率每天变——用自动换算，不要手动改</li>
+    <li>价格要「好看」——$19.99 而不是 $19.87</li>
+    <li>退款按原币种退——注意汇率差</li>
+    <li><a href="/posts/cross-border-tax-basics.html">税务</a>要按当地显示含税价（欧盟）</li>
+  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>不显示本地货币——用户看到美元要自己换算，容易放弃</li>
-    <li>汇率加价太高——用户比价后觉得贵</li>
-    <li>不更新汇率——汇率波动大时，利润被吃掉</li>
-    <li>结账页显示错误——货币符号和金额不一致</li>
+    <li>只显示美元——非美买家流失</li>
+    <li>手动定价不更新——汇率变了价格亏</li>
+    <li>不测试——货币选择器不显示</li>
+    <li>忽略含税价——欧盟要求显示含税价</li>
   </ul>
 
     </article>

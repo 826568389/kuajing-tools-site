@@ -310,30 +310,33 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>Shopify 迁移：从其他平台搬过来</h2>
-  <p>从 WooCommerce、Magento、Shopee 等平台迁移到 Shopify，核心是「数据迁移」：产品、客户、订单、SEO 链接。</p>
+<h2>从其他平台迁到 Shopify 要注意什么</h2>
+  <p>从 <a href="/posts/woocommerce-guide.html">WooCommerce</a>、Magento、Wix 迁到 Shopify，核心是三件事：商品数据、URL 结构、SEO 权重。做不好，迁移后流量会掉 30%-50%。</p>
+  <p>好消息：Shopify 有官方迁移工具（Store Importer），支持从 WooCommerce、Magento、Wix 等导入。</p>
   <h2>迁移清单</h2>
   <table>
-    <tr><th>数据</th><th>怎么迁</th><th>注意</th></tr>
-    <tr><td>产品</td><td>CSV 导入</td><td>图片要重新上传</td></tr>
-    <tr><td>客户</td><td>CSV 导入</td><td>密码需要重置</td></tr>
-    <tr><td>订单</td><td>CSV 导入</td><td>历史订单只读</td></tr>
-    <tr><td>SEO 链接</td><td>301 重定向</td><td>避免流量丢失</td></tr>
+    <tr><th>项目</th><th>做法</th><th>风险</th></tr>
+    <tr><td>商品</td><td>用 Store Importer 导入 CSV</td><td>变体/图片丢失</td></tr>
+    <tr><td>客户</td><td>导入邮箱 + 订单历史</td><td>密码需重置</td></tr>
+    <tr><td>URL</td><td>保持原 URL 结构，或做 301</td><td>排名丢失</td></tr>
+    <tr><td>SEO</td><td>迁移前导出所有 URL + meta</td><td>标题/描述丢失</td></tr>
+    <tr><td>支付</td><td>重新配置 Stripe/PayPal</td><td>支付中断</td></tr>
   </table>
   <h2>迁移步骤</h2>
   <ol>
-    <li>导出原平台数据（产品、客户、订单）</li>
-    <li>在 Shopify 后台「导入」CSV</li>
-    <li>设置 301 重定向：把旧 URL 指向新 URL</li>
-    <li>测试：下单、支付、邮件通知</li>
-    <li>切换域名 DNS</li>
+    <li>迁移前：用 Screaming Frog 导出旧站所有 URL、标题、描述</li>
+    <li>导入：Shopify 后台「设置 → 导入」或用 Store Importer</li>
+    <li>URL：尽量保持相同路径；不同的做 301 重定向</li>
+    <li>SEO：逐页检查 title/meta，用插件批量改</li>
+    <li>提交：在 Search Console 提交新 sitemap，用「更改地址」工具</li>
+    <li>监控：迁移后 2 周每天看排名和流量</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>不做 301 重定向——旧链接失效，流量丢失</li>
-    <li>不测试——上线后才发现支付有问题</li>
-    <li>一次性迁移——先迁产品，再迁客户，分步走</li>
-    <li>不备份——迁移出问题，原数据还在</li>
+    <li>不做 301——旧链接全 404，排名归零</li>
+    <li>迁移前不备份——出问题无法回滚</li>
+    <li>一次性全量切换——建议先迁一部分测试</li>
+    <li>迁移后不监控——流量掉了才发现</li>
   </ul>
 
     </article>

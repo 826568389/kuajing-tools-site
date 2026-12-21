@@ -304,46 +304,44 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>越来越多的用户通过 AI 助手直接获取答案，而不是点击搜索结果。这意味着内容优化要同时考虑「被 AI 引用」的可能。</p>
-  <h2>一、AI 喜欢什么样的内容</h2>
-  <ul>
-    <li>结构清晰，有明确的小标题</li>
-    <li>直接回答问题，结论前置</li>
-    <li>有具体步骤、数据或示例</li>
-    <li>信息准确、可验证</li>
-  </ul>
-  <h2>二、优化做法</h2>
+<h2>AI 搜索改变了什么</h2>
+  <p>2024 年起，Google 的 AI Overviews、ChatGPT Search、Perplexity 开始直接给答案，用户点链接的比例下降。Gartner 预测到 2026 年传统搜索量将下降 25%。</p>
+  <p>但机会也在：AI 答案里被引用的来源，会获得「<a href="/posts/brand-building.html">品牌</a>曝光 + 信任」。被 AI 引用一次，效果可能抵得上 10 次普通点击。</p>
+  <h2>AI 喜欢引用什么样的内容</h2>
   <table>
-    <tr><th>做法</th><th>作用</th></tr>
-    <tr><td>问答式小标题</td><td>便于提取答案</td></tr>
-    <tr><td>要点列表</td><td>结构化信息更易引用</td></tr>
-    <tr><td>明确出处</td><td>提升可信度</td></tr>
-    <tr><td>定期更新</td><td>保持信息时效</td></tr>
+    <tr><th>特征</th><th>做法</th><th>为什么</th></tr>
+    <tr><td>直接给答案</td><td>开头 2 句回答问题</td><td>AI 抽取答案段落</td></tr>
+    <tr><td>结构化</td><td>列表、表格、FAQ</td><td>AI 容易解析</td></tr>
+    <tr><td>有数据来源</td><td>引用官方报告、标注年份</td><td>AI 判断可信度</td></tr>
+    <tr><td>作者有身份</td><td>署名 + 资历</td><td>E-E-A-T 信号</td></tr>
+    <tr><td>页面可抓取</td><td>不屏蔽 GPTBot / Google-Extended</td><td>AI 才能读到</td></tr>
   </table>
-  <h2>三、心态调整</h2>
+  <h2>五个可执行动作</h2>
   <ol>
-    <li>流量入口多元化是趋势</li>
-    <li>品牌与信任变得更关键</li>
-    <li>内容质量仍是根本</li>
-    <li>关注直接访问与订阅用户</li>
+    <li>在 robots.txt 里允许 GPTBot、ClaudeBot、Google-Extended 抓取（除非你明确不想被 AI 用）</li>
+    <li>每篇文章开头加一段 40-60 字的「直接答案」，用问答式 H2</li>
+    <li>加 FAQ <a href="/posts/schema-markup.html">结构化数据</a>（FAQPage schema），让 AI 直接读到问答</li>
+    <li>在文中标注数据来源和年份，例如「据 Baymard Institute 2024 年数据」</li>
+    <li>建一个「llms.txt」文件（可选），列出站点核心页面，方便 AI 索引</li>
   </ol>
-  <p>无论搜索形式怎么变，解决用户问题的内容始终有价值。把内容写扎实，是应对变化最稳妥的方式。</p>
-  <h2>四、详细说明：AI 搜索喜欢「结构清晰」的内容</h2>
-  <p>AI 助手在回答问题时，会从网页中提取信息。结构清晰的内容更容易被提取：有明确的小标题、有直接回答问题的段落、有要点列表。相反，大段连续的文字、没有层次的叙述，很难被准确引用。</p>
-  <p>所以，优化内容时，可以多用「问答式小标题」和「要点列表」。比如把「跨境收款怎么选」写成「Payoneer 和 PayPal 有什么区别」「什么情况下选 Payoneer」这样的具体问题。</p>
-  <h2>五、实操补充</h2>
+  <h2>怎么知道有没有被 AI 引用</h2>
   <ul>
-    <li>用问句做小标题，直接回应搜索意图；</li>
-    <li>每个小节开头先给结论，再展开；</li>
-    <li>用列表呈现步骤和要点；</li>
-    <li>标注信息来源，提升可信度；</li>
-    <li>定期更新内容，保持时效性。</li>
+    <li>在 ChatGPT / Perplexity 里搜你的品牌名 + 核心问题，看是否被提到</li>
+    <li>看 <a href="/posts/analytics-setup.html">GA4</a> 的「AI 流量」：来源里出现 chatgpt.com、perplexity.ai、gemini.google.com</li>
+    <li>用 Semrush 的 AI Visibility 或 Profound 追踪 AI 提及</li>
+  </ul>
+  <h2>常见错误</h2>
+  <ul>
+    <li>屏蔽了所有 AI 爬虫——等于主动退出 AI 搜索</li>
+    <li>内容绕圈子不给答案——AI 不会引用</li>
+    <li>没有结构化数据——AI 只能靠猜</li>
+    <li>数据不标来源——AI 不信任，用户也不信</li>
   </ul>
 
     </article>

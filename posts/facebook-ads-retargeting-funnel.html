@@ -304,45 +304,36 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">广告</span>
       <span>2026-12-21</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>访客来了又走，是独立站的常态。再营销（Retargeting）通过广告再次触达这些用户，是提升转化的重要手段。</p>
-  <h2>一、受众分层</h2>
+<h2>再营销漏斗是什么</h2>
+  <p>再营销漏斗（Retargeting Funnel）是「按用户行为分层投放」：看过首页的、看过产品的、加购的、<a href="/posts/shopify-abandoned-cart.html">弃单</a>的——每层用不同的广告和出价。</p>
+  <p>数据：再营销的<a href="/posts/cro-checklist.html">转化</a>率比冷流量高 2-5 倍，成本低 50%。</p>
+  <h2>漏斗分层</h2>
   <table>
-    <tr><th>层级</th><th>受众</th><th>素材</th></tr>
-    <tr><td>上层</td><td>浏览未加购</td><td>产品介绍</td></tr>
-    <tr><td>中层</td><td>加购未购买</td><td>优惠与评价</td></tr>
-    <tr><td>下层</td><td>已购买</td><td>交叉销售</td></tr>
+    <tr><th>层级</th><th><a href="/posts/facebook-ads-audience.html">受众</a></th><th>广告内容</th><th>出价</th></tr>
+    <tr><td>顶层</td><td>看过首页</td><td><a href="/posts/brand-building.html">品牌</a>/产品介绍</td><td>低</td></tr>
+    <tr><td>中层</td><td>看过产品页</td><td>产品卖点 + 评价</td><td>中</td></tr>
+    <tr><td>底层</td><td>加购/弃单</td><td>折扣 + 紧迫感</td><td>高</td></tr>
   </table>
-  <h2>二、素材设计</h2>
-  <ul>
-    <li>针对不同层级用不同文案</li>
-    <li>展示用户浏览过的产品</li>
-    <li>加入社会证明</li>
-    <li>设置频次上限</li>
-  </ul>
-  <h2>三、注意事项</h2>
+  <h2>设置步骤</h2>
   <ol>
-    <li>避免过度打扰</li>
-    <li>排除已购买用户（除交叉销售）</li>
-    <li>定期更新受众</li>
-    <li>关注频次与转化</li>
+    <li>装 Meta Pixel，追踪 ViewContent / AddToCart / InitiateCheckout / Purchase</li>
+    <li>在 Meta 后台创建「自定义受众」：按行为分层</li>
+    <li>每层建一个广告组，用不同的素材</li>
+    <li>设置「排除已购买」</li>
+    <li>看「频次」：每人每天不超过 3-5 次</li>
   </ol>
-  <p>再营销的核心是「在对的时间，用对的内容，提醒对的人」。分层越细，效果越好。</p>
-  <h2>四、详细说明：再营销为什么有效</h2>
-  <p>用户第一次访问网站时，大多数不会直接下单。他们可能在比较、在犹豫、或者只是随便看看。再营销的作用是在他们离开后再次出现，提醒他们「你之前看过这个」。因为这些人已经对你的品牌有印象，转化成本通常比冷流量低很多。</p>
-  <p>但再营销也有前提：受众规模要足够。如果网站每天只有几十个访客，再营销的受众太小，广告跑不出去。这时候应该先做流量，再考虑再营销。</p>
-  <h2>五、实操补充</h2>
+  <h2>常见错误</h2>
   <ul>
-    <li>用像素代码分别建立「浏览未加购」「加购未购买」两个受众；</li>
-    <li>不同受众用不同素材，加购用户直接给优惠；</li>
-    <li>设置频次上限，避免用户反感；</li>
-    <li>排除已购买用户，除非做交叉销售；</li>
-    <li>每周查看受众规模，太小就扩大流量来源。</li>
+    <li>所有访客投同一个广告——转化低</li>
+    <li>不排除已购买——浪费预算</li>
+    <li>频次太高——用户反感</li>
+    <li>受众太小——跑不动</li>
   </ul>
 
     </article>

@@ -310,37 +310,31 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>再营销为什么 ROI 最高</h2>
-  <p>再营销（Retargeting）是把「来过你网站但没买」的用户，用广告拉回来。因为这些人已经认识你，点击率和转化率都远高于冷流量。行业平均：再营销的转化率是冷流量的 2-3 倍，CPA 低 30%-50%。</p>
-  <h2>3 个渠道对比</h2>
+<h2>再营销到底是什么</h2>
+  <p>研究显示：只有约 2%-3% 的访客在第一次访问时会下单。剩下 97% 的人走了，但他们已经看过你的产品——再营销（Retargeting）就是把这批人「找回来」。</p>
+  <p>它比冷流量便宜得多：一个看过产品页的访客，<a href="/posts/cro-checklist.html">转化</a>率通常是陌生访客的 2-5 倍，单次点击成本却只有一半左右。</p>
+  <h2>再营销要分层</h2>
   <table>
-    <tr><th>渠道</th><th>成本</th><th>覆盖</th><th>适合</th></tr>
-    <tr><td>Google Display</td><td>低</td><td>全站访客</td><td>全站通用</td></tr>
-    <tr><td>Facebook/Instagram</td><td>中</td><td>有 Pixel 的访客</td><td>电商、DTC</td></tr>
-    <tr><td>邮件</td><td>极低</td><td>有邮箱的访客</td><td>已有邮件列表</td></tr>
+    <tr><th>层级</th><th><a href="/posts/facebook-ads-audience.html">受众</a></th><th>广告内容</th><th>出价</th></tr>
+    <tr><td>顶层</td><td>看过首页</td><td><a href="/posts/brand-building.html">品牌</a>/产品介绍</td><td>低</td></tr>
+    <tr><td>中层</td><td>看过产品页</td><td>产品卖点 + 评价</td><td>中</td></tr>
+    <tr><td>底层</td><td>加购/<a href="/posts/shopify-abandoned-cart.html">弃单</a></td><td>折扣 + 紧迫感</td><td>高</td></tr>
   </table>
-  <h2>受众分层：不同阶段推不同内容</h2>
-  <table>
-    <tr><th>受众</th><th>行为</th><th>推什么</th></tr>
-    <tr><td>访问未购买</td><td>看过产品页</td><td>产品优势、评价、对比</td></tr>
-    <tr><td>加购未付款</td><td>加购但没结算</td><td>限时优惠、免运费</td></tr>
-    <tr><td>老客户</td><td>买过一次</td><td>复购优惠、新品</td></tr>
-    <tr><td>已购买</td><td>已下单</td><td>排除，不要再投</td></tr>
-  </table>
+  <p>不分层的结果：给一个只看了首页的人推「立即购买」，他还没兴趣；给一个已经加购的人推「了解品牌」，浪费了最热的机会。</p>
   <h2>设置步骤</h2>
   <ol>
-    <li>装跟踪代码：Facebook Pixel 或 Google Ads 标签</li>
-    <li>建受众：按「访问过某页面」「加购未付款」等行为建自定义受众</li>
-    <li>建广告系列：目标选「转化」，预算 $10-20/天起</li>
-    <li>设频次上限：同一用户 7 天内不超过 3 次</li>
-    <li>排除已购买用户：在受众设置里排除「已购买」事件</li>
+    <li>装 Meta Pixel，追踪 ViewContent / AddToCart / InitiateCheckout / Purchase 四个事件</li>
+    <li>在 Meta 后台「受众」创建自定义受众：按 URL 或事件分层</li>
+    <li>每层建一个广告组，用不同的素材和出价</li>
+    <li>设置「排除已购买」——避免给已下单的人继续投</li>
+    <li>控制频次：每人每天 3-5 次，超过会反感</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>不排除已购买用户——给已经买过的人反复投广告，浪费预算</li>
-    <li>频次太高——7 天 10 次以上会引起反感</li>
-    <li>所有受众用同一个广告——不同阶段要推不同内容</li>
-    <li>受众太小——受众少于 1000 人，Facebook 无法投放</li>
+    <li>不分层——同一套广告投所有人，转化率低</li>
+    <li>不排除已购买——浪费预算</li>
+    <li>频次太高——用户反感，反而拉黑</li>
+    <li>受众太小——< 100 人，系统跑不动</li>
   </ul>
 
     </article>
