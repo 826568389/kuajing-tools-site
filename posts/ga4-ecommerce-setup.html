@@ -304,47 +304,51 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>GA4 电商跟踪要装什么</h2>
-  <p>GA4 的电商跟踪（Ecommerce）能看：商品曝光、加购、结账、购买，以及每个环节的<a href="/posts/churn-reduction.html">流失</a>。装好之后，你才知道「钱花在哪、流失在哪」。</p>
-  <p><a href="/posts/shopify-seo.html">Shopify</a> 卖家最简单的方式：用 Google & YouTube 官方插件，自动装 GA4 并开启电商事件。</p>
-  <h2>必须开启的事件</h2>
+  <h2>GA4 电商设置为什么容易做错</h2>
+  <p>GA4 和旧版 Universal Analytics 最大的区别是「事件驱动」——所有行为都是事件，电商转化也是事件（purchase）。这意味着：如果 purchase 事件没装对，你在 GA4 里看到的 GMV 就是 0 或者虚高。</p>
+  <p>大多数独立站的 GA4 问题出在三个地方：purchase 事件重复触发、跨域结账丢失来源、货币单位没设对。这三个问题会让后面所有的分析结论失真。</p>
+  <h2>GA4 电商事件清单</h2>
   <table>
-    <tr><th>事件</th><th>触发</th><th>用途</th></tr>
-    <tr><td>view_item</td><td>浏览商品页</td><td>看商品页流量</td></tr>
-    <tr><td>add_to_cart</td><td>加入购物车</td><td>加购率</td></tr>
-    <tr><td>begin_checkout</td><td>进入结账</td><td>结账率</td></tr>
-    <tr><td>purchase</td><td>完成购买</td><td><a href="/posts/cro-checklist.html">转化</a>、营收</td></tr>
-    <tr><td>view_item_list</td><td>浏览分类页</td><td>分类页效果</td></tr>
+    <tr><th>事件</th><th>触发时机</th><th>必填参数</th><th>常见错误</th></tr>
+    <tr><td>view_item</td><td>商品详情页</td><td>item_id, item_name, price</td><td>参数缺失导致商品报告为空</td></tr>
+    <tr><td>add_to_cart</td><td>点击加购</td><td>item_id, quantity, value</td><td>没传 value，算不出加购金额</td></tr>
+    <tr><td>begin_checkout</td><td>进入结算</td><td>value, currency</td><td>currency 没设，多币种混算</td></tr>
+    <tr><td>purchase</td><td>支付成功页</td><td>transaction_id, value, items</td><td>transaction_id 不唯一，重复计数</td></tr>
+    <tr><td>refund</td><td>退款完成</td><td>transaction_id, value</td><td>没装，净收入算不出来</td></tr>
   </table>
-  <h2>安装步骤（Shopify）</h2>
+  <p>五个事件里，purchase 最关键。transaction_id 必须是唯一的订单号——如果感谢页刷新一次就触发一次 purchase，GMV 会翻倍。Shopify 的官方应用会自动处理这个，自建站要自己保证。</p>
+  <h2>Shopify 怎么装</h2>
   <ol>
-    <li>Shopify 后台「应用」搜索「Google & YouTube」，安装</li>
-    <li>在插件里连接 GA4 媒体资源（Measurement ID: G-XXXXXXX）</li>
-    <li>开启「增强型电商」（Enhanced Ecommerce）</li>
-    <li>在 GA4 后台「管理 → 数据流」确认事件已收到</li>
-    <li>用 GA4 的「调试视图」（DebugView）测试一笔订单</li>
-    <li>设置转化事件：把 purchase 标记为「关键事件」</li>
+    <li>在 Shopify 后台安装「Google & YouTube」官方应用</li>
+    <li>在应用里连接 GA4 媒体资源（Measurement ID，格式 G-XXXXXXX）</li>
+    <li>开启「增强型衡量」，确认 purchase 事件已启用</li>
+    <li>在 Shopify 的「结账」设置里，把「额外脚本」加上 GA4 的跨域配置</li>
+    <li>用 GA4 的「实时」报告走一遍下单流程，确认四个事件都出现</li>
   </ol>
-  <h2>验证与排错</h2>
-  <ul>
-    <li>GA4 实时报告看有没有 purchase 事件</li>
-    <li>对比 Shopify 订单数和 GA4 的 purchase 数，差异 > 10% 要查</li>
-    <li>常见原因：广告拦截插件、Cookie 同意未接受、跳转支付页面丢参数</li>
-    <li>用 Google Tag Assistant 检查标签是否触发</li>
-  </ul>
+  <p>第 4 步的「跨域配置」经常被忽略。如果结账用了第三方支付页（比如 PayPal），GA4 会丢失来源信息，订单被归到「直接流量」。配置方法是在 GA4 的「数据流 → 配置标记设置 → 配置您的网域」里加上支付页的域名。</p>
+  <h2>自建站怎么装</h2>
+  <p>自建站需要手动埋 gtag.js。在 <head> 里加 GA4 的基础代码，然后在各个关键页面调用 gtag('event', ...)。</p>
+  <p>以 purchase 为例：在感谢页的脚本里调用 gtag('event', 'purchase', { transaction_id: '订单号', value: 99.9, currency: 'USD', items: [...] })。注意 value 要是数字，不是字符串；currency 要用 ISO 代码（USD、EUR、CNY）。</p>
+  <h2>验证和排查</h2>
+  <p>装完后用三个工具验证：GA4 的「实时」报告（看事件是否出现）、Google Tag Assistant（看标签是否重复）、GA4 的「调试视图」（看参数是否完整）。</p>
+  <p>如果 GA4 的订单数和后台差异超过 10%，按这个顺序排查：purchase 是否重复触发 → 是否有广告拦截 → 跨域是否配置 → 时区是否一致（GA4 默认按媒体资源时区统计）。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只装 GA4 不开电商事件——看不到转化</li>
-    <li>不设关键事件——GA4 不知道什么是转化</li>
-    <li>不验证——装完就以为好了</li>
-    <li>不看数据——装了不看等于没装</li>
+    <li>只装页面浏览，不装电商事件</li>
+    <li>purchase 重复触发——GMV 虚高</li>
+    <li>currency 没设——多币种混算</li>
+    <li>跨域没配置——订单归到「直接流量」</li>
+    <li>数据保留期没改——默认 2 个月，做不了同比</li>
   </ul>
+  <h2>数据保留期和时区</h2>
+  <p>GA4 的「数据保留期」默认是 2 个月，超过就删。做同比分析需要 14 个月，所以在「管理 → 数据设置 → 数据保留」里改成 14 个月。</p>
+  <p>时区也要设对。GA4 的「媒体资源时区」决定「今天」从几点开始算。跨境卖家建议设成目标市场的时区（比如美国站设成洛杉矶时间），否则「今日订单」和后台对不上。</p>
 
     </article>
   </div>

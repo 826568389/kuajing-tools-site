@@ -304,47 +304,50 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>WooCommerce 是什么</h2>
-  <p>WooCommerce 是 WordPress 的电商插件，免费开源。你可以完全控制网站代码、数据、设计，但需要自己负责服务器、安全、更新。</p>
-  <p>适合：有技术能力、想要完全控制权、做内容 + 电商结合的站点。</p>
-  <h2>WooCommerce vs Shopify</h2>
+  <h2>WooCommerce 是什么，适合谁</h2>
+  <p>WooCommerce 是 WordPress 的电商插件，全球约 400 万个网站在用。它的本质是「把 WordPress 变成一个商店」——你拥有网站的全部代码和数据，没有平台抽成，也没有平台规则限制。</p>
+  <p>它适合三类人：已经有 WordPress 站点想加电商功能的、需要高度定制（比如特殊计价规则、B2B 批发价）的、以及不想被 Shopify 的月费和交易费绑定的卖家。代价是：服务器、插件、安全、速度都要自己管。</p>
+  <h2>WooCommerce vs Shopify：一张表看清</h2>
   <table>
     <tr><th>维度</th><th>WooCommerce</th><th>Shopify</th></tr>
-    <tr><td>费用</td><td>插件免费 + 主机 $10-50/月</td><td>$39/月起</td></tr>
-    <tr><td>技术门槛</td><td>需要维护服务器/插件</td><td>开箱即用</td></tr>
-    <tr><td>定制</td><td>完全可控</td><td>受限于主题/应用</td></tr>
-    <tr><td>支付</td><td>需自己接 Stripe/PayPal</td><td>内置</td></tr>
-    <tr><td>SEO</td><td>插件强（Yoast/RankMath）</td><td>较好</td></tr>
+    <tr><td>月费</td><td>插件免费，主机 $5-30/月</td><td>$39/月起（Basic）</td></tr>
+    <tr><td>交易费</td><td>仅支付网关费（约 2.9%+$0.30）</td><td>除网关费外，非 Shopify Payments 另收 0.5%-2%</td></tr>
+    <tr><td>技术门槛</td><td>需要会装主机、配插件</td><td>注册即用</td></tr>
+    <tr><td>定制能力</td><td>完全开放，可改任何代码</td><td>受主题和 API 限制</td></tr>
+    <tr><td>维护成本</td><td>插件更新、安全补丁自己管</td><td>平台负责</td></tr>
+    <tr><td>适合规模</td><td>有技术团队或愿意折腾</td><td>想专注卖货</td></tr>
   </table>
-  <h2>搭建步骤</h2>
+  <p>简单说：如果你有技术能力、或者生意需要深度定制（比如按重量+地区+会员等级组合计价），WooCommerce 的长期成本更低；如果你只想快点开卖、不想碰服务器，Shopify 更省心。</p>
+  <h2>从零搭建的 6 步</h2>
   <ol>
-    <li>买主机（SiteGround、Cloudways，$10-30/月）+ <a href="/posts/domain-hosting-guide.html">域名</a></li>
-    <li>安装 WordPress，装 WooCommerce 插件</li>
-    <li>选主题（Astra、Storefront 免费）</li>
-    <li>装必备插件：Yoast SEO、Wordfence（安全）、WP Rocket（缓存）</li>
-    <li>配置支付（Stripe、PayPal）和运费</li>
-    <li>上架商品，测试下单</li>
+    <li>买主机和域名：推荐 SiteGround、Cloudways 或 Hostinger，选支持 WooCommerce 的套餐（PHP 8.2+、MySQL 8+）</li>
+    <li>安装 WordPress：大多数主机有一键安装，5 分钟搞定</li>
+    <li>安装 WooCommerce 插件：在「插件 → 安装插件」里搜索，装完会引导你填店铺信息、货币、税率</li>
+    <li>选主题：推荐 Storefront（官方免费）、Astra、Blocksy，避免用主题市场里花哨但臃肿的主题</li>
+    <li>装必备插件：支付（Stripe/PayPal）、物流（ShipStation）、SEO（Rank Math）、缓存（WP Rocket）</li>
+    <li>配置税率和运费：在「WooCommerce → 设置 → 税率」里按国家/州配置，欧盟要开 VAT</li>
   </ol>
-  <h2>维护成本</h2>
-  <ul>
-    <li>主机：$10-50/月</li>
-    <li>插件：$0-200/年</li>
-    <li>维护时间：每周 1-2 小时（更新、备份、安全检查）</li>
-    <li>出问题要自己排查——没有<a href="/posts/customer-support-ai.html">客服</a></li>
-  </ul>
+  <p>第 4 步的「选主题」值得多说一句。很多人被主题市场的演示图吸引，装了一个带 20 个插件的「全能主题」，结果页面加载 5 秒、安全漏洞一堆。WooCommerce 官方推荐的 Storefront 虽然朴素，但轻量、更新及时、和 WooCommerce 完全兼容。</p>
+  <h2>性能和安全：WooCommerce 的两个坑</h2>
+  <p>第一个坑是速度。WooCommerce 默认会加载不少脚本，加上主题和插件，很容易超过 3 秒。优化顺序是：装缓存插件（WP Rocket，$59/年）→ 开启对象缓存（Redis）→ 图片转 WebP → 用 CDN（Cloudflare 免费版即可）。做完这四步，通常能从 4 秒降到 1.5 秒以内。</p>
+  <p>第二个坑是安全。WordPress 是全球被攻击最多的 CMS，WooCommerce 站点因为涉及支付信息更是目标。必做的三件事：装 Wordfence 或 Solid Security 做防火墙、开启自动更新（至少安全补丁）、每天自动备份到异地（UpdraftPlus 可以备份到 Google Drive）。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>插件装太多——网站变慢</li>
-    <li>不备份——出问题数据全丢</li>
-    <li>不更新——安全漏洞</li>
-    <li>选便宜主机——加载慢，影响<a href="/posts/cro-checklist.html">转化</a></li>
+    <li>用便宜共享主机跑 WooCommerce——流量一上来就 500 错误</li>
+    <li>装太多插件——每个插件都是一份性能和安全负担</li>
+    <li>不配置税率——欧盟订单可能被追缴 VAT</li>
+    <li>不做备份——插件冲突导致白屏，数据全丢</li>
+    <li>忽略移动端——WooCommerce 默认主题的移动端体验需要单独检查</li>
   </ul>
+  <h2>什么时候该从 WooCommerce 迁走</h2>
+  <p>如果出现以下情况，说明 WooCommerce 已经不适合你：每月订单超过 5000 单且服务器频繁告警、团队里没有人能处理 PHP 报错、或者你需要用到 Shopify 生态里的某些应用（比如 Shopify 的 POS、Shop Pay）。</p>
+  <p>迁移本身不难——Shopify 有官方的 WooCommerce 导入工具，可以导入商品、客户、订单。但迁移前要规划好 URL 重定向，否则 SEO 排名会掉。</p>
 
     </article>
   </div>

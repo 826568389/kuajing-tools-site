@@ -304,46 +304,55 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>网站分析要装什么</h2>
-  <p>一个<a href="/posts/independent-site-traffic.html">独立站</a>的分析栈至少需要：① GA4（流量/<a href="/posts/cro-checklist.html">转化</a>）；② Search Console（搜索表现）；③ 一个行为工具（Clarity 录屏）；④ 广告平台的 Pixel。</p>
-  <p>装完不算完——要验证数据对不对。</p>
-  <h2>分析栈清单</h2>
+  <h2>数据埋点到底要装什么</h2>
+  <p>「装统计」听起来简单，但大多数独立站的 GA4 只装了页面浏览，没有电商事件——结果就是你能看到有多少人来，却不知道他们买了什么、在哪一步走的。完整的埋点要覆盖三件事：流量来源、行为路径、转化结果。</p>
+  <p>对跨境独立站，最小可用的一套是：GA4（行为分析）+ Google Search Console（搜索流量）+ Meta Pixel（广告归因）+ 一套订单级数据（Shopify 后台或自建数据库）。四者缺一，就会有一个环节是盲的。</p>
+  <h2>GA4 电商事件清单</h2>
   <table>
-    <tr><th>工具</th><th>作用</th><th>安装</th></tr>
-    <tr><td>GA4</td><td>流量、转化、渠道</td><td><a href="/posts/shopify-seo.html">Shopify</a> 插件</td></tr>
-    <tr><td>Search Console</td><td>搜索词、排名、索引</td><td>HTML 验证</td></tr>
-    <tr><td>Microsoft Clarity</td><td>录屏、热力图</td><td>一段代码</td></tr>
-    <tr><td>Meta Pixel</td><td>广告归因</td><td>Shopify 插件</td></tr>
-    <tr><td><a href="/posts/google-ads-basics.html">Google Ads</a> 转化</td><td>广告归因</td><td>gtag</td></tr>
+    <tr><th>事件名</th><th>触发时机</th><th>关键参数</th><th>用途</th></tr>
+    <tr><td>view_item</td><td>商品详情页加载</td><td>item_id, price, currency</td><td>看商品页浏览量和转化率</td></tr>
+    <tr><td>add_to_cart</td><td>点击加入购物车</td><td>item_id, quantity, value</td><td>算加购率</td></tr>
+    <tr><td>begin_checkout</td><td>进入结算页</td><td>value, coupon</td><td>算结算流失</td></tr>
+    <tr><td>purchase</td><td>支付成功</td><td>transaction_id, value, items</td><td>算 GMV 和 ROAS</td></tr>
+    <tr><td>refund</td><td>退款完成</td><td>transaction_id, value</td><td>算净收入</td></tr>
   </table>
-  <h2>安装步骤</h2>
+  <p>这五个事件是 GA4 电商报告的骨架。Shopify 可以通过「Google & YouTube」官方应用自动装上前四个，purchase 需要确认「增强型衡量」已开启。自建站则要在 thank-you 页面手动埋 purchase，并确保 transaction_id 唯一——重复计数会让 GMV 虚高。</p>
+  <h2>UTM 参数：流量的身份证</h2>
+  <p>GA4 靠 UTM 参数区分流量来源。没有 UTM 的链接，GA4 只能归到「直接流量」或「引荐流量」，你就不知道这笔订单到底来自哪个红人、哪封邮件。</p>
+  <table>
+    <tr><th>参数</th><th>填什么</th><th>示例</th></tr>
+    <tr><td>utm_source</td><td>来源平台</td><td>facebook / google / newsletter</td></tr>
+    <tr><td>utm_medium</td><td>媒介类型</td><td>cpc / email / social</td></tr>
+    <tr><td>utm_campaign</td><td>活动名</td><td>2026_spring_sale</td></tr>
+    <tr><td>utm_content</td><td>素材区分</td><td>video_a / banner_b</td></tr>
+  </table>
+  <p>UTM 的命名要统一。建议全部小写、用下划线分隔、不用空格。团队里最好有一份命名规范文档，否则半年后你会看到「Facebook」「facebook」「FB」三种写法，数据没法合并。</p>
+  <h2>装完之后要验证</h2>
   <ol>
-    <li>Shopify 装「Google & YouTube」插件 → 连接 GA4</li>
-    <li>在 Search Console 添加站点（DNS 或 HTML 验证）</li>
-    <li>提交 sitemap.xml</li>
-    <li>装 Clarity：在主题里加代码</li>
-    <li>装 Meta Pixel：Shopify 装「Facebook & Instagram」插件</li>
-    <li>测试：下一笔测试单，看 GA4 有没有 purchase 事件</li>
+    <li>用 GA4 的「实时」报告，自己走一遍下单流程，确认 view_item → add_to_cart → begin_checkout → purchase 四个事件都出现</li>
+    <li>用 Google Tag Assistant 检查标签是否重复触发</li>
+    <li>在 Search Console 提交 sitemap，确认网站已被收录</li>
+    <li>用 Meta Pixel Helper 检查 Pixel 是否只在 purchase 页触发一次</li>
+    <li>跑 3 天后对比 GA4 的订单数和 Shopify 后台的订单数，差异应在 5% 以内</li>
   </ol>
-  <h2>验证</h2>
-  <ul>
-    <li>GA4 实时报告看事件</li>
-    <li>对比 Shopify 订单数和 GA4 的 purchase 数（差异 < 10%）</li>
-    <li>用 Tag Assistant 检查标签</li>
-  </ul>
+  <p>最后一步最容易被跳过，但最重要。GA4 和后台订单数差异超过 10%，通常是因为：purchase 事件重复触发、广告拦截插件屏蔽了 GA4、或者跨域结账没有配置。这三种问题都会让你后面所有的分析结论失真。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>装完不验证——数据不准</li>
-    <li>不设转化事件——看不到转化</li>
-    <li>不装 Search Console——看不到搜索词</li>
-    <li>装太多工具——数据打架</li>
+    <li>只装页面浏览，不装电商事件——等于只装了半套</li>
+    <li>purchase 事件重复触发——GMV 虚高，ROAS 算错</li>
+    <li>UTM 命名不统一——数据无法合并</li>
+    <li>不做跨域配置——用户在第三方支付页完成后，GA4 丢失来源</li>
+    <li>装完不验证——三个月后发现数据一直是错的</li>
   </ul>
+  <h2>隐私合规别忽略</h2>
+  <p>欧盟用户访问时，GA4 和 Pixel 都需要在 Cookie 同意之后才能加载。2024 年起，法国 CNIL 等监管机构对「未同意就加载 Google Analytics」开过罚单。做法是用 CMP（同意管理平台，如 Cookiebot、OneTrust）做前置拦截，用户同意后再加载标签。</p>
+  <p>另外，GA4 的「数据保留期」默认是 2 个月，建议改成 14 个月，否则做同比分析时没有数据。这个设置在「管理 → 数据设置 → 数据保留」里。</p>
 
     </article>
   </div>
