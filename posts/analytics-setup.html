@@ -304,38 +304,36 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>GA4 是网站分析的基础工具。这篇讲清楚：怎么装、看什么指标、怎么设置<a href="/posts/cro-checklist.html">转化</a>事件。</p>
-<h2>GA4 是什么</h2>
-  <p>Google Analytics 4（GA4）是 Google 的网站分析工具，能看流量来源、用户行为、转化。</p>
-  <h2>怎么装</h2>
+  <h2>GA4 怎么装</h2>
+  <p>Google Analytics 4（GA4）是免费的网站分析工具。装好 GA4 是「做增长」的第一步——没有数据，所有优化都是拍脑袋。</p>
+  <h2>安装步骤（Shopify）</h2>
   <ol>
-    <li>创建 GA4 媒体资源</li>
-    <li>获取跟踪代码</li>
-    <li>加到网站 <head></li>
-    <li>设置转化事件</li>
+    <li>在 GA4 创建媒体资源，拿到衡量 ID（G-XXXXXXX）</li>
+    <li>在 Shopify 后台「设置 → 客户事件」粘贴 GA4 ID</li>
+    <li>开启「增强型测量」（自动跟踪滚动、外链、搜索）</li>
+    <li>在 GA4 的「实时报告」确认有数据</li>
   </ol>
-  <h2>看什么指标</h2>
+  <h2>必须设置的 4 个转化事件</h2>
   <table>
-    <tr><th>指标</th><th>含义</th><th>用途</th></tr>
-    <tr><td>用户数</td><td>访问人数</td><td>看流量</td></tr>
-    <tr><td>转化率</td><td>完成目标的比例</td><td>看效果</td></tr>
-    <tr><td><a href="/posts/retention-strategy.html">留存</a></td><td>回访比例</td><td>看粘性</td></tr>
+    <tr><th>事件</th><th>触发</th><th>用途</th></tr>
+    <tr><td>purchase</td><td>下单成功</td><td>转化统计</td></tr>
+    <tr><td>add_to_cart</td><td>加购</td><td>漏斗分析</td></tr>
+    <tr><td>begin_checkout</td><td>进入结账</td><td>弃单分析</td></tr>
+    <tr><td>sign_up</td><td>注册/订阅</td><td>线索统计</td></tr>
   </table>
   <h2>常见错误</h2>
   <ul>
-    <li>不装分析工具，凭感觉</li>
-    <li>不设转化事件，不知道效果</li>
-    <li>不看数据，不做优化</li>
+    <li>只装代码不设转化——数据有了，但不知道转化率</li>
+    <li>不看实时报告——装完不验证，可能没生效</li>
+    <li>不设目标——GA4 的「转化」要手动标记</li>
+    <li>数据不清理——内部流量（自己访问）混进去，数据不准</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>装 GA4 后，第一件事是「设置转化事件」。没有转化事件，你只能看流量，看不到效果。常见的转化事件：下单、注册、<a href="/posts/subscription-model.html">订阅</a>、下载。设置好后，在「广告」或「报告」里就能看到转化率。</p>
-  <p>另外，GA4 要「设转化事件」——下单、注册、订阅，都是转化。</p>
 
     </article>
   </div>

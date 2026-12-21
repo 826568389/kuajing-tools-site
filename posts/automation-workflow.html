@@ -304,35 +304,46 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">自动化</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>自动化工作流能把重复工作交给工具。这篇讲清楚：内容运营哪些环节能自动化、用什么工具、怎么搭。</p>
-<h2>自动化工作流是什么</h2>
-  <p>自动化工作流是把重复的工作交给工具自动完成，减少人工操作。</p>
-  <h2>内容运营的自动化</h2>
+  <h2>内容运营的自动化工作流</h2>
+  <p>内容运营的重复工作很多：选题、写作、排版、发布、数据统计。把这些环节自动化，能把时间留给「判断」和「创意」。</p>
+  <p>一个完整的自动化链路：关键词工具找选题 → AI 写初稿 → 人工校对 → 定时发布 → 数据回流。</p>
+  <h2>各环节的工具与做法</h2>
   <table>
-    <tr><th>环节</th><th>工具</th><th>效果</th></tr>
-    <tr><td>选题</td><td>关键词工具</td><td>自动找词</td></tr>
-    <tr><td>写作</td><td><a href="/posts/ai-writing-tools.html">AI 写作</a></td><td>初稿</td></tr>
-    <tr><td>发布</td><td>定时发布</td><td>自动推送</td></tr>
-    <tr><td>数据</td><td>分析工具</td><td>自动报表</td></tr>
+    <tr><th>环节</th><th>工具</th><th>自动化程度</th></tr>
+    <tr><td>选题</td><td>Ahrefs、Google Keyword Planner</td><td>半自动（人工筛选）</td></tr>
+    <tr><td>写作</td><td>ChatGPT、Claude</td><td>初稿自动，人工校对</td></tr>
+    <tr><td>配图</td><td>Midjourney、Canva</td><td>半自动</td></tr>
+    <tr><td>排版</td><td>Notion、Markdown</td><td>自动</td></tr>
+    <tr><td>发布</td><td>Zapier、Make、平台定时发布</td><td>全自动</td></tr>
+    <tr><td>数据</td><td>GA4、Looker Studio</td><td>自动报表</td></tr>
   </table>
-  <h2>怎么搭建</h2>
+  <h2>搭建步骤</h2>
   <ol>
-    <li>梳理流程</li>
-    <li>找工具</li>
-    <li>小范围测试</li>
-    <li>逐步扩展</li>
+    <li>梳理流程：把每周重复 3 次以上的工作列出来</li>
+    <li>评估收益：自动化能省多少时间，值不值得搭</li>
+    <li>先做一个最小流程：比如「新文章发布 → 自动发 Twitter」</li>
+    <li>跑通后再扩展：加更多环节</li>
   </ol>
-  <h2>建议</h2>
-  <p>从最耗时的环节开始自动化。不要一次搭太复杂，先跑通一个环节。</p>
-  <h2>详细说明</h2>
-  <p>自动化工作流是把重复工作交给工具。内容运营能自动化的环节：选题（关键词工具）、写作（AI 初稿）、发布（定时发布）、数据（自动报表）。建议从「最耗时」的环节开始，跑通一个再扩展。</p>
-  <p>另外，自动化要「留人工审核」——AI 生成的回复，发之前看一眼。</p>
+  <h2>一个可用的 Zap 示例</h2>
+  <ul>
+    <li>Trigger：Notion 数据库新增一行（状态 = 已发布）</li>
+    <li>Action 1：发 Twitter（用文章标题 + 链接）</li>
+    <li>Action 2：写入 Google Sheets（记录发布时间）</li>
+    <li>Action 3：发 Slack 通知（告诉团队）</li>
+  </ul>
+  <h2>常见错误</h2>
+  <ul>
+    <li>一开始就搭复杂流程——先跑通一个最小闭环</li>
+    <li>不监控——流程失败没有通知，数据断了都不知道</li>
+    <li>全自动不人工——AI 写的内容不校对，质量下降</li>
+    <li>工具太多——3 个工具能解决的事，不要用 10 个</li>
+  </ul>
 
     </article>
   </div>

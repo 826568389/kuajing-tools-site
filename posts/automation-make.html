@@ -304,39 +304,43 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Make 比 <a href="/posts/automation-zapier.html">Zapier</a> 更灵活、更便宜。这篇讲清楚：和 Zapier 的区别、常见流程、怎么开始。</p>
-<h2>Make 是什么</h2>
-  <p>Make（原 Integromat）是可视化<a href="/posts/automation-workflow.html">自动化</a>工具，能把不同应用连起来。比 Zapier 更灵活，价格更低。</p>
+  <h2>Make 是什么</h2>
+  <p>Make（原 Integromat）是可视化自动化工具，比 Zapier 更灵活、更便宜。它用「模块」搭建流程，支持分支、循环、错误处理。</p>
+  <p>价格：免费版 1000 次操作/月，付费版 $9/月起。Zapier 免费版只有 100 次任务/月。</p>
   <h2>和 Zapier 对比</h2>
   <table>
     <tr><th>维度</th><th>Zapier</th><th>Make</th></tr>
-    <tr><td>易用</td><td>高</td><td>中</td></tr>
-    <tr><td>灵活</td><td>中</td><td>高</td></tr>
-    <tr><td>价格</td><td>高</td><td>低</td></tr>
+    <tr><td>易用性</td><td>高（线性流程）</td><td>中（需要理解模块）</td></tr>
+    <tr><td>灵活性</td><td>中</td><td>高（分支、循环）</td></tr>
+    <tr><td>价格</td><td>$19.99/月起</td><td>$9/月起</td></tr>
+    <tr><td>应用数量</td><td>6000+</td><td>2000+</td></tr>
   </table>
   <h2>常见流程</h2>
-  <table>
-    <tr><th>触发</th><th>动作</th></tr>
-    <tr><td>新订单</td><td>发邮件</td></tr>
-    <tr><td>新线索</td><td>写表格</td></tr>
-    <tr><td>新评论</td><td>通知</td></tr>
-  </table>
+  <ul>
+    <li>Shopify 新订单 → 写入 Google Sheets → 发 Slack</li>
+    <li>表单提交 → 写入 CRM → 发欢迎邮件</li>
+    <li>每天定时 → 汇总数据 → 发邮件</li>
+  </ul>
   <h2>怎么开始</h2>
   <ol>
-    <li>注册 Make 账号</li>
-    <li>选一个触发器和动作</li>
-    <li>测试流程</li>
-    <li>上线</li>
+    <li>注册 Make，选一个最重复的工作</li>
+    <li>选 Trigger 模块（如 Shopify 的 New Order）</li>
+    <li>选 Action 模块（如 Google Sheets 的 Add a Row）</li>
+    <li>测试，确认字段映射正确</li>
   </ol>
-  <h2>详细说明</h2>
-  <p>Make 比 Zapier 更灵活、更便宜。适合「复杂流程」——多分支、循环、条件判断。建议先从简单的「触发 → 动作」流程开始，跑通后再试复杂的分支。Make 的免费额度比 Zapier 多。</p>
-  <p>另外，Make 的「免费额度」比 Zapier 多——适合预算有限的团队。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>一开始就搭复杂流程——先用 2 个模块跑通</li>
+    <li>不测试——字段映射错了，数据全乱</li>
+    <li>不注意操作数——免费版 1000 次很快用完</li>
+    <li>不监控——流程失败没有通知</li>
+  </ul>
 
     </article>
   </div>

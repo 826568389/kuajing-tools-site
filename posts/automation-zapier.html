@@ -304,38 +304,46 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Zapier 是最常用的<a href="/posts/automation-workflow.html">自动化</a>工具。这篇讲清楚：常见流程、怎么开始、优缺点。</p>
-<h2>Zapier 是什么</h2>
-  <p>Zapier 是自动化工具，能把常用应用连起来，实现「触发 → 动作」的自动化。</p>
-  <h2>常见流程</h2>
+  <h2>Zapier 是什么</h2>
+  <p>Zapier 是最常用的自动化工具，能把 6000+ 个应用连起来，实现「触发 → 动作」的自动化。比如「Shopify 有新订单 → 自动写入 Google Sheets → 发 Slack 通知」。</p>
+  <p>它的核心概念是 Zap（自动化流程）：一个 Trigger（触发器）+ 一个或多个 Action（动作）。免费版每月 100 个任务，付费版 $19.99/月起。</p>
+  <h2>跨境电商常用的 5 个 Zap</h2>
   <table>
     <tr><th>触发</th><th>动作</th><th>用途</th></tr>
-    <tr><td>新订单</td><td>发邮件</td><td>通知</td></tr>
-    <tr><td>新线索</td><td>写表格</td><td>记录</td></tr>
-    <tr><td>新评论</td><td>通知</td><td>提醒</td></tr>
+    <tr><td>Shopify 新订单</td><td>写入 Google Sheets + 发邮件</td><td>订单记录</td></tr>
+    <tr><td>新客户提交表单</td><td>写入 CRM + 发欢迎邮件</td><td>线索管理</td></tr>
+    <tr><td>Amazon 新评论</td><td>发 Slack 通知</td><td>差评预警</td></tr>
+    <tr><td>退款申请</td><td>创建工单 + 通知客服</td><td>售后处理</td></tr>
+    <tr><td>每周一 9 点</td><td>汇总上周数据发邮件</td><td>周报</td></tr>
   </table>
-  <h2>怎么开始</h2>
+  <h2>怎么开始：4 步</h2>
   <ol>
-    <li>注册 Zapier</li>
-    <li>选触发器</li>
-    <li>选动作</li>
-    <li>测试</li>
+    <li>注册 Zapier，选一个最重复的工作（比如「新订单通知」）</li>
+    <li>选 Trigger：比如 Shopify 的「New Order」</li>
+    <li>选 Action：比如 Gmail 的「Send Email」</li>
+    <li>测试：用真实数据跑一遍，确认字段映射正确</li>
   </ol>
-  <h2>优缺点</h2>
+  <h2>Zapier vs Make</h2>
+  <table>
+    <tr><th>维度</th><th>Zapier</th><th>Make</th></tr>
+    <tr><td>易用性</td><td>高（线性流程）</td><td>中（需要理解模块）</td></tr>
+    <tr><td>灵活性</td><td>中</td><td>高（支持分支、循环）</td></tr>
+    <tr><td>价格</td><td>$19.99/月起</td><td>免费版 1000 次/月</td></tr>
+    <tr><td>应用数量</td><td>6000+</td><td>2000+</td></tr>
+  </table>
+  <h2>常见错误</h2>
   <ul>
-    <li>优点：易用、集成多</li>
-    <li>缺点：价格较高、复杂流程受限</li>
+    <li>一开始就搭复杂流程——先用 1 个 Trigger + 1 个 Action 跑通</li>
+    <li>不测试——字段映射错了，数据全乱</li>
+    <li>不注意任务数——免费版 100 个任务很快用完</li>
+    <li>不监控——Zap 失败没有通知，数据断了都不知道</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>Zapier 适合「简单、常用」的自动化，比如「新表单 → 写表格」「新订单 → 发邮件」。优点是集成多、易用；缺点是价格高、复杂流程受限。如果流程复杂（多分支、循环），考虑 <a href="/posts/automation-make.html">Make</a>。</p>
-  <p>另外，Zapier 的「免费额度」有限——每月 100 个任务，超出要付费。</p>
-  <p>另外，Zapier 要「测试」——上线前先跑一遍，看有没有报错。</p>
 
     </article>
   </div>

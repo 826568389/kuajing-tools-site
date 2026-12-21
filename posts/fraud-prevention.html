@@ -304,38 +304,44 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>跨境交易欺诈率高。这篇讲清楚：五个<a href="/posts/risk-management.html">风控</a>要点、常见欺诈信号、常见错误。</p>
-<h2>跨境防欺诈要点</h2>
-  <p>跨境交易欺诈率高：盗刷、<a href="/posts/chargeback-handling.html">拒付</a>、假地址。做好风控能减少损失。</p>
-  <h2>五个要点</h2>
+  <h2>跨境订单欺诈的 5 个信号</h2>
+  <p>跨境卖家最常见的欺诈是「信用卡盗刷」和「虚假退货」。前者导致拒付（chargeback），后者直接损失货物。识别欺诈的关键是看「订单行为是否异常」。</p>
+  <table>
+    <tr><th>信号</th><th>说明</th><th>风险</th></tr>
+    <tr><td>订单金额突然变大</td><td>新客户第一单就买高价商品</td><td>高</td></tr>
+    <tr><td>收货地址与账单地址不符</td><td>尤其是跨州、跨国的地址</td><td>中</td></tr>
+    <tr><td>要求加急发货</td><td>骗子希望在你反应过来前发货</td><td>高</td></tr>
+    <tr><td>邮箱是临时邮箱</td><td>如 @mailinator.com 等</td><td>高</td></tr>
+    <tr><td>同一 IP 多个订单</td><td>可能是盗刷团伙</td><td>高</td></tr>
+  </table>
+  <h2>5 个风控要点</h2>
   <ol>
-    <li>验证地址（AVS）</li>
-    <li>要求 CVV</li>
-    <li>高风险订单人工审核</li>
-    <li>保留<a href="/posts/cross-border-logistics.html">物流</a>单</li>
-    <li>监控异常订单</li>
+    <li>地址验证（AVS）：要求信用卡账单地址与收货地址一致</li>
+    <li>3D Secure：对高风险订单强制验证</li>
+    <li>设置金额阈值：超过 $200 的订单人工审核</li>
+    <li>黑名单：把拒付过的邮箱、地址、IP 加入黑名单</li>
+    <li>物流签收：高客单商品要求签收确认（Signature Confirmation）</li>
   </ol>
-  <h2>常见欺诈信号</h2>
+  <h2>工具</h2>
   <ul>
-    <li>大额订单</li>
-    <li>地址和 IP 不符</li>
-    <li>多次拒付</li>
+    <li>Stripe Radar：内置风控，按交易额收费</li>
+    <li>Signifyd：专门的电商风控，拒付包赔</li>
+    <li>Shopify Fraud Filter：免费，基础规则</li>
+    <li>NoFraud：按订单收费，适合中小卖家</li>
   </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>不验证地址</li>
-    <li>不保留凭证</li>
-    <li>不监控异常</li>
+    <li>只看订单金额——小额订单也可能是测试盗刷</li>
+    <li>不设人工审核——高客单订单自动发货，拒付后追不回来</li>
+    <li>不记录拒付原因——同样的欺诈模式会重复出现</li>
+    <li>不做地址验证——AVS 是最基础也最有效的风控</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>跨境防欺诈的五个要点：验证地址（AVS）、要求 CVV、高风险订单人工审核、保留物流单、监控异常订单。常见欺诈信号：大额订单、地址和 IP 不符、多次拒付。发现异常订单，先「暂停发货」，联系客户确认，再决定是否发货。</p>
-  <p>另外，建议给「高风险订单」设一个自动标记规则：比如「首单 + 大额 + 地址与 IP 不符」自动标记，人工审核后再发货。</p>
 
     </article>
   </div>

@@ -304,28 +304,44 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>面向欧美用户，隐私<a href="/posts/cross-border-compliance.html">合规</a>是硬性要求。</p>
-  <p>面向欧美用户，隐私合规是硬性要求。这篇讲清楚：<a href="/posts/gdpr-compliance.html">GDPR</a> 和 Cookie 提示怎么做、常见错误。</p>
-<h2>一、要点</h2>
+  <h2>GDPR 到底管什么</h2>
+  <p>GDPR（通用数据保护条例）是欧盟的隐私法规，管的是「你收集、存储、使用欧盟居民个人数据」的行为。只要你的网站有欧盟访客，并且收集了他们的数据（Cookie、邮箱、订单信息），就适用。</p>
+  <p>违规罚款上限是 2000 万欧元或全球年营业额的 4%（取高者）。对小站来说，更现实的风险是：Google Ads、Facebook Ads 会因为「隐私合规不达标」限制你的投放。</p>
+  <h2>合规的 4 件事</h2>
+  <table>
+    <tr><th>事项</th><th>要求</th><th>怎么做</th></tr>
+    <tr><td>隐私政策</td><td>写清收集什么数据、为什么、存多久</td><td>用 Termly 或 iubenda 生成，放在页脚</td></tr>
+    <tr><td>Cookie 同意</td><td>同意前不加载跟踪脚本</td><td>Cookiebot、CookieYes，配置成「默认拒绝」</td></tr>
+    <tr><td>数据删除权</td><td>用户可要求删除自己的数据</td><td>在隐私政策里留邮箱，30 天内处理</td></tr>
+    <tr><td>数据可携带</td><td>用户可导出自己的数据</td><td>提供导出入口或邮件申请</td></tr>
+  </table>
+  <h2>Cookie 弹窗的正确做法</h2>
+  <ol>
+    <li>首次访问时弹出，必须同时有「接受」和「拒绝」两个按钮</li>
+    <li>「拒绝」按钮不能比「接受」按钮小或颜色浅——这叫「暗黑模式」，不合规</li>
+    <li>用户拒绝后，只加载必要的 Cookie（登录、购物车），不加载分析、广告脚本</li>
+    <li>在页脚留「Cookie 设置」入口，用户可以随时改主意</li>
+  </ol>
+  <h2>工具与成本</h2>
   <ul>
-    <li>隐私政策页面</li>
-    <li>Cookie 同意弹窗</li>
-    <li>数据收集最小化</li>
-    <li>用户数据删除权</li>
+    <li>Cookiebot：免费版支持 1 个域名、每月 100 次扫描，付费约 €10/月起</li>
+    <li>CookieYes：免费版 1 万次浏览/月，付费 $10/月起</li>
+    <li>Termly：隐私政策生成器，免费版可用</li>
+    <li>自建：用 Google Tag Manager 的「同意模式」（Consent Mode），免费但需要配置</li>
   </ul>
-  <h2>二、工具</h2>
-  <p>用现成的 Cookie 同意工具（如 Cookiebot）可以快速合规。</p>
-  <h2>详细说明</h2>
-  <p>GDPR 合规三件事：隐私政策写清收集什么数据、Cookie 同意弹窗（同意后才加载跟踪）、提供数据删除入口。建议按 GDPR 标准做，欧美市场都覆盖。</p>
-  <p>另外，Cookie 弹窗要「真的能拒绝」——只给「同意」按钮不给「拒绝」，是不合规的。</p>
-  <p>另外，隐私政策要「用大白话写」——用户看得懂，才算「知情同意」。</p>
-  <p>另外，GDPR 的「数据可携带」——用户有权导出自己的数据，网站要提供入口。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>只给「同意」按钮，没有「拒绝」——这是最常见的违规</li>
+    <li>隐私政策直接抄别人的——里面写的公司名都不是你的</li>
+    <li>弹窗挡住页面但用户关不掉——体验差且不合规</li>
+    <li>拒绝后还在加载 Google Analytics——等于没做</li>
+  </ul>
 
     </article>
   </div>

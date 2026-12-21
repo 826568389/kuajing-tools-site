@@ -304,36 +304,37 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>从平台搬到<a href="/posts/independent-site-traffic.html">独立站</a>，要保住 SEO 和数据。这篇讲清楚：迁移清单、SEO 注意、常见错误。</p>
-<h2>为什么要迁移</h2>
-  <p>从平台（如 Amazon）搬到独立站，能拿到客户数据、建立<a href="/posts/brand-building.html">品牌</a>。但迁移要保住 SEO 和数据。</p>
+  <h2>Shopify 迁移：从其他平台搬过来</h2>
+  <p>从 WooCommerce、Magento、Shopee 等平台迁移到 Shopify，核心是「数据迁移」：产品、客户、订单、SEO 链接。</p>
   <h2>迁移清单</h2>
+  <table>
+    <tr><th>数据</th><th>怎么迁</th><th>注意</th></tr>
+    <tr><td>产品</td><td>CSV 导入</td><td>图片要重新上传</td></tr>
+    <tr><td>客户</td><td>CSV 导入</td><td>密码需要重置</td></tr>
+    <tr><td>订单</td><td>CSV 导入</td><td>历史订单只读</td></tr>
+    <tr><td>SEO 链接</td><td>301 重定向</td><td>避免流量丢失</td></tr>
+  </table>
+  <h2>迁移步骤</h2>
   <ol>
-    <li>保留 URL 或做 301 重定向</li>
-    <li>导出商品和客户</li>
-    <li>迁移订单</li>
-    <li>测试支付</li>
+    <li>导出原平台数据（产品、客户、订单）</li>
+    <li>在 Shopify 后台「导入」CSV</li>
+    <li>设置 301 重定向：把旧 URL 指向新 URL</li>
+    <li>测试：下单、支付、邮件通知</li>
+    <li>切换域名 DNS</li>
   </ol>
-  <h2>SEO 注意</h2>
-  <ul>
-    <li>旧链接 301 到新链接</li>
-    <li>提交新 sitemap</li>
-    <li>更新 <a href="/posts/google-search-console.html">Google Search Console</a></li>
-  </ul>
   <h2>常见错误</h2>
   <ul>
-    <li>不做 301，流量全丢</li>
-    <li>客户数据没迁移</li>
-    <li>支付没测试，上线才发现问题</li>
+    <li>不做 301 重定向——旧链接失效，流量丢失</li>
+    <li>不测试——上线后才发现支付有问题</li>
+    <li>一次性迁移——先迁产品，再迁客户，分步走</li>
+    <li>不备份——迁移出问题，原数据还在</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>从平台（如 Amazon）搬到独立站，要保住 SEO 和数据。迁移清单：保留 URL 或做 301 重定向、导出商品和客户、迁移订单、测试支付。SEO 注意：旧链接 301 到新链接、提交新 sitemap、更新 Search Console。</p>
 
     </article>
   </div>

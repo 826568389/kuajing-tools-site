@@ -304,38 +304,37 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">广告</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Pixel 是 <a href="/posts/facebook-ads-guide.html">Facebook 广告</a>的「眼睛」。这篇讲清楚：怎么装、事件类型、常见错误。</p>
-<h2>Facebook Pixel 是什么</h2>
-  <p>Facebook Pixel 是装在你网站上的代码，用来追踪用户行为，帮广告优化。</p>
-  <h2>怎么装</h2>
+  <h2>Pixel 是什么</h2>
+  <p>Facebook Pixel 是一段跟踪代码，装在网站上后，能记录访客的行为（浏览、加购、购买），并把这些数据回传给 Facebook，用于优化广告和做再营销。</p>
+  <p>没有 Pixel，Facebook 的算法就不知道谁转化了，广告效果会差很多。</p>
+  <h2>安装步骤（Shopify）</h2>
   <ol>
-    <li>在 Facebook 广告后台获取代码</li>
-    <li>加到网站 <head></li>
-    <li>设置事件（浏览、加购、购买）</li>
-    <li>验证</li>
+    <li>在 Facebook Events Manager 创建 Pixel，拿到 Pixel ID</li>
+    <li>在 Shopify 后台「Facebook & Instagram」应用里连接 Pixel</li>
+    <li>开启「数据共享」，选择「最大」</li>
+    <li>用 Facebook 的「Test Events」工具测试：下单一次，看是否收到 Purchase 事件</li>
   </ol>
-  <h2>事件类型</h2>
+  <h2>必须装的 4 个事件</h2>
   <table>
-    <tr><th>事件</th><th>触发</th></tr>
-    <tr><td>PageView</td><td>浏览页面</td></tr>
-    <tr><td>AddToCart</td><td>加购</td></tr>
-    <tr><td>Purchase</td><td>购买</td></tr>
+    <tr><th>事件</th><th>触发时机</th><th>用途</th></tr>
+    <tr><td>PageView</td><td>每个页面加载</td><td>基础跟踪</td></tr>
+    <tr><td>ViewContent</td><td>产品页</td><td>再营销受众</td></tr>
+    <tr><td>AddToCart</td><td>加购</td><td>弃单挽回</td></tr>
+    <tr><td>Purchase</td><td>下单成功</td><td>转化优化</td></tr>
   </table>
   <h2>常见错误</h2>
   <ul>
-    <li>不装 Pixel</li>
-    <li>事件设置不全</li>
-    <li>不验证</li>
+    <li>只装 PageView——没有转化数据，广告无法优化</li>
+    <li>事件重复触发——Purchase 触发两次，数据翻倍</li>
+    <li>不测试——装完不验证，可能根本没生效</li>
+    <li>iOS 14 后不做 Conversions API——数据丢失严重</li>
   </ul>
-  <h2>详细说明</h2>
-  <p>Facebook Pixel 要装对「事件」：PageView（浏览）、AddToCart（加购）、Purchase（购买）。装好后用「事件测试工具」验证。没有 Pixel，广告优化就是盲投。</p>
-  <p>另外，Pixel 要「验证」——用「事件测试工具」看有没有触发。</p>
 
     </article>
   </div>

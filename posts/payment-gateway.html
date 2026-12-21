@@ -304,39 +304,36 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">跨境</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 4 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>收款通道选错，钱可能被冻。这篇讲清楚：Stripe、PayPal、PingPong 的对比、怎么选。</p>
-<h2>收款通道怎么选</h2>
-  <p>收款通道影响费率、到账速度、<a href="/posts/risk-management.html">风控</a>。选错通道，钱可能被冻。</p>
+  <h2>收款通道怎么选</h2>
+  <p>跨境收款通道主要有三类：信用卡通道（Stripe、PayPal）、平台收款（PingPong、Payoneer）、本地钱包（东南亚、拉美）。选哪个看你的市场、客单价、客户习惯。</p>
   <h2>对比</h2>
   <table>
-    <tr><th>通道</th><th>费率</th><th>适合</th></tr>
-    <tr><td>Stripe</td><td>2.9%+</td><td><a href="/posts/independent-site-traffic.html">独立站</a></td></tr>
-    <tr><td>PayPal</td><td>4.4%+</td><td>通用</td></tr>
-    <tr><td>PingPong</td><td>低</td><td>国内卖家</td></tr>
+    <tr><th>通道</th><th>费率</th><th>适合</th><th>特点</th></tr>
+    <tr><td>Stripe</td><td>2.9% + $0.30</td><td>欧美、独立站</td><td>信用卡、Apple Pay</td></tr>
+    <tr><td>PayPal</td><td>3.4%-4.4% + 固定费</td><td>欧美、中等客单</td><td>买家信任度高</td></tr>
+    <tr><td>PingPong</td><td>0.3%-1%</td><td>平台回款、B2B</td><td>提现便宜</td></tr>
+    <tr><td>Payoneer</td><td>0-1%</td><td>平台回款、B2B</td><td>多币种账户</td></tr>
   </table>
-  <h2>怎么选</h2>
+  <h2>怎么组合</h2>
   <ol>
-    <li>看费率</li>
-    <li>看到账速度</li>
-    <li>看风控</li>
-    <li>多通道备份</li>
+    <li>独立站：Stripe + PayPal 同时开</li>
+    <li>东南亚：加 GrabPay、Mercado Pago 等本地钱包</li>
+    <li>平台回款：PingPong 或 Payoneer</li>
+    <li>高客单：加 3D Secure 验证</li>
   </ol>
   <h2>常见错误</h2>
   <ul>
-    <li>只用一条通道</li>
-    <li>不看风控</li>
-    <li>资料不全</li>
+    <li>只开一个通道——用户想付钱付不了</li>
+    <li>不算法定费率——利润被手续费吃掉</li>
+    <li>不开 3D Secure——拒付率高</li>
+    <li>不对比费率——不同通道费率差 1%-2%</li>
   </ul>
-  <p>收款通道要「多备份」——只用一个通道，被冻结就断了收入。建议至少两个通道。</p>
-  <h2>详细说明</h2>
-  <p>收款通道选型：Stripe（独立站常用，2.9%+）、PayPal（通用，4.4%+）、PingPong（国内卖家，费率低）。建议多通道备份——别只依赖一条。</p>
-  <p>另外，收款要「多通道备份」——只用一个通道，被冻结就断了收入。</p>
 
     </article>
   </div>
