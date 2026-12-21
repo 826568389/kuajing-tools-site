@@ -304,22 +304,23 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>多币种为什么重要</h2>
-  <p>国际买家看到本币价格，<a href="/posts/cro-checklist.html">转化</a>率更高。数据：显示本地货币能提升转化率 10%-20%。<a href="/posts/shopify-seo.html">Shopify</a> 的「Shopify Payments」支持多币种展示和<a href="/posts/payment-gateway.html">收款</a>。</p>
-  <p>但多币种也带来问题：汇率波动、结算成本、价格不一致。</p>
+  <h2>多币种为什么重要</h2>
+  <p>国际买家看到本币价格，转化率更高。数据：显示本地货币能提升转化率 10%-20%。原因是「心理门槛」——一个美国用户看到「$50」能立刻判断「贵不贵」，看到「¥350」要换算，换算的过程就是犹豫。</p>
+  <p>Shopify 的「Shopify Payments」支持多币种展示和收款。但多币种也带来问题：汇率波动、结算成本、价格不一致。</p>
   <h2>三种方案</h2>
   <table>
     <tr><th>方案</th><th>做法</th><th>成本</th></tr>
-    <tr><td>Shopify Payments 多币种</td><td>后台开启，自动换算</td><td>汇率加价约 1%-2%</td></tr>
+    <tr><td>Shopify Payments 多币种</td><td>后台开启，自动换算汇率</td><td>加价约 1%-2%</td></tr>
     <tr><td>第三方换汇应用</td><td>如 Currency Converter</td><td>免费/月费</td></tr>
-    <tr><td>手动<a href="/posts/pricing-strategy.html">定价</a></td><td>每个市场单独定价</td><td>免费，但要维护</td></tr>
+    <tr><td>手动定价</td><td>每个市场单独定价</td><td>免费，但要维护</td></tr>
   </table>
+  <p>「手动定价」的好处是「价格好看」——你可以把 $19.99 定成 €18.99，而不是自动换算出来的 €18.37。坏处是「要维护」——汇率变了要手动改。</p>
   <h2>设置步骤</h2>
   <ol>
     <li>Shopify 后台「设置 → 商店货币」→ 开启「多币种」</li>
@@ -328,20 +329,21 @@ img{max-width:100%;}
     <li>在主题里开启「货币选择器」</li>
     <li>测试：用 VPN 切到不同地区，看价格是否正确</li>
   </ol>
+  <p>第 3 点「舍入规则」很重要。自动换算出来的价格是「€18.372」，看起来不专业。设置舍入规则后，会变成「€18.99」——好看，也好算。</p>
   <h2>注意</h2>
-  <ul>
-    <li>汇率每天变——用自动换算，不要手动改</li>
-    <li>价格要「好看」——$19.99 而不是 $19.87</li>
-    <li>退款按原币种退——注意汇率差</li>
-    <li><a href="/posts/cross-border-tax-basics.html">税务</a>要按当地显示含税价（欧盟）</li>
-  </ul>
+  <p>汇率每天变——用自动换算，不要手动改。手动改的价格，第二天汇率变了就「不准」了。</p>
+  <p>退款按原币种退——注意汇率差。用户用欧元付的款，退款也要退欧元——如果按美元退，用户可能收到「少了的钱」。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只显示美元——非美买家<a href="/posts/churn-reduction.html">流失</a></li>
-    <li>手动定价不更新——汇率变了价格亏</li>
-    <li>不测试——货币选择器不显示</li>
-    <li>忽略含税价——欧盟要求显示含税价</li>
+    <li>只显示美元——非美国用户要自己换算</li>
+    <li>汇率手动改——第二天就不准了</li>
+    <li>价格不「好看」——€18.37 显得不专业</li>
+    <li>退款按美元退——用户收到「少了的钱」</li>
+    <li>税务没处理——多币种下的 VAT 计算容易出错</li>
   </ul>
+  <h2>税务怎么处理</h2>
+  <p>多币种下的税务计算是个坑。欧盟的 VAT 要按「买家所在国」的税率算，而不是「你的国家」。Shopify 的「税务设置」可以按国家/地区配置税率。</p>
+  <p>建议：开启「含税显示」（价格里包含 VAT），这样用户看到的价格就是「最终价」，不会在结账时被「加税」吓到。</p>
 
     </article>
   </div>

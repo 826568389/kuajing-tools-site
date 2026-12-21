@@ -304,39 +304,47 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>为什么需要 UTM 命名规范</h2>
-  <p>UTM 参数是「给链接打标签」，让 <a href="/posts/analytics-setup.html">GA4</a> 知道流量从哪来。但如果命名不统一——「Facebook」「facebook」「fb」——GA4 会把它们当成 3 个不同渠道，数据就乱了。</p>
-  <p>统一命名规范，是「数据可对比」的前提。</p>
-  <h2>命名规范表</h2>
+  <h2>为什么需要命名规范</h2>
+  <p>UTM 参数是「流量的身份证」。但如果命名不统一——有人写「Facebook」，有人写「facebook」，有人写「FB」——GA4 里就会变成三个来源，数据没法合并。</p>
+  <p>命名规范（Naming Convention）就是「团队里所有人用同一套规则命名 UTM」。它的价值是「让数据可比较」——半年前的活动和今天的活动，能用同一张表对比。</p>
+  <h2>UTM 的五个参数</h2>
   <table>
-    <tr><th>参数</th><th>规范</th><th>示例</th></tr>
-    <tr><td>utm_source</td><td>小写、平台名</td><td>facebook、google、newsletter</td></tr>
-    <tr><td>utm_medium</td><td>小写、媒介类型</td><td>cpc、email、social、referral</td></tr>
-    <tr><td>utm_campaign</td><td>小写、下划线、含时间</td><td>black_friday_2026</td></tr>
-    <tr><td>utm_content</td><td>区分素材</td><td>ad_1、button_top</td></tr>
-    <tr><td>utm_term</td><td>关键词（付费搜索）</td><td>running_shoes</td></tr>
+    <tr><th>参数</th><th>填什么</th><th>示例</th><th>注意</th></tr>
+    <tr><td>utm_source</td><td>来源平台</td><td>facebook / google / newsletter</td><td>全小写</td></tr>
+    <tr><td>utm_medium</td><td>媒介类型</td><td>cpc / email / social</td><td>用标准值</td></tr>
+    <tr><td>utm_campaign</td><td>活动名</td><td>2026_spring_sale</td><td>含年份和季节</td></tr>
+    <tr><td>utm_content</td><td>素材区分</td><td>video_a / banner_b</td><td>区分 A/B 素材</td></tr>
+    <tr><td>utm_term</td><td>关键词（付费搜索）</td><td>running_shoes</td><td>只用于付费搜索</td></tr>
   </table>
-  <h2>执行步骤</h2>
+  <p>五个参数里，utm_source 和 utm_medium 最容易被混用。规则是：source 是「从哪来」（facebook、google、newsletter），medium 是「什么类型」（cpc、email、social）。</p>
+  <h2>命名规范的三条规则</h2>
   <ol>
-    <li>建一个「命名规范」文档，团队共享</li>
-    <li>用 Google 的 Campaign URL Builder 生成链接</li>
-    <li>在 GA4 的「流量获取」报告里检查有没有「未设置」的 source/medium</li>
-    <li>每月清理一次：把不规范的命名统一</li>
-    <li>用 Looker Studio 做报表，按规范维度看数据</li>
+    <li>全部小写，用下划线分隔，不用空格（空格会被编码成 %20）</li>
+    <li>用「年份_季节_活动」的格式，如 2026_spring_sale</li>
+    <li>团队共用一个「参数表」——所有 UTM 从表里选，不手写</li>
   </ol>
+  <p>第 3 点「共用参数表」是最有效的。用 Google Sheets 建一个表，列出所有合法的 source/medium/campaign，团队从表里复制——这样就不会出现「Facebook」和「facebook」两种写法。</p>
+  <h2>怎么落地</h2>
+  <p>第一步：建一个「UTM 生成器」——用 Google Sheets 做一个表，输入 source/medium/campaign，自动拼接成完整 URL。第二步：团队共用这个表。第三步：每月检查一次 GA4 的「流量来源」报告，看有没有「不合规」的来源名。</p>
+  <p>工具：Google 的 Campaign URL Builder（免费在线工具）、UTM.io（付费，团队协作）。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>大小写混用——GA4 区分大小写</li>
-    <li>用中文——部分工具不识别</li>
-    <li>同一渠道多种写法——数据分散</li>
-    <li>不记录——下次又忘了怎么命名</li>
+    <li>大小写混用——「Facebook」和「facebook」变成两个来源</li>
+    <li>用空格——被编码成 %20，数据难看</li>
+    <li>campaign 不带年份——半年后分不清是哪次活动</li>
+    <li>手写 UTM——容易写错，用生成器</li>
+    <li>不检查——三个月后才发现数据是乱的</li>
   </ul>
+  <h2>一个完整的例子</h2>
+  <p>假设你在 Facebook 投了一个春季促销的广告，素材是视频 A。完整的 UTM 应该是：</p>
+  <p>utm_source=facebook&utm_medium=cpc&utm_campaign=2026_spring_sale&utm_content=video_a</p>
+  <p>这样在 GA4 里，你能看到「facebook / cpc / 2026_spring_sale / video_a」这个组合带来了多少流量、多少转化。如果视频 A 和视频 B 的转化率不同，你能一眼看出来。</p>
 
     </article>
   </div>

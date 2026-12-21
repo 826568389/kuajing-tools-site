@@ -304,15 +304,15 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>AI 搜索改变了什么</h2>
+  <h2>AI 搜索改变了什么</h2>
   <p>2024 年起，Google 的 AI Overviews、ChatGPT Search、Perplexity 开始直接给答案，用户点链接的比例下降。Gartner 预测到 2026 年传统搜索量将下降 25%。</p>
-  <p>但机会也在：AI 答案里被引用的来源，会获得「<a href="/posts/brand-building.html">品牌</a>曝光 + 信任」。被 AI 引用一次，效果可能抵得上 10 次普通点击。</p>
+  <p>但机会也在：AI 答案里被引用的来源，会获得「品牌曝光 + 信任」。被 AI 引用一次，效果可能抵得上 10 次普通点击。</p>
   <h2>AI 喜欢引用什么样的内容</h2>
   <table>
     <tr><th>特征</th><th>做法</th><th>为什么</th></tr>
@@ -322,27 +322,30 @@ img{max-width:100%;}
     <tr><td>作者有身份</td><td>署名 + 资历</td><td>E-E-A-T 信号</td></tr>
     <tr><td>页面可抓取</td><td>不屏蔽 GPTBot / Google-Extended</td><td>AI 才能读到</td></tr>
   </table>
+  <p>五条里，「直接给答案」最重要。AI 搜索的答案是「抽取式」的——它从你的页面里抽一段话作为答案。如果你的开头 2 句就是答案，被抽中的概率最高。</p>
   <h2>五个可执行动作</h2>
   <ol>
     <li>在 robots.txt 里允许 GPTBot、ClaudeBot、Google-Extended 抓取（除非你明确不想被 AI 用）</li>
-    <li>每篇文章开头加一段 40-60 字的「直接答案」，用问答式 H2</li>
-    <li>加 FAQ <a href="/posts/schema-markup.html">结构化数据</a>（FAQPage schema），让 AI 直接读到问答</li>
-    <li>在文中标注数据来源和年份，例如「据 Baymard Institute 2024 年数据」</li>
-    <li>建一个「llms.txt」文件（可选），列出站点核心页面，方便 AI 索引</li>
+    <li>每篇文章开头加一段「直接回答」——2-3 句话给出结论</li>
+    <li>用 H2 写成「问题式」标题（「什么是 XX」「怎么做 XX」），AI 更容易匹配</li>
+    <li>加 FAQ 区块——用 FAQPage 结构化数据标记</li>
+    <li>在文章里引用权威来源（官方报告、行业数据），并标注年份</li>
   </ol>
-  <h2>怎么知道有没有被 AI 引用</h2>
-  <ul>
-    <li>在 ChatGPT / Perplexity 里搜你的品牌名 + 核心问题，看是否被提到</li>
-    <li>看 <a href="/posts/analytics-setup.html">GA4</a> 的「AI 流量」：来源里出现 chatgpt.com、perplexity.ai、gemini.google.com</li>
-    <li>用 Semrush 的 AI Visibility 或 Profound 追踪 AI 提及</li>
-  </ul>
+  <p>第 1 点「允许抓取」是前提。很多网站默认在 robots.txt 里屏蔽了 AI 爬虫——结果 AI 搜索里永远看不到你的内容。</p>
+  <h2>FAQ 区块怎么做</h2>
+  <p>在文章末尾加一个「常见问题」区块，用 3-5 个问答对。每个问题用 H3，答案 2-3 句。然后用 FAQPage 结构化数据标记——AI 搜索特别喜欢引用 FAQ。</p>
+  <p>FAQ 的问题要「真实」——从用户的搜索词、客服记录里找，不要自己编。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>屏蔽了所有 AI 爬虫——等于主动退出 AI 搜索</li>
-    <li>内容绕圈子不给答案——AI 不会引用</li>
-    <li>没有结构化数据——AI 只能靠猜</li>
-    <li>数据不标来源——AI 不信任，用户也不信</li>
+    <li>屏蔽 AI 爬虫——AI 搜索里看不到你</li>
+    <li>开头绕圈子——AI 抽不到答案</li>
+    <li>没有结构化数据——AI 不知道你是「问答」</li>
+    <li>内容没有数据来源——AI 不信任</li>
+    <li>只做传统 SEO——AI 搜索的流量拿不到</li>
   </ul>
+  <h2>怎么衡量 AI 搜索的效果</h2>
+  <p>目前没有「AI 搜索流量」的专门报表。但可以看两个信号：一是 GA4 里「引荐流量」中来自 chatgpt.com、perplexity.ai 的访问；二是品牌词的搜索量变化——被 AI 引用后，品牌词搜索量通常会上升。</p>
+  <p>另一个方法是「手动查」：在 ChatGPT 和 Perplexity 里搜你的核心关键词，看你的网站有没有被引用。每月查一次，记录变化。</p>
 
     </article>
   </div>

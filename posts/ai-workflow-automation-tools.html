@@ -304,15 +304,15 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">自动化</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>AI 工作流自动化是什么</h2>
-  <p>AI 工作流自动化是「把重复的任务用 AI + 自动化工具串起来」：比如「每天自动拉订单数据 → AI 总结 → 发到 Slack」。</p>
-  <p>2026 年主流工具：n8n（开源）、<a href="/posts/automation-make.html">Make</a>、<a href="/posts/automation-zapier.html">Zapier</a>、Dify。</p>
+  <h2>AI 工作流自动化是什么</h2>
+  <p>AI 工作流自动化是「把重复的任务用 AI + 自动化工具串起来」：比如「每天自动拉订单数据 → AI 总结 → 发到 Slack」。它和传统自动化的区别是「多了 AI 节点」——AI 负责「理解」和「生成」，自动化工具负责「搬运」。</p>
+  <p>2026 年主流工具：n8n（开源）、Make、Zapier、Dify。四个工具的定位不同：Zapier 最简单、Make 性价比高、n8n 可定制、Dify 偏 AI 应用。</p>
   <h2>工具对比</h2>
   <table>
     <tr><th>工具</th><th>价格</th><th>特点</th><th>适合</th></tr>
@@ -321,27 +321,34 @@ img{max-width:100%;}
     <tr><td>n8n</td><td>免费（自托管）</td><td>开源、可定制</td><td>技术型</td></tr>
     <tr><td>Dify</td><td>免费/云版</td><td>AI 应用搭建</td><td>AI 工作流</td></tr>
   </table>
+  <p>选型的第一原则是「先跑通再优化」。很多人一上来就研究 n8n 的代码节点，结果两周没上线一条流程。正确做法是先用 Zapier 或 Make 的模板跑通一条最简单的，确认有价值后再考虑迁移。</p>
   <h2>三个电商场景</h2>
   <ol>
-    <li><a href="/posts/customer-support-ai.html">客服</a>自动回复：<a href="/posts/shopify-seo.html">Shopify</a> 订单 → AI 生成回复 → 发邮件</li>
-    <li><a href="/posts/product-selection-method.html">选品</a>监控：每天抓<a href="/posts/competitor-analysis.html">竞品</a>价格 → 存表格 → 异常提醒</li>
+    <li>客服自动回复：Shopify 订单 → AI 生成回复 → 发邮件</li>
+    <li>选品监控：每天抓竞品价格 → 存表格 → 异常提醒</li>
     <li>内容生产：关键词 → AI 写大纲 → 人工审核 → 发布</li>
   </ol>
+  <p>三个场景里，「客服自动回复」最容易落地——规则清晰、出错代价低。「选品监控」需要写爬虫，技术门槛高一些。「内容生产」需要人工审核，不能全自动。</p>
   <h2>上手步骤</h2>
-  <ul>
+  <ol>
     <li>先找一个「重复 3 次以上」的任务</li>
     <li>用 Zapier/Make 搭流程，先手动跑通</li>
     <li>加 AI 节点（OpenAI / Claude）</li>
     <li>先「人在回路」——AI 做完你检查</li>
     <li>稳定后再全自动</li>
-  </ul>
+  </ol>
+  <p>第 4 点「人在回路」很关键。AI 会犯错——它可能生成错误的回复、错误的数据。先「AI 做 + 人检查」，跑 2 周确认稳定，再考虑全自动。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>一上来就全自动——出错没人发现</li>
-    <li>流程太复杂——调试困难</li>
-    <li>不设错误处理——失败没通知</li>
-    <li>不看成本——API 调用费超预算</li>
+    <li>一上来就搭复杂流程——先跑通最简单的</li>
+    <li>不做错误处理——流程断了没人知道</li>
+    <li>把需要判断的事也自动化——AI 判断错了，损失比人工慢一点大得多</li>
+    <li>所有工具都接——集成越多，维护成本越高</li>
+    <li>不做文档——半年后没人知道这条流程在干嘛</li>
   </ul>
+  <h2>成本怎么算</h2>
+  <p>一条流程的成本 = 工具订阅费 + AI API 调用费。Zapier 的 $19.99/月包含 750 次任务；OpenAI 的 API 按 token 计费，一条「AI 总结」大约 $0.001-0.01。</p>
+  <p>算收益：一条流程如果每周省 2 小时、每月减少 3 次人为错误，按人力成本 50 元/小时算，一年价值约 6000 元——远超工具订阅费。</p>
 
     </article>
   </div>
