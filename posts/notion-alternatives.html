@@ -215,8 +215,10 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:36px;align-items:start;}
+.article-wrap{max-width:1080px;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:48px;align-items:start;}
 .article-aside{position:sticky;top:88px;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -334,7 +336,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=2026 年 Notion 的 5 个平替：哪个更适合中文团队？&url=https://kuajingtools.top/posts/notion-alternatives.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=2026 年 Notion 的 5 个平替：哪个更适合中文团队？&url=https://kuajingtools.top/posts/notion-alternatives.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/nocode-tools.html"><span class="pn-label">← 上一篇</span><span class="pn-title">无代码工具：不会编程也能做产品</span></a><a class="pn-item pn-next" href="/posts/notion-template.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Notion 模板：内容运营的模板怎么搭</span></a></nav>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/north-star-metric.html"><span class="pn-label">← 上一篇</span><span class="pn-title">北极星指标：团队该盯哪个数字</span></a><a class="pn-item pn-next" href="/posts/notion-template.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Notion 模板：内容运营的模板怎么搭</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SaaS</span><a href="/posts/crm-selection.html">CRM 选型：HubSpot、Salesforce、Zoho 怎么选</a></div><div class="related-item"><span class="tag">SaaS</span><a href="/posts/erp-for-ecommerce.html">电商 ERP 选型：订单、库存、财务怎么打通</a></div></div></section>
   
   <div class="cta">

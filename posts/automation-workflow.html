@@ -215,8 +215,10 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:36px;align-items:start;}
+.article-wrap{max-width:1080px;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:48px;align-items:start;}
 .article-aside{position:sticky;top:88px;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -340,7 +342,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=数字人运营的自动化工作流：从选题到发布全链路&url=https://kuajingtools.top/posts/automation-workflow.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/automation-make.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Make 自动化：比 Zapier 更灵活的方案</span></a><a class="pn-item pn-next" href="/posts/automation-zapier.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Zapier 自动化：把常用工具连起来</span></a></nav>
-  
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">自动化</span><a href="/posts/ai-workflow-automation-tools.html">AI 自动化工作流：哪些重复工作可以交给机器</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>
