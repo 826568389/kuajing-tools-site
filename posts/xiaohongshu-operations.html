@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>小红书起号的逻辑</h2>
+<h2>小红书起号的逻辑</h2>
   <p>小红书是「内容推荐 + 搜索」双驱动的平台。新号没有粉丝基础，靠的是「内容被推荐」和「被搜索到」。所以起号阶段的核心是：发对内容、被推荐、被搜到。</p>
   <p>前 30 天是关键期：平台会给新号一定的流量扶持，这时候发的内容决定了账号的标签和初始权重。</p>
   <h2>前 30 天的节奏</h2>
@@ -379,15 +380,14 @@ img{max-width:100%;}
   <p>更稳的做法是「先做内容价值，再引导关注」，把用户沉淀到粉丝群或邮件列表。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

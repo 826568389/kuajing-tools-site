@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>技术 SEO 是什么</h2>
+<h2>技术 SEO 是什么</h2>
   <p>技术 SEO（Technical SEO）是「让搜索引擎能爬取、理解、索引你的网站」。它不直接提升排名，但做不好，内容再好也排不上去——因为搜索引擎根本看不到你的内容。</p>
   <p>核心五件事：可抓取（robots.txt 不屏蔽重要页面）、可索引（sitemap 提交、无 noindex）、速度快（LCP < 2.5 秒）、移动友好、结构化数据。</p>
   <h2>技术 SEO 检查清单</h2>
@@ -355,15 +356,14 @@ img{max-width:100%;}
   <p>用 Rich Results Test 检查是否有效。有效的结构化数据能让搜索结果出现「星级」「价格」「FAQ 折叠」等富媒体展示，点击率能提升 10%-30%。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -371,7 +371,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=技术 SEO 清单：网站被收录前必须检查的 10 项&url=https://kuajingtools.top/posts/technical-seo.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/team-building.html"><span class="pn-label">← 上一篇</span><span class="pn-title">小团队搭建：跨境团队怎么分工</span></a><a class="pn-item pn-next" href="/posts/temu-seller.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Temu 卖家入驻：全托管模式怎么玩</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

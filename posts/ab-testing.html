@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>A/B 测试到底是什么</h2>
+<h2>A/B 测试到底是什么</h2>
   <p>A/B 测试是把同一批流量随机分成两组，一组看原版（A），一组看改版（B），用统计方法判断改版带来的差异是真实效果还是随机波动。它的价值不在于「测了什么」，而在于「结论能不能拿去用」——一个样本不足、周期不够的测试，结论往往是错的。</p>
   <p>很多团队把 A/B 测试当成「改改看效果」：改完按钮颜色，三天后<a href="/posts/cro-checklist.html">转化</a>率高了一点，就宣布成功。但三天里的流量可能刚好是周末，或者广告投放刚好换了素材——这些因素都会让结果失真。</p>
   <h2>为什么大多数 A/B 测试结论不可信</h2>
@@ -360,22 +361,21 @@ img{max-width:100%;}
   <p>另一个办法是测「更大的改动」：把提升幅度目标从 10% 提到 50%，所需样本量会大幅下降。小流量站应该优先测那些「明显可能有大效果」的改动，比如重写首屏标题、换主图、去掉结账页的强制注册。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=A/B 测试入门：怎么测才有效&url=https://kuajingtools.top/posts/ab-testing.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=A/B 测试入门：怎么测才有效&url=https://kuajingtools.top/posts/ab-testing.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-next" href="/posts/ads-budget-allocation.html"><span class="pn-label">下一篇 →</span><span class="pn-title">广告预算分配：新账户怎么花钱</span></a></nav>
+  <nav class="prevnext"><a class="pn-item pn-next" href="/posts/ad-creative-testing-framework.html"><span class="pn-label">下一篇 →</span><span class="pn-title">广告素材测试框架：怎么测才不浪费预算</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">转化</span><a href="/posts/cro-checklist.html">转化率优化清单：20 个能立刻改的点</a></div><div class="related-item"><span class="tag">转化</span><a href="/posts/cro-homepage-optimization.html">首页转化优化：访客三秒内要知道什么</a></div><div class="related-item"><span class="tag">转化</span><a href="/posts/cro-product-photography.html">产品摄影：影响转化率的细节</a></div></div></section>
   
   <div class="cta">

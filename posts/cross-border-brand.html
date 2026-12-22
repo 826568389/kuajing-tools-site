@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>跨境品牌到底是什么</h2>
+<h2>跨境品牌到底是什么</h2>
   <p>跨境品牌不是「注册一个商标」，而是「让海外用户在货架上认出你、记住你、愿意为你的名字多付钱」。商标是法律保护，品牌是心智占位——前者花几百美元就能办，后者要花几年。</p>
   <p>很多卖家把「品牌」理解成「logo + 包装」，结果产品换了三批，logo 换了三个，用户根本记不住。真正的品牌是「一致的承诺」：你卖什么、给谁、凭什么。</p>
   <h2>品牌建设的四个层次</h2>
@@ -352,15 +353,14 @@ img{max-width:100%;}
   <p>一个可执行的节奏：前 3 个月做「识别层」（logo、包装、店铺视觉），第 4-6 个月做「信任层」（评价、认证、售后），第 7-12 个月做「偏好层」（品牌故事、内容营销）。一年下来，品牌的基础就搭起来了。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

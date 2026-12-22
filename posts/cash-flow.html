@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>现金流为什么比利润重要</h2>
+<h2>现金流为什么比利润重要</h2>
   <p>现金流（Cash Flow）是「账上有没有钱」。很多店「账面赚钱」但「现金流断了」——因为钱都压在库存里、在等平台回款。利润是会计概念，现金流才是你能不能发工资、能不能进货的现实。</p>
   <p>跨境卖家尤其容易断：备货要提前 2-3 个月付钱，平台回款要等 14-30 天，广告费每周扣，物流费月结。三笔钱进出时间错开，账上就容易空。</p>
   <h2>现金流的三个坑</h2>
@@ -371,15 +372,14 @@ img{max-width:100%;}
   <p>融资前先算清「这笔钱能带来多少回报」。如果回报率低于资金成本，不如不融。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

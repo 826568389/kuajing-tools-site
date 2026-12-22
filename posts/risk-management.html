@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>跨境生意的四类风险</h2>
+<h2>跨境生意的四类风险</h2>
   <p>跨境生意的风险分四类：合规风险（税务、认证、知识产权）、平台风险（封号、下架）、物流风险（延误、丢件、破损）、资金风险（汇率、拒付、现金流）。</p>
   <p>风险管理不是「消除风险」，而是「识别风险 + 提前准备 + 降低损失」。</p>
   <h2>风险与对策</h2>
@@ -354,22 +355,21 @@ img{max-width:100%;}
   <p>防范方式：上架前查「商标」（USPTO 官网）、查「专利」（Google Patents）、不用「品牌 logo」「名人肖像」「卡通形象」。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=风险管理：跨境生意的 5 大风险&url=https://kuajingtools.top/posts/risk-management.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=风险管理：跨境生意的 5 大风险&url=https://kuajingtools.top/posts/risk-management.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/retention-strategy.html"><span class="pn-label">← 上一篇</span><span class="pn-title">留存策略：让用户回来比拉新更重要</span></a><a class="pn-item pn-next" href="/posts/saas-affiliate.html"><span class="pn-label">下一篇 →</span><span class="pn-title">SaaS 联盟：高佣金的推广方式</span></a></nav>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/rfm-customer-segmentation.html"><span class="pn-label">← 上一篇</span><span class="pn-title">RFM 客户分层：把精力花在最有价值的客户身上</span></a><a class="pn-item pn-next" href="/posts/rohs-weee-compliance.html"><span class="pn-label">下一篇 →</span><span class="pn-title">RoHS 与 WEEE：电子产品进欧盟的两道门槛</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-tools.html">网站分析工具：Google Analytics 4 之外，还有哪些轻量选择</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/business-plan.html">商业计划：一页纸讲清你的生意</a></div></div></section>
   
   <div class="cta">

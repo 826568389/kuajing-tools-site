@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>订阅制业务最怕的不是用户取消，而是「悄悄流失」——卡过期、余额不足导致扣款失败，用户没察觉，你也失去了收入。设计一套合理的催缴流程，能把相当一部分失败扣款挽回回来。</p>
+<p>订阅制业务最怕的不是用户取消，而是「悄悄流失」——卡过期、余额不足导致扣款失败，用户没察觉，你也失去了收入。设计一套合理的催缴流程，能把相当一部分失败扣款挽回回来。</p>
   <h2>一、催缴流程的节奏</h2>
   <table>
     <tr><th>时间点</th><th>动作</th><th>目的</th></tr>
@@ -343,22 +344,21 @@ img{max-width:100%;}
   <p>关注三个指标：扣款失败率、挽回率、挽回后 30 天留存。如果挽回率低，先检查通知是否送达、链接是否可用；如果挽回后很快又流失，说明产品价值或定价可能需要重新审视。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=订阅扣款失败挽回：Dunning 流程怎么设计&url=https://kuajingtools.top/posts/subscription-failed-payment-recovery.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=订阅扣款失败挽回：Dunning 流程怎么设计&url=https://kuajingtools.top/posts/subscription-failed-payment-recovery.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/stripe-vs-paypal-independent-site.html"><span class="pn-label">← 上一篇</span><span class="pn-title">独立站收款：Stripe 与 PayPal 怎么搭配成功率最高</span></a><a class="pn-item pn-next" href="/posts/subscription-model.html"><span class="pn-label">下一篇 →</span><span class="pn-title">订阅制：怎么设计会员和续费</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
   
   <div class="cta">

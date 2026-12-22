@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>订阅制为什么难做，但值得做</h2>
+<h2>订阅制为什么难做，但值得做</h2>
   <p>订阅制（Subscription Model）是「每月/每年收一次钱，持续提供产品或服务」。它的好处是收入可预测——1000 个订阅用户，每月 $20，就是 $2 万的稳定收入。难处是：获客成本高、流失率难控、用户会「忘记取消」导致投诉。</p>
   <p>订阅制的核心指标不是「新增」，而是「留存」。一个月流失 10% 的订阅业务，一年后只剩 28% 的用户——这就是为什么订阅制生意要把大量精力放在「让用户用起来」而不是「让用户买进来」。</p>
   <h2>订阅制的三种类型</h2>
@@ -352,22 +353,21 @@ img{max-width:100%;}
   <p>不符合的话，可以考虑「会员制」——一次性付费，享受折扣和权益。会员制没有「每月扣款」的心理负担，适合低频但高客单的品类。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=订阅制：怎么设计会员和续费&url=https://kuajingtools.top/posts/subscription-model.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=订阅制：怎么设计会员和续费&url=https://kuajingtools.top/posts/subscription-model.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/stripe-vs-paypal-independent-site.html"><span class="pn-label">← 上一篇</span><span class="pn-title">独立站收款：Stripe 与 PayPal 怎么搭配成功率最高</span></a><a class="pn-item pn-next" href="/posts/supplier-negotiation.html"><span class="pn-label">下一篇 →</span><span class="pn-title">供应商谈判：价格、账期与起订量</span></a></nav>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/subscription-failed-payment-recovery.html"><span class="pn-label">← 上一篇</span><span class="pn-title">订阅扣款失败挽回：Dunning 流程怎么设计</span></a><a class="pn-item pn-next" href="/posts/supplier-negotiation.html"><span class="pn-label">下一篇 →</span><span class="pn-title">供应商谈判：价格、账期与起订量</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">增长</span><a href="/posts/brand-building.html">小品牌建设：从名字到视觉识别</a></div><div class="related-item"><span class="tag">增长</span><a href="/posts/churn-reduction.html">降低流失：用户为什么走，怎么留</a></div><div class="related-item"><span class="tag">增长</span><a href="/posts/customer-lifetime-value.html">LTV 计算：一个客户值多少钱</a></div></div></section>
   
   <div class="cta">

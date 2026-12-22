@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>独立站收到 Stripe 争议通知时，最怕的是慌里慌张错过提交时限。Stripe 的争议处理有明确的时间窗口和证据格式，提前准备好模板，遇到时按流程走即可。本文梳理争议类型、证据清单和时限管理。</p>
+<p>独立站收到 Stripe 争议通知时，最怕的是慌里慌张错过提交时限。Stripe 的争议处理有明确的时间窗口和证据格式，提前准备好模板，遇到时按流程走即可。本文梳理争议类型、证据清单和时限管理。</p>
   <h2>一、争议的两种类型</h2>
   <table>
     <tr><th>类型</th><th>含义</th><th>处理方式</th></tr>
@@ -342,22 +343,21 @@ img{max-width:100%;}
   <p>争议的根源多半在「买家认不出账单」或「沟通不畅」。把账单描述符设置成清晰的品牌名、发货后主动发送追踪信息、客服及时响应，都能显著减少拒付。同时，把拒付率控制在通道要求的阈值以下，避免账户被列入观察名单。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Stripe 争议（Chargeback）处理：证据与时限&url=https://kuajingtools.top/posts/stripe-chargeback-dispute.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Stripe 争议（Chargeback）处理：证据与时限&url=https://kuajingtools.top/posts/stripe-chargeback-dispute.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/static-site-guide.html"><span class="pn-label">← 上一篇</span><span class="pn-title">静态站建站指南：GitHub Pages + 自定义域名，零成本上线</span></a><a class="pn-item pn-next" href="/posts/stripe-vs-paypal-independent-site.html"><span class="pn-label">下一篇 →</span><span class="pn-title">独立站收款：Stripe 与 PayPal 怎么搭配成功率最高</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
   
   <div class="cta">

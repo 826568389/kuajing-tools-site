@@ -122,11 +122,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -271,6 +270,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -316,7 +317,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <h2>Shopify 插件为什么不能乱装</h2>
+<h2>Shopify 插件为什么不能乱装</h2>
   <p>Shopify 应用市场有 8000 多个 App，但装得越多，网站越慢、月费越高、冲突越多。每个 App 都会往页面注入 JavaScript 和 CSS，装 20 个 App 的店铺，首屏加载时间可能从 1.5 秒涨到 4 秒以上。</p>
   <p>选插件的原则是：先问「这个问题能不能用主题自带功能或一段代码解决」，能就不用插件；必须用插件时，选「一个功能只装一个」。</p>
   <h2>必备插件清单（按优先级）</h2>
@@ -358,15 +359,14 @@ img{max-width:100%;}
   <p>等单量起来后再考虑加：物流追踪（AfterShip）、退货管理（Loop）、<a href="/posts/affiliate-marketing-guide.html">联盟营销</a>（UpPromote）。不要一开始就装 20 个 App——先把基础跑通。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -374,7 +374,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Shopify 必备插件清单：少装但装对&url=https://kuajingtools.top/posts/shopify-app-stack.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-alternatives.html"><span class="pn-label">← 上一篇</span><span class="pn-title">2026 年 Shopify 的 4 个平替：独立站建站工具怎么选</span></a><a class="pn-item pn-next" href="/posts/shopify-app-stack-minimal.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Shopify 应用精简：只留真正需要的插件</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-affiliate.html">独立站联盟计划：怎么设计佣金与追踪</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

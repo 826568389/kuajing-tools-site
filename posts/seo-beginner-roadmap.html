@@ -123,11 +123,10 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
-.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -272,6 +271,8 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
 @media(max-width:1320px){
   .article-layout{display:block;}
   .article-aside{display:none;}
@@ -318,7 +319,7 @@ img{max-width:100%;}
     <article class="article-body" id="articleBody">
 <p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/seo-beginner-roadmap.html">Read in English →</a></p>
 
-  <h2>SEO 新手最该先搞懂的一件事</h2>
+<h2>SEO 新手最该先搞懂的一件事</h2>
   <p>SEO 不是「堆关键词」，而是「让搜索引擎相信你的页面能回答用户的搜索」。搜索引擎的排序逻辑可以简化成三步：抓取（能不能看到你）→ 索引（要不要收录你）→ 排序（你排第几）。新手最容易犯的错是跳过前两步，直接研究「怎么排第一」。</p>
   <p>所以这份路线图的顺序是：先让网站能被抓取和收录，再谈关键词和内容，最后才是外链和排名。顺序反了，后面全是白费。</p>
   <h2>90 天路线图</h2>
@@ -356,23 +357,22 @@ img{max-width:100%;}
   <p>这三件事做完，你就有了 SEO 的最小闭环：能被搜到、知道搜什么、有内容承接。剩下的就是重复和优化。</p>
 
     </article>
-      <aside class="article-aside">
-      <div class="toc" id="toc">
-        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-        <div class="toc-progress"><span id="tocBar"></span></div>
-        <ul id="tocList"></ul>
-      </div>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
     </aside>
   </div>
-
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=SEO 新手路线图：3 个月从 0 到有排名&url=https://kuajingtools.top/posts/seo-beginner-roadmap.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=SEO 新手路线图：3 个月从 0 到有排名&url=https://kuajingtools.top/posts/seo-beginner-roadmap.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/seo-backlink-outreach.html"><span class="pn-label">← 上一篇</span><span class="pn-title">外链建设：如何写出高回复率的外联邮件</span></a><a class="pn-item pn-next" href="/posts/seo-competitor.html"><span class="pn-label">下一篇 →</span><span class="pn-title">竞品分析：怎么扒对手的关键词和流量</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/seo-backlink-outreach.html"><span class="pn-label">← 上一篇</span><span class="pn-title">外链建设：如何写出高回复率的外联邮件</span></a><a class="pn-item pn-next" href="/posts/seo-breadcrumb-guide.html"><span class="pn-label">下一篇 →</span><span class="pn-title">面包屑导航：提升用户体验与搜索展现</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>
