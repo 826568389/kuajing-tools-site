@@ -303,41 +303,69 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
-<h2>Search Console 是什么</h2>
-  <p>Google Search Console（GSC）是 Google 提供的免费工具，能看到你的网站在 Google 的真实表现：收录、排名、点击。</p>
-  <p>它是 SEO 的「仪表盘」，必装。</p>
-  <h2>核心功能</h2>
+
+  <h2>GSC 能做什么</h2>
+  <p>Google Search Console（GSC）是 Google 官方免费的站长工具。它告诉你：网站在 Google 里被搜了什么词、排在第几位、有多少展示和点击、哪些页面被索引、有没有抓取错误。</p>
+  <p>对跨境卖家来说，GSC 是最重要的免费数据源——它直接来自 Google，比第三方工具更准。</p>
+  <h2>核心功能一览</h2>
   <table>
-    <tr><th>功能</th><th>作用</th><th>怎么用</th></tr>
-    <tr><td>效果</td><td>看点击/展示/排名</td><td>找高展示低点击的页面</td></tr>
-    <tr><td>收录</td><td>看页面是否被收录</td><td>找未收录的页面</td></tr>
-    <tr><td>站点地图</td><td>提交 sitemap</td><td>新站必做</td></tr>
-    <tr><td>核心网页指标</td><td>看性能</td><td>优化加载速度</td></tr>
+    <tr><th>功能</th><th>看什么</th><th>常用场景</th></tr>
+    <tr><td>效果（Performance）</td><td>查询词、页面、国家、设备的展示/点击/CTR/排名</td><td>找高展示低点击的词</td></tr>
+    <tr><td>索引（Indexing）</td><td>已索引页面、未索引原因</td><td>排查页面不被收录</td></tr>
+    <tr><td>体验（Experience）</td><td>Core Web Vitals、移动可用性</td><td>页面速度与移动适配</td></tr>
+    <tr><td>增强（Enhancements）</td><td>结构化数据、FAQ、面包屑</td><td>检查富媒体结果</td></tr>
+    <tr><td>链接（Links）</td><td>外部链接、内部链接</td><td>看谁链向你</td></tr>
   </table>
-  <h2>怎么用 GSC 找机会</h2>
+  <p>最常用的是「效果」报告。按「查询」维度看，能找出大量「展示高、点击低」的词——这些就是标题和描述需要优化的地方。</p>
+  <h2>怎么验证站点</h2>
   <ol>
-    <li>看「效果」里展示高、点击低的词 → 优化标题</li>
-    <li>看「未收录」的页面 → 检查<a href="/posts/content-quality.html">内容质量</a></li>
-    <li>看「核心网页指标」→ 优化速度</li>
+    <li>用 Google 账号登录 search.google.com/search-console</li>
+    <li>选择「网域」或「网址前缀」资源</li>
+    <li>网域验证用 DNS TXT 记录（推荐，覆盖所有子域）</li>
+    <li>网址前缀验证可用 HTML 标签、HTML 文件或 Google Analytics</li>
+    <li>验证后在「站点地图」提交 sitemap.xml</li>
   </ol>
-  <h2>常见操作</h2>
+  <p>选「网域」资源更好：它能覆盖 http/https、www 和非 www 的所有版本，数据更完整。</p>
+  <h2>效果报告怎么读</h2>
+  <p>四个指标：展示（Impressions）、点击（Clicks）、点击率（CTR）、平均排名（Position）。</p>
   <ul>
-    <li>提交 sitemap.xml</li>
-    <li>请求收录新页面</li>
-    <li>检查移动端适配</li>
-    <li>看「增强」报告（<a href="/posts/schema-markup.html">结构化数据</a>）</li>
+    <li>展示高、点击低 → 标题或描述不够吸引，改 meta title/description</li>
+    <li>展示高、排名 5-15 → 有优化空间，补内容、加内链</li>
+    <li>有展示但没点击、排名 20+ → 先做内容和外链</li>
+    <li>点击高但转化低 → 检查落地页是否匹配搜索意图</li>
   </ul>
+  <p>筛选「排名 2-10 位」的词最值得先做——Google 已经认可你的页面，只需小幅优化就能进前三。</p>
+  <h2>索引问题怎么排查</h2>
+  <p>「页面」报告里会列出「未编入索引」的页面和原因。常见原因：</p>
+  <table>
+    <tr><th>原因</th><th>含义</th><th>处理</th></tr>
+    <tr><td>已抓取但未编入索引</td><td>Google 认为内容价值不够</td><td>补内容、加内链、提升质量</td></tr>
+    <tr><td>已发现但未抓取</td><td>抓取预算不足</td><td>减少低质页面、提交 sitemap</td></tr>
+    <tr><td>被 robots.txt 屏蔽</td><td>规则阻止抓取</td><td>检查 robots.txt</td></tr>
+    <tr><td>被 noindex 标记</td><td>页面 meta 里写了 noindex</td><td>确认是否故意</td></tr>
+    <tr><td>重复网页</td><td>canonical 指向别处</td><td>检查 canonical 设置</td></tr>
+  </table>
+  <p>「已抓取但未编入索引」最常见。它通常意味着内容太薄或重复，需要补充实质内容。</p>
+  <h2>提交 sitemap</h2>
+  <p>在「站点地图」里提交 `https://你的域名/sitemap.xml`。提交后看状态是否为「成功」，以及「已发现网址数」是否与站点实际页面数一致。</p>
+  <p>如果数字对不上，检查 sitemap 里是否漏了页面，或者有页面被 noindex。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>不装 GSC，凭感觉做 SEO</li>
-    <li>不提交 sitemap</li>
-    <li>不看数据，不做优化</li>
+    <li>只验证了 www 版本，非 www 版本没数据</li>
+    <li>不提交 sitemap，靠 Google 自己发现</li>
+    <li>看到「未编入索引」就慌，没看具体原因</li>
+    <li>不看「查询」维度，只看总点击</li>
+    <li>忽略移动端数据（移动端占比通常 60% 以上）</li>
+    <li>把 GSC 数据当唯一依据，不看转化</li>
   </ul>
+  <h2>多久看一次</h2>
+  <p>每周看一次「效果」报告，每月看一次「索引」和「体验」报告。发现异常（点击骤降、索引量下降）当天排查。</p>
+  <p>GSC 数据有 2-3 天延迟，看到的是前几天的数据。</p>
 
     </article>
   </div>
@@ -355,7 +383,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Google Search Console 使用指南&url=https://kuajingtools.top/posts/google-search-console.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/google-ads-shopping-feed.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Google Shopping Feed 优化：产品数据决定效果</span></a><a class="pn-item pn-next" href="/posts/google-shopping-ads.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Google Shopping 广告：电商投放的入门</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

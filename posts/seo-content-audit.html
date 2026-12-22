@@ -303,37 +303,74 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>站点写了几百篇文章后，问题会慢慢显现：有的文章没流量，有的内容重复，有的信息过时。内容审计就是系统性地盘点这些文章，决定哪些更新、哪些合并、哪些删除。</p>
-  <h2>一、审计步骤</h2>
-  <ol>
-    <li>导出所有页面的流量、排名与转化数据</li>
-    <li>按表现分组：高流量、有潜力、无流量</li>
-    <li>检查内容质量与时效性</li>
-    <li>制定处理方案</li>
-  </ol>
-  <h2>二、处理原则</h2>
+  <h2>内容审计是什么</h2>
+  <p>内容审计（Content Audit）是把站点所有文章列出来，逐篇判断「该保留、该更新、该合并还是该删除」。目的是把有限的权重和精力集中到真正有价值的页面上。</p>
+  <p>站点文章多了之后，大量低质或过时页面会稀释权重、拖慢抓取。定期审计能提升整体排名。</p>
+  <h2>审计的四个判断</h2>
   <table>
-    <tr><th>情况</th><th>处理</th></tr>
-    <tr><td>有排名但内容过时</td><td>更新内容与日期</td></tr>
-    <tr><td>多篇内容重复</td><td>合并成一篇更完整的</td></tr>
-    <tr><td>无流量且无价值</td><td>删除或重定向</td></tr>
-    <tr><td>有潜力但排名靠后</td><td>补充内容、加内链</td></tr>
+    <tr><th>判断</th><th>条件</th><th>动作</th></tr>
+    <tr><td>保留</td><td>有流量、有转化、内容仍准确</td><td>不动，定期检查</td></tr>
+    <tr><td>更新</td><td>有排名但流量下滑、内容过时</td><td>补数据、更新年份、加内链</td></tr>
+    <tr><td>合并</td><td>多篇讲同一主题、各自排名都低</td><td>合并成一篇长文，旧 URL 301</td></tr>
+    <tr><td>删除</td><td>无流量、无外链、内容重复</td><td>删除或 301 到相关页</td></tr>
   </table>
-  <h2>三、注意事项</h2>
+  <p>「合并」是最容易被忽略的动作。三篇各 300 字的短文章，合并成一篇 1200 字的深度文章，排名往往比三篇加起来还好。</p>
+  <h2>审计要看的指标</h2>
   <ul>
-    <li>删除前先确认没有外部链接指向</li>
-    <li>合并后做好 301 重定向</li>
-    <li>更新后观察排名变化</li>
-    <li>记录每次审计的结果</li>
+    <li>自然流量（GSC 或 GA4）：过去 3 个月和 6 个月的对比</li>
+    <li>关键词排名：目标词排在第几位</li>
+    <li>转化：有没有带来询盘、下单、订阅</li>
+    <li>外链：有没有外部网站链接到这篇</li>
+    <li>内容时效：数据、政策、工具名是否过时</li>
+    <li>字数与结构：是否太薄、是否缺表格</li>
   </ul>
-  <h2>四、实操建议</h2>
-  <p>内容审计不必一次做完，可以按主题分批进行。先处理「有排名但内容过时」的文章，这类改动见效最快。审计记录要保存下来，下次就不用从零开始。</p>
+  <p>六个指标里，「流量」和「转化」是判断保留还是删除的核心；「外链」决定删除时要不要 301。</p>
+  <h2>怎么做审计</h2>
+  <ol>
+    <li>导出站点所有 URL（sitemap 或 GSC 的「页面」报告）</li>
+    <li>用 GSC 导出每个 URL 的点击、展示、平均排名</li>
+    <li>用 GA4 导出每个 URL 的会话数和转化</li>
+    <li>在表格里给每篇打标签：保留 / 更新 / 合并 / 删除</li>
+    <li>先处理「更新」和「合并」，最后处理「删除」</li>
+    <li>删除的页面做 301 到最相关的页面</li>
+  </ol>
+  <p>第 6 步很重要：直接删掉会留下 404，有外链的页面会损失权重。301 到相关页面能把权重传过去。</p>
+  <h2>更新的具体做法</h2>
+  <p>更新不是「改个日期」。要真的补东西：</p>
+  <ul>
+    <li>补充最新数据（如平台费率、政策变化）</li>
+    <li>加 1-2 个新小节（常见问题、对比表）</li>
+    <li>更新过时的截图和链接</li>
+    <li>在文首加「最后更新于 X 年 X 月」</li>
+    <li>从新文章加内链指向它</li>
+  </ul>
+  <p>更新后可以在 GSC 里用「网址检查」请求重新抓取，加快收录。</p>
+  <h2>合并怎么做</h2>
+  <p>把几篇同主题的文章合成一篇，保留内容最全的那篇作为主页面，把其它篇的独有内容并进去，然后 301 重定向到主页面。</p>
+  <ol>
+    <li>选内容最全、排名最好的那篇作为主页面</li>
+    <li>把其它篇的独有小节搬进主页面</li>
+    <li>主页面标题改成覆盖更广的关键词</li>
+    <li>旧 URL 301 到主页面</li>
+    <li>更新内链，指向新主页面</li>
+  </ol>
+  <h2>多久做一次</h2>
+  <p>建议每季度做一次轻量审计（只看流量下滑的页面），每半年做一次全面审计（所有页面）。</p>
+  <p>新站文章少时可以先不做，等文章超过 100 篇再开始。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>只看字数，不看流量和转化</li>
+    <li>直接删除有外链的页面，不做 301</li>
+    <li>更新只改日期，不补内容</li>
+    <li>合并后没改内链，旧链接还是指向旧 URL</li>
+    <li>审计一次就完事，不持续跟踪</li>
+  </ul>
 
     </article>
   </div>
@@ -350,8 +387,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=内容审计：找出该更新、合并或删除的文章&url=https://kuajingtools.top/posts/seo-content-audit.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=内容审计：找出该更新、合并或删除的文章&url=https://kuajingtools.top/posts/seo-content-audit.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/seo-competitor.html"><span class="pn-label">← 上一篇</span><span class="pn-title">竞品分析：怎么扒对手的关键词和流量</span></a><a class="pn-item pn-next" href="/posts/seo-content-refresh-strategy.html"><span class="pn-label">下一篇 →</span><span class="pn-title">SEO 内容更新策略：老文章怎么焕新</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

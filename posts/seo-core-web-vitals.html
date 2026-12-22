@@ -303,36 +303,70 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>Core Web Vitals 是 Google 用来衡量页面体验的一组指标，包括加载速度、交互响应和视觉稳定性。它们不直接决定排名，但会影响用户体验和搜索表现。</p>
-  <h2>一、三个指标</h2>
+  <h2>Core Web Vitals 是什么</h2>
+  <p>Core Web Vitals（核心网页指标）是 Google 用来衡量页面体验的三个指标：LCP（加载速度）、INP（交互响应）、CLS（视觉稳定）。它们会影响搜索排名，也直接影响转化率。</p>
+  <p>2024 年 3 月起，INP 取代了原来的 FID（首次输入延迟），成为三个核心指标之一。</p>
+  <h2>三个指标的含义</h2>
   <table>
     <tr><th>指标</th><th>衡量什么</th><th>良好标准</th></tr>
-    <tr><td>LCP</td><td>最大内容绘制时间</td><td>2.5 秒以内</td></tr>
-    <tr><td>CLS</td><td>布局偏移</td><td>0.1 以内</td></tr>
-    <tr><td>INP</td><td>交互响应延迟</td><td>200 毫秒以内</td></tr>
+    <tr><td>LCP（Largest Contentful Paint）</td><td>最大内容元素的加载时间</td><td>≤ 2.5 秒</td></tr>
+    <tr><td>INP（Interaction to Next Paint）</td><td>点击/输入后的响应速度</td><td>≤ 200 毫秒</td></tr>
+    <tr><td>CLS（Cumulative Layout Shift）</td><td>页面布局的意外偏移</td><td>≤ 0.1</td></tr>
   </table>
-  <h2>二、常见问题</h2>
+  <p>三个指标里，LCP 影响最大——用户等不到首屏就会走。CLS 最容易被忽略，但图片没设尺寸、广告突然插入都会导致布局跳动。</p>
+  <h2>LCP 怎么优化</h2>
   <ul>
-    <li>首屏大图未压缩，拖慢 LCP</li>
-    <li>广告或字体加载导致布局跳动</li>
-    <li>第三方脚本过多，交互卡顿</li>
-    <li>服务器响应慢</li>
+    <li>压缩首屏大图（WebP 格式，控制在 100KB 以内）</li>
+    <li>给首屏图片加 `fetchpriority="high"`，不要懒加载</li>
+    <li>用 CDN 加速静态资源</li>
+    <li>减少首屏的 CSS/JS 阻塞</li>
+    <li>服务器响应时间（TTFB）控制在 600 毫秒以内</li>
   </ul>
-  <h2>三、优化方向</h2>
+  <p>最常见的 LCP 问题是「首屏大图没压缩」或「用了懒加载」。首屏图片不应该懒加载，反而要优先加载。</p>
+  <h2>INP 怎么优化</h2>
+  <ul>
+    <li>减少第三方脚本（广告、聊天工具、追踪代码）</li>
+    <li>把长任务拆成小块，避免主线程阻塞</li>
+    <li>用事件委托代替大量事件监听</li>
+    <li>延迟加载非首屏的 JS</li>
+    <li>避免在滚动/输入时做重计算</li>
+  </ul>
+  <p>INP 差多半是第三方脚本太多。装了一堆 App 的 Shopify 店尤其常见——每个 App 都会注入 JS。</p>
+  <h2>CLS 怎么优化</h2>
+  <ul>
+    <li>给图片和视频设置明确的宽高（width/height 或 aspect-ratio）</li>
+    <li>给广告位预留固定高度</li>
+    <li>字体加载用 `font-display: swap`，避免文字闪烁</li>
+    <li>不要在已有内容上方动态插入元素</li>
+    <li>用 CSS 预留 banner 和弹窗的空间</li>
+  </ul>
+  <p>CLS 最常见的来源是「图片没设尺寸」和「广告位没预留高度」。</p>
+  <h2>怎么测量</h2>
+  <p>三个工具：PageSpeed Insights（单页检测）、Search Console 的「Core Web Vitals」报告（全站数据）、Chrome DevTools 的 Lighthouse。</p>
   <ol>
-    <li>压缩图片、使用现代格式</li>
-    <li>为图片和广告预留尺寸</li>
-    <li>延迟加载非首屏脚本</li>
-    <li>减少重定向与服务器响应时间</li>
+    <li>用 PageSpeed Insights 测首页和主要落地页</li>
+    <li>看「实测数据」（CrUX）而不是「实验室数据」</li>
+    <li>在 GSC 的「体验」报告里看有多少 URL 不达标</li>
+    <li>优先修「不达标 URL 最多」的那个指标</li>
   </ol>
-  <h2>四、实操建议</h2>
-  <p>先用 PageSpeed Insights 看真实用户数据（字段数据），再看实验室数据。优先解决 LCP，因为它的影响最直接。改完后等待几周让字段数据更新，再评估效果。</p>
+  <p>「实测数据」来自真实用户，比实验室数据更有参考价值。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>首屏大图用懒加载</li>
+    <li>图片没设宽高，导致 CLS 高</li>
+    <li>装了太多 App，第三方脚本拖慢 INP</li>
+    <li>只看实验室数据，不看实测数据</li>
+    <li>只优化首页，不管落地页</li>
+  </ul>
+  <h2>优化优先级</h2>
+  <p>按「影响 × 难度」排序：先修 CLS（通常改图片尺寸就能解决），再修 LCP（压缩图片、加 CDN），最后修 INP（删减第三方脚本）。</p>
+  <p>不要追求满分。三个指标都进入「良好」区间就够了，继续优化边际收益很低。</p>
 
     </article>
   </div>
@@ -349,8 +383,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Core Web Vitals：三个指标决定页面体验&url=https://kuajingtools.top/posts/seo-core-web-vitals.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Core Web Vitals：三个指标决定页面体验&url=https://kuajingtools.top/posts/seo-core-web-vitals.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/seo-content-update.html"><span class="pn-label">← 上一篇</span><span class="pn-title">内容更新：老文章怎么翻新提排名</span></a><a class="pn-item pn-next" href="/posts/seo-ecommerce.html"><span class="pn-label">下一篇 →</span><span class="pn-title">电商 SEO：分类页与产品页的优化</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

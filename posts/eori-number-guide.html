@@ -303,35 +303,67 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>货物进入欧盟清关时，海关会要求提供 EORI 号。没有它，货物可能被扣在口岸，产生仓储费和滞港费。本文讲清 EORI 的用途、申请步骤与常见误区。</p>
-  <h2>一、EORI 的作用</h2>
+  <h2>EORI 是什么</h2>
+  <p>EORI（Economic Operators Registration and Identification）是欧盟给进出口经营者分配的唯一编号。任何在欧盟境内做进出口的企业，都必须有 EORI 号才能清关。</p>
+  <p>它相当于企业的「海关身份证」：报关单、清关文件、税务申报里都要填。没有 EORI，货物到了欧盟港口会被卡住。</p>
+  <h2>谁需要 EORI</h2>
   <ul>
-    <li>海关识别进出口经营者的唯一编号</li>
-    <li>用于报关、清关与税务申报</li>
-    <li>在多个欧盟成员国通用</li>
+    <li>在欧盟境内注册的公司，做进出口业务</li>
+    <li>非欧盟企业（如中国卖家）向欧盟出口，通常由欧盟境内的进口商或税务代理持有 EORI</li>
+    <li>在欧盟有仓储（如 FBA 欧洲仓）的卖家</li>
+    <li>做欧盟境内跨國贸易的企业</li>
   </ul>
-  <h2>二、谁需要申请</h2>
-  <table>
-    <tr><th>主体</th><th>是否需要</th></tr>
-    <tr><td>欧盟境内公司</td><td>需要</td></tr>
-    <tr><td>非欧盟卖家</td><td>通常由进口商或代理持有</td></tr>
-    <tr><td>使用海外仓</td><td>需确认仓库方是否代持</td></tr>
-  </table>
-  <h2>三、申请方式</h2>
+  <p>中国卖家如果用自己的欧盟公司（如德国 GmbH、法国 SAS）进口，就需要给这家公司申请 EORI；如果用货代的双清包税服务，通常由货代或进口商提供 EORI。</p>
+  <h2>怎么申请</h2>
   <ol>
-    <li>向主要业务所在国的海关提交申请</li>
-    <li>提供公司注册信息与税务编号</li>
-    <li>等待审核，通常数个工作日</li>
-    <li>获得编号后提供给货代或报关行</li>
+    <li>确定申请国家：通常是公司注册地所在国</li>
+    <li>准备材料：公司注册证明、税号（VAT）、法人身份证明、经营范围说明</li>
+    <li>在各国海关网站在线提交（德国用 Zoll 门户，法国用 douane.gouv.fr）</li>
+    <li>等待审核，通常 3-10 个工作日</li>
+    <li>收到 EORI 号后，在报关文件里填写</li>
   </ol>
-  <h2>四、常见问题</h2>
-  <p>EORI 号与 VAT 号不是一回事，两者用途不同但常被混淆。另外，EORI 号在欧盟内通用，但如果业务主体变更，需要重新申请或更新信息。建议把编号写入清关资料模板，避免每次临时查找。</p>
+  <p>德国 EORI 的格式是 `DE` + 9 位数字 + 校验位；法国是 `FR` + SIRET 号。不同国家格式不同，但都以国家代码开头。</p>
+  <h2>EORI 和 VAT 的区别</h2>
+  <table>
+    <tr><th>项目</th><th>EORI</th><th>VAT 号</th></tr>
+    <tr><td>用途</td><td>海关清关身份识别</td><td>税务申报与抵扣</td></tr>
+    <tr><td>发放机构</td><td>海关</td><td>税务机关</td></tr>
+    <tr><td>是否必须</td><td>进出口必须</td><td>有应税销售必须</td></tr>
+    <tr><td>格式</td><td>国家代码 + 数字</td><td>国家代码 + 数字（各国不同）</td></tr>
+    <tr><td>申请顺序</td><td>先有公司/税号，再申请 EORI</td><td>公司注册后申请</td></tr>
+  </table>
+  <p>两者经常被混淆。简单说：EORI 管「货物进出」，VAT 管「税怎么交」。清关时两个号都要填。</p>
+  <h2>EORI 在清关中的使用</h2>
+  <p>报关单（如欧盟单一行政文件 SAD）里，进口商和出口商的 EORI 号必须填写。没有 EORI，报关行无法提交申报。</p>
+  <ul>
+    <li>进口报关：填进口商的 EORI</li>
+    <li>出口报关：填出口商的 EORI</li>
+    <li>转关：填承运人的 EORI</li>
+    <li>申请退税：需要 EORI 与 VAT 一致</li>
+  </ul>
+  <p>如果 EORI 号和 VAT 号的主体不一致，退税会被拒。申请前确认两个号属于同一家公司。</p>
+  <h2>常见问题</h2>
+  <p>Q：一个公司可以有多个 EORI 吗？A：通常一个国家一个，但跨境业务可能需要在多个国家分别申请。</p>
+  <p>Q：EORI 会过期吗？A：不会，但公司信息变更（地址、名称）需要更新。</p>
+  <p>Q：中国公司能直接申请欧盟 EORI 吗？A：不能直接申请，需要欧盟境内的实体或通过进口商/税务代理。</p>
+  <p>Q：用货代的双清包税还需要 EORI 吗？A：货代通常用自己的 EORI，你不需要单独申请；但如果你想自己申报或退税，就需要。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>以为有 VAT 号就不用 EORI</li>
+    <li>EORI 和 VAT 主体不一致，退税被拒</li>
+    <li>公司地址变更后没更新 EORI 信息</li>
+    <li>用货代的 EORI 但想自己退税</li>
+    <li>申请时经营范围写得含糊，被要求补材料</li>
+  </ul>
+  <h2>怎么查 EORI 是否有效</h2>
+  <p>欧盟委员会有一个 EORI 验证页面（ec.europa.eu/taxation_customs/dds2/eos/eori_validation.jsp），输入 EORI 号就能查是否有效、属于哪家公司。</p>
+  <p>发货前让货代或进口商提供 EORI 号，自己在验证页面查一遍，能避免到港后才发现号码有误。</p>
 
     </article>
   </div>
@@ -348,8 +380,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=EORI 号是什么：欧盟清关必备编号&url=https://kuajingtools.top/posts/eori-number-guide.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=EORI 号是什么：欧盟清关必备编号&url=https://kuajingtools.top/posts/eori-number-guide.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering.html">反洗钱：跨境收款为什么会被风控</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/email-marketing-tools.html"><span class="pn-label">← 上一篇</span><span class="pn-title">邮件营销工具对比：Mailchimp、ConvertKit、Brevo 怎么选</span></a><a class="pn-item pn-next" href="/posts/erp-for-ecommerce.html"><span class="pn-label">下一篇 →</span><span class="pn-title">电商 ERP 选型：订单、库存、财务怎么打通</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-dumping-duty.html">反倾销税入门：跨境卖家如何判断风险</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

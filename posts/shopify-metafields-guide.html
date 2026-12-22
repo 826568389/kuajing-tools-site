@@ -303,36 +303,74 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>Shopify 的默认字段有限，很多产品信息（如材质、尺寸表、认证编号）无处安放。Metafields（元字段）就是用来补充这类自定义数据的，配合主题模板可以在页面上展示。</p>
-  <h2>一、Metafields 能做什么</h2>
-  <ul>
-    <li>存储产品规格、参数</li>
-    <li>添加尺寸表或使用说明</li>
-    <li>记录认证编号与合规信息</li>
-    <li>为筛选与搜索提供数据</li>
-  </ul>
-  <h2>二、怎么设置</h2>
-  <ol>
-    <li>在后台进入设置 → 自定义数据</li>
-    <li>创建命名空间与键</li>
-    <li>选择数据类型（文本、数字、文件等）</li>
-    <li>为商品填写对应值</li>
-  </ol>
-  <h2>三、如何在页面展示</h2>
+  <h2>Metafields 是什么</h2>
+  <p>Metafields 是 Shopify 给商品、订单、客户、店铺等对象附加「自定义字段」的功能。标准字段只有标题、价格、SKU 这些，但很多商品需要额外信息：材质、尺寸表、保修期、产地、使用说明。这些就放在 Metafields 里。</p>
+  <p>它的价值在于：不用改主题代码就能存结构化数据，还能在商品页、集合页、结构化数据里调用。</p>
+  <h2>Metafields 能存什么</h2>
   <table>
-    <tr><th>方式</th><th>说明</th></tr>
-    <tr><td>主题模板</td><td>在模板中读取并渲染</td></tr>
-    <tr><td>应用</td><td>用应用批量管理与展示</td></tr>
-    <tr><td>API</td><td>自定义开发</td></tr>
+    <tr><th>对象</th><th>常见字段</th><th>用途</th></tr>
+    <tr><td>商品（Product）</td><td>材质、尺寸表、产地、保修期、使用说明</td><td>商品详情页展示、筛选</td></tr>
+    <tr><td>商品变体（Variant）</td><td>颜色代码、重量、包装尺寸</td><td>物流计算、展示</td></tr>
+    <tr><td>集合（Collection）</td><td>横幅图、描述、SEO 标题</td><td>集合页展示</td></tr>
+    <tr><td>客户（Customer）</td><td>会员等级、生日、偏好</td><td>个性化营销</td></tr>
+    <tr><td>订单（Order）</td><td>配送备注、发票号</td><td>内部管理</td></tr>
   </table>
-  <h2>四、实操建议</h2>
-  <p>先列出你希望在产品页展示、但默认字段放不下的信息，再设计字段结构。命名要规范，方便后续批量导入。字段不要过多，只保留对购买决策有帮助的信息。</p>
+  <p>商品类 Metafields 用得最多。比如卖服装的可以存「尺码表」，卖电子的可以存「保修期」和「认证编号」。</p>
+  <h2>怎么创建</h2>
+  <ol>
+    <li>进入 Shopify 后台 → Settings → Custom data</li>
+    <li>选择对象（Products / Collections / Customers / Orders）</li>
+    <li>点「Add definition」，填名称、命名空间（namespace）、键（key）</li>
+    <li>选类型：单行文本、多行文本、数字、日期、布尔、文件、列表等</li>
+    <li>勾选「在商品页显示」或后续在主题里调用</li>
+    <li>回到商品编辑页，在「Metafields」区域填值</li>
+  </ol>
+  <p>命名空间和键要提前规划好，比如 namespace 用 `custom`，key 用 `material`。后面在主题里调用时写 `product.metafields.custom.material`。</p>
+  <h2>怎么在商品页展示</h2>
+  <p>有两种方式：用主题自带的「自定义数据」区块，或者改主题代码。</p>
+  <ul>
+    <li>主题自带：在主题编辑器里加「自定义 Liquid」或「Metafield」区块，选择字段</li>
+    <li>改代码：在 product.liquid 或 main-product.liquid 里用 `{{ product.metafields.custom.material.value }}`</li>
+    <li>条件判断：`{% if product.metafields.custom.material != blank %}` 避免空值显示</li>
+    <li>列表类型：用 `{% for item in product.metafields.custom.features.value %}` 循环</li>
+  </ul>
+  <p>改代码前先复制一份主题备份。Shopify 的主题编辑器里有「复制主题」按钮，改坏了可以回滚。</p>
+  <h2>Metafields 和结构化数据</h2>
+  <p>Metafields 里的信息可以喂给 JSON-LD 结构化数据，让 Google 识别商品属性。比如把「材质」「保修期」写进 Product schema 的 additionalProperty。</p>
+  <p>这对 SEO 有帮助：搜索结果里可能展示更多属性，点击率会提升。但不要堆无关字段，只写对用户有决策价值的。</p>
+  <h2>常见用法示例</h2>
+  <table>
+    <tr><th>场景</th><th>字段</th><th>展示位置</th></tr>
+    <tr><td>服装尺码表</td><td>size_chart（文件或富文本）</td><td>商品页尺码表弹窗</td></tr>
+    <tr><td>电子产品认证</td><td>certification（文本）</td><td>商品页参数区</td></tr>
+    <tr><td>食品保质期</td><td>shelf_life（文本）</td><td>商品页详情</td></tr>
+    <tr><td>批发起订量</td><td>moq（数字）</td><td>B2B 商品页</td></tr>
+    <tr><td>会员等级</td><td>tier（文本）</td><td>客户页 / 邮件个性化</td></tr>
+  </table>
+  <p>尺码表是最典型的用例：用 Metafields 存一张图片或富文本，在商品页加个「查看尺码表」按钮，比把尺码表写死在模板里灵活得多。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>命名空间和键随便起，后面调用时记不住</li>
+    <li>类型选错（数字选成文本，无法计算）</li>
+    <li>没做空值判断，商品页出现「undefined」</li>
+    <li>所有商品共用一个字段，但只有部分商品有值</li>
+    <li>直接改主题代码没备份</li>
+    <li>把大量无关信息塞进 Metafields，页面变得冗长</li>
+  </ul>
+  <h2>怎么批量填值</h2>
+  <p>商品多的时候，手动一个个填太慢。可以用 Matrixify（原 Excelify）、Shopify 的批量编辑，或者 CSV 导入。</p>
+  <ol>
+    <li>在 Matrixify 里导出商品，包含 Metafields 列</li>
+    <li>在表格里批量填值，列名格式为 `Metafield: custom.material [single_line_text_field]`</li>
+    <li>导入前先小批量测试 5 个商品</li>
+    <li>导入后抽查商品页显示是否正常</li>
+  </ol>
 
     </article>
   </div>
@@ -349,8 +387,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Shopify Metafields：给商品补充自定义字段&url=https://kuajingtools.top/posts/shopify-metafields-guide.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Shopify Metafields：给商品补充自定义字段&url=https://kuajingtools.top/posts/shopify-metafields-guide.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-affiliate.html">独立站联盟计划：怎么设计佣金与追踪</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-landing-page-builder.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Shopify 落地页搭建：不装应用也能做出高转化页</span></a><a class="pn-item pn-next" href="/posts/shopify-migration.html"><span class="pn-label">下一篇 →</span><span class="pn-title">平台迁移：从 Shopify 搬到独立站要注意什么</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>
