@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,72 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/shopify-review-app.svg" alt="独立站评价系统：怎么收集真实评价" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>评价应用怎么选</h2>
-  <p><a href="/posts/shopify-seo.html">Shopify</a> 的评价应用（Review App）负责「收集评价 + 展示评价」。选对了，评价能提升<a href="/posts/cro-checklist.html">转化</a>率 15%-30%。</p>
-  <p>主流：Judge.me（免费版）、Loox（带图评价）、Yotpo（大<a href="/posts/brand-building.html">品牌</a>）。</p>
-  <h2>应用对比</h2>
+  <h2>评价为什么重要</h2>
+  <p>评价是独立站转化率的关键因素。研究显示，展示评价的商品页转化率能提升 10%-30%；有 5 条以上评价的商品，转化率明显高于没有评价的。</p>
+  <p>但独立站不像亚马逊自带评价系统，需要装 App 或手动收集。</p>
+  <h2>评价 App 怎么选</h2>
   <table>
-    <tr><th>应用</th><th>价格</th><th>特点</th></tr>
-    <tr><td>Judge.me</td><td>免费 / $15/月</td><td>性价比高、SEO 友好</td></tr>
-    <tr><td>Loox</td><td>$9.99/月起</td><td>图片评价、UGC</td></tr>
-    <tr><td>Yotpo</td><td>$15/月起</td><td>功能全、适合大品牌</td></tr>
-    <tr><td>Stamped.io</td><td>$15/月起</td><td>评价 + 忠诚度</td></tr>
+    <tr><th>App</th><th>价格</th><th>特点</th></tr>
+    <tr><td>Judge.me</td><td>免费版 + $15/月付费版</td><td>性价比高，支持图片评价、邮件邀请</td></tr>
+    <tr><td>Loox</td><td>$9.99/月起</td><td>图片评价强，适合视觉类产品</td></tr>
+    <tr><td>Yotpo</td><td>免费版 + 付费</td><td>功能全，适合中大型店</td></tr>
+    <tr><td>Stamped.io</td><td>$15/月起</td><td>评价 + 会员 + 忠诚度</td></tr>
+    <tr><td>Shopify 原生评价</td><td>免费</td><td>基础功能，够用</td></tr>
   </table>
-  <h2>设置步骤</h2>
+  <p>新手建议先用 Judge.me 免费版或 Shopify 原生评价，跑通后再升级。</p>
+  <h2>怎么收集评价</h2>
   <ol>
-    <li>装 Judge.me（免费版够用）</li>
-    <li>设置自动邮件：签收后 7 天邀请评价</li>
-    <li>设置「图片评价」奖励：上传图片得 10% 优惠券</li>
-    <li>在产品页展示星级 + 评价数</li>
-    <li>回复每条评价（尤其差评）</li>
+    <li>订单完成后 7-14 天自动发邮件邀请评价</li>
+    <li>在包裹里放卡片，印二维码引导评价</li>
+    <li>给评价的用户一个小奖励（下次折扣、积分）</li>
+    <li>对带图评价给更高奖励</li>
+    <li>在商品页展示「已购买」标记，增加可信度</li>
   </ol>
+  <p>「订单完成后 7-14 天」是黄金时间：用户已经收到货、用过产品，体验最真实。太早还没用，太晚已经忘了。</p>
+  <h2>怎么展示评价</h2>
+  <ul>
+    <li>商品页展示星级 + 评价数</li>
+    <li>展示带图评价（视觉类产品最重要）</li>
+    <li>展示「已验证购买」标记</li>
+    <li>在首页展示精选评价</li>
+    <li>把评价做成结构化数据（AggregateRating），搜索结果里显示星级</li>
+  </ul>
+  <p>结构化数据能让搜索结果里出现星级，点击率会提升。Judge.me 和 Loox 都自带这个功能。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>「好评返现」——违规</li>
-    <li>不展示评价——白收集</li>
-    <li>不回复差评——影响信任</li>
-    <li>评价太少——新品转化低</li>
+    <li>只展示好评，隐藏差评（用户会怀疑真实性）</li>
+    <li>没有评价邀请邮件，靠用户自觉</li>
+    <li>评价 App 装太多，拖慢页面速度</li>
+    <li>不回复差评</li>
+    <li>买假评价，被平台识别后降权</li>
   </ul>
+  <h2>差评怎么处理</h2>
+  <p>差评不可怕，关键是怎么回复。公开回复要做到：先道歉、再说明原因、给出解决方案、邀请私下沟通。</p>
+  <p>一条认真回复的差评，往往比十条好评更能建立信任——潜在客户看到你愿意解决问题，反而更放心下单。</p>
+  <h2>评价和 SEO</h2>
+  <p>评价内容里的关键词（用户自己写的）对 SEO 有帮助，因为它是「用户生成内容」。带图评价还能增加页面停留时间。</p>
+  <p>把评价做成结构化数据（AggregateRating），Google 会在搜索结果里显示星级，点击率提升明显。</p>
+  <h2>怎么提高评价率</h2>
+  <p>行业平均评价率约 1%-3%。提高到 5%-10% 的方法：邮件 + 短信双通道、包裹卡片、评价奖励、简化评价流程（一键五星）。</p>
+  <p>不要用「好评返现」这种诱导方式，容易被平台判定为操纵评价。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -352,7 +383,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=独立站评价系统：怎么收集真实评价&url=https://kuajingtools.top/posts/shopify-review-app.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-product-page-anatomy.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Shopify 产品页解剖：高转化页面的七个模块</span></a><a class="pn-item pn-next" href="/posts/shopify-review-collection.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Shopify 评价收集：从零积累真实好评的方法</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-affiliate.html">独立站联盟计划：怎么设计佣金与追踪</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

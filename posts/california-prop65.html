@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,54 +310,86 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/california-prop65.svg" alt="加州 65 号提案：警示标签与合规要点" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>加州 65 号提案（Prop 65）是美国加州关于化学物质暴露的法规。它要求企业「清楚合理地警告」消费者产品中可能含有的列明化学物质。很多跨境卖家因为标签缺失被投诉，甚至面临罚款。</p>
-  <h2>一、哪些产品容易涉及</h2>
+  <h2>加州 65 号提案是什么</h2>
+  <p>加州 65 号提案（California Proposition 65）是加州的一项法律，要求企业「在明知会让人接触有害化学物质时，提前给出警示」。它适用于在加州销售的所有产品，包括跨境卖家的商品。</p>
+  <p>法律本身不禁止销售含这些物质的产品，但要求「警示」。没有警示被起诉，可能面临高额罚款。</p>
+  <h2>哪些产品容易涉及</h2>
   <ul>
-    <li>塑料、涂层、金属饰品</li>
-    <li>含铅、邻苯二甲酸盐的配件</li>
-    <li>食品接触类产品</li>
-    <li>带线缆、焊点的电子产品</li>
+    <li>电子产品和线材（含铅、邻苯二甲酸酯）</li>
+    <li>塑料制品、玩具（邻苯二甲酸酯）</li>
+    <li>化妆品、护肤品（重金属）</li>
+    <li>食品接触材料（铅、镉）</li>
+    <li>家具、纺织品（阻燃剂）</li>
+    <li>珠宝、饰品（铅、镉）</li>
   </ul>
-  <h2>二、警示标签怎么写</h2>
+  <p>加州 65 号提案列了 900 多种化学物质，其中最常见的是铅、镉、邻苯二甲酸酯、双酚 A。</p>
+  <h2>警示标签怎么写</h2>
+  <p>警示语有标准格式，比如：「WARNING: This product can expose you to chemicals including lead, which is known to the State of California to cause cancer. For more information go to www.P65Warnings.ca.gov.」</p>
   <table>
-    <tr><th>要素</th><th>说明</th></tr>
-    <tr><td>警示符号</td><td>黄色三角形感叹号</td></tr>
-    <tr><td>警示语</td><td>明确说明可能暴露的化学物质</td></tr>
-    <tr><td>网址</td><td>指向官方说明页面</td></tr>
+    <tr><th>场景</th><th>警示方式</th></tr>
+    <tr><td>产品本身</td><td>产品标签或包装上印警示语</td></tr>
+    <tr><td>网站销售</td><td>商品页展示警示语或警示图标</td></tr>
+    <tr><td>实体店</td><td>货架或收银处张贴</td></tr>
+    <tr><td>目录销售</td><td>目录中标注</td></tr>
   </table>
-  <h2>三、合规步骤</h2>
+  <p>线上销售时，警示语要放在商品页「显眼位置」，不能藏在折叠内容里。</p>
+  <h2>怎么判断要不要警示</h2>
   <ol>
-    <li>向供应商确认产品是否含列明化学物质</li>
-    <li>必要时做第三方检测</li>
-    <li>按规范制作警示标签</li>
-    <li>在商品页面同步展示警示信息</li>
+    <li>查产品是否含有清单里的化学物质（看供应商的检测报告）</li>
+    <li>评估暴露风险（接触方式、频率、剂量）</li>
+    <li>如果含量超过「安全港水平」（Safe Harbor Level），需要警示</li>
+    <li>没有安全港水平的物质，按「无显著风险」标准评估</li>
+    <li>拿不准时，保守做法是加警示</li>
   </ol>
-  <h2>四、实操建议</h2>
-  <p>Prop 65 的诉讼门槛低，容易被职业索赔人盯上。建议对高风险品类提前做检测并贴标，同时在产品详情页保留警示说明。如果收到投诉函，及时咨询专业律师，不要自行忽视。</p>
+  <p>「安全港水平」是加州定的参考值，比如铅的 MADL 是 0.5 微克/天。低于这个值通常不需要警示。</p>
+  <h2>平台的要求</h2>
+  <p>亚马逊、eBay 等平台会要求卖家在商品页标注 Prop 65 警示。亚马逊后台有「California Proposition 65」字段，填了会在商品页显示警示。</p>
+  <p>不填可能被平台下架，或者被加州消费者起诉。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>以为「不含铅」就不用管，忽略其它化学物质</li>
+    <li>警示语藏在商品页底部，不显眼</li>
+    <li>用「可能含有」这种模糊表述，不符合标准格式</li>
+    <li>没有供应商检测报告，无法判断</li>
+    <li>只在美国站标注，忘了加拿大/墨西哥站</li>
+  </ul>
+  <h2>被起诉了怎么办</h2>
+  <p>加州 65 号提案允许「私人诉讼」（Private Enforcement），律师可以代表消费者起诉。收到「60 天通知」后，通常有两种选择：和解（付和解金 + 整改）或应诉。</p>
+  <p>预防比应诉便宜得多：提前做检测、加警示、保留报告。</p>
+  <h2>怎么落地</h2>
+  <ol>
+    <li>向供应商索取检测报告（重金属、邻苯二甲酸酯等）</li>
+    <li>对照 Prop 65 清单判断是否需要警示</li>
+    <li>需要警示的，按标准格式印在包装上</li>
+    <li>在亚马逊/独立站商品页加警示</li>
+    <li>保留检测报告和警示记录，至少 3 年</li>
+  </ol>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=加州 65 号提案：警示标签与合规要点&url=https://kuajingtools.top/posts/california-prop65.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=加州 65 号提案：警示标签与合规要点&url=https://kuajingtools.top/posts/california-prop65.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering.html">反洗钱：跨境收款为什么会被风控</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/business-plan.html"><span class="pn-label">← 上一篇</span><span class="pn-title">商业计划：一页纸讲清你的生意</span></a><a class="pn-item pn-next" href="/posts/case-study.html"><span class="pn-label">下一篇 →</span><span class="pn-title">案例研究：怎么写出有说服力的案例</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-dumping-duty.html">反倾销税入门：跨境卖家如何判断风险</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

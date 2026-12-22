@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,47 +310,89 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">独立站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/shopify-vs-woocommerce.svg" alt="Shopify 还是 WooCommerce：成本与运维对比" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>Shopify 还是 WooCommerce</h2>
-  <p>Shopify：SaaS <a href="/posts/static-site-guide.html">建站</a>，开箱即用，月费 $39 起。WooCommerce：WordPress 插件，免费但要自己买<a href="/posts/domain-hosting-guide.html">主机</a>、维护。</p>
-  <p>选择看：技术能力、预算、定制需求。</p>
-  <h2>对比</h2>
+  <h2>两种方案的本质区别</h2>
+  <p>Shopify 是 SaaS 建站平台：开箱即用、月费 $39 起、服务器和维护由平台负责。WooCommerce 是 WordPress 的电商插件：免费但要自己买主机、装插件、维护安全。</p>
+  <p>选择的核心不是「哪个更好」，而是「你有没有技术能力维护」。</p>
+  <h2>对比表</h2>
   <table>
     <tr><th>维度</th><th>Shopify</th><th>WooCommerce</th></tr>
-    <tr><td>费用</td><td>$39/月起</td><td>主机 $10-50/月 + 插件</td></tr>
-    <tr><td>技术门槛</td><td>低</td><td>高（要维护服务器）</td></tr>
-    <tr><td>定制</td><td>受限于主题/应用</td><td>完全可控</td></tr>
-    <tr><td>SEO</td><td>较好</td><td>插件强（Yoast）</td></tr>
+    <tr><td>费用</td><td>$39/月起 + 交易费</td><td>主机 $10-50/月 + 插件 + 开发</td></tr>
+    <tr><td>技术门槛</td><td>低，注册即用</td><td>高，要维护服务器和更新</td></tr>
+    <tr><td>定制</td><td>受限于主题/应用</td><td>完全可控，可改任何代码</td></tr>
+    <tr><td>SEO</td><td>较好，内置基础优化</td><td>插件强（Yoast、Rank Math）</td></tr>
+    <tr><td>扩展</td><td>App Store 上万应用</td><td>插件生态庞大但质量参差</td></tr>
+    <tr><td>安全</td><td>平台负责</td><td>自己负责（备份、防攻击）</td></tr>
   </table>
-  <h2>怎么选</h2>
-  <ol>
-    <li>没有技术团队 → Shopify</li>
-    <li>有技术能力、要完全控制 → WooCommerce</li>
-    <li>预算紧 → WooCommerce（但要算维护时间）</li>
-    <li>做内容 + 电商 → WooCommerce（WordPress 内容强）</li>
-  </ol>
+  <p>Shopify 的优势是「省心」，WooCommerce 的优势是「自由」。</p>
+  <h2>什么情况选 Shopify</h2>
+  <ul>
+    <li>没有技术团队，想快速上线</li>
+    <li>预算能接受月费</li>
+    <li>用标准电商流程（下单、支付、发货）</li>
+    <li>需要稳定的支付和物流集成</li>
+    <li>不想管服务器和安全</li>
+  </ul>
+  <p>大多数跨境新手应该选 Shopify——把时间花在选品和营销上，而不是修网站。</p>
+  <h2>什么情况选 WooCommerce</h2>
+  <ul>
+    <li>有技术能力（或愿意请人）维护服务器</li>
+    <li>需要深度定制（特殊流程、特殊定价）</li>
+    <li>内容 + 电商结合（WordPress 内容能力强）</li>
+    <li>预算紧，愿意用时间换钱</li>
+    <li>要做多语言、多站点的复杂结构</li>
+  </ul>
+  <p>WooCommerce 的「免费」是假象：主机、插件、开发、维护加起来，一年成本可能不比 Shopify 低。</p>
+  <h2>长期成本怎么算</h2>
+  <table>
+    <tr><th>项目</th><th>Shopify（年）</th><th>WooCommerce（年）</th></tr>
+    <tr><td>平台/主机</td><td>约 $468</td><td>主机 $120-600</td></tr>
+    <tr><td>插件/App</td><td>$200-1000</td><td>$100-500</td></tr>
+    <tr><td>开发维护</td><td>少</td><td>$500-3000</td></tr>
+    <tr><td>安全备份</td><td>含</td><td>$100-300</td></tr>
+  </table>
+  <p>算下来，WooCommerce 的「免费」在中小规模下并不省钱，只有在「有技术团队」时才有优势。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>选 WooCommerce 但没技术——维护不了</li>
-    <li>选 Shopify 但预算紧——月费压力</li>
-    <li>不看长期成本</li>
-    <li>不测试</li>
+    <li>选 WooCommerce 但没技术，维护不了</li>
+    <li>选 Shopify 但预算紧，月费压力大</li>
+    <li>只看平台费，不算插件和开发成本</li>
+    <li>不做迁移测试，数据丢一半</li>
+    <li>忽略 SEO 配置，上线后没流量</li>
   </ul>
+  <h2>怎么迁移</h2>
+  <ol>
+    <li>导出产品、客户、订单数据（CSV）</li>
+    <li>在目标平台导入并检查字段映射</li>
+    <li>设置 301 重定向，保留旧 URL 权重</li>
+    <li>测试支付和物流</li>
+    <li>上线后观察 2 周流量和转化</li>
+  </ol>
+  <p>迁移最大的坑是「URL 变了没做 301」。旧链接失效，SEO 权重全丢。</p>
+  <h2>怎么选：三个问题</h2>
+  <ol>
+    <li>有人维护服务器吗？没有 → Shopify</li>
+    <li>需要深度定制吗？不需要 → Shopify</li>
+    <li>预算能接受月费吗？不能 → WooCommerce（但要算维护时间）</li>
+  </ol>
+  <p>三个问题答完，基本就定了。拿不准就先 Shopify 试水，跑通再考虑迁移。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -351,7 +400,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Shopify 还是 WooCommerce：成本与运维对比&url=https://kuajingtools.top/posts/shopify-vs-woocommerce.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-upsell-cross-sell.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Shopify 追加销售：提升客单价的五种方式</span></a><a class="pn-item pn-next" href="/posts/shopify-wholesale.html"><span class="pn-label">下一篇 →</span><span class="pn-title">独立站批发业务：B2B 怎么开</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-affiliate.html">独立站联盟计划：怎么设计佣金与追踪</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

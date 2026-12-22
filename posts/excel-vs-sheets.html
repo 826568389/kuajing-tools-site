@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,49 +310,83 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/excel-vs-sheets.jpg" alt="Excel 和 Google Sheets：跨境运营用哪个" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>表格工具怎么选</h2>
-  <p>跨境卖家每天打交道的表格：订单表、<a href="/posts/inventory-management.html">库存</a>表、财务表、<a href="/posts/product-selection-method.html">选品</a>表。Excel 和 Google Sheets 都能做，但适合的场景不同。</p>
-  <p>选择标准：团队协作、<a href="/posts/automation-workflow.html">自动化</a>需求、数据量。</p>
-  <h2>对比</h2>
+  <h2>两者都能做什么</h2>
+  <p>Excel 和 Google Sheets 都是电子表格工具，跨境运营里用来做选品表、利润核算、广告报表、库存跟踪。功能上 90% 重叠，差别在协作、自动化和成本。</p>
+  <p>选哪个，取决于团队规模、是否需要多人协作、是否要接自动化。</p>
+  <h2>对比表</h2>
   <table>
     <tr><th>维度</th><th>Excel</th><th>Google Sheets</th></tr>
-    <tr><td>协作</td><td>弱（需共享文件）</td><td>强（实时协作）</td></tr>
-    <tr><td>自动化</td><td>强（VBA/宏）</td><td>中（Apps Script）</td></tr>
-    <tr><td>成本</td><td>Office $69/年起</td><td>免费</td></tr>
-    <tr><td>离线</td><td>强</td><td>弱</td></tr>
-    <tr><td>大数据量</td><td>强（百万行）</td><td>弱（10 万行）</td></tr>
+    <tr><td>价格</td><td>一次性买断或 Microsoft 365 订阅</td><td>免费（个人），Workspace 付费</td></tr>
+    <tr><td>协作</td><td>需 OneDrive/SharePoint，实时协作较弱</td><td>原生实时协作，多人同时编辑</td></tr>
+    <tr><td>自动化</td><td>VBA、Power Query、Power Pivot</td><td>Apps Script、GOOGLEFINANCE、IMPORTXML</td></tr>
+    <tr><td>数据量</td><td>百万行以上更稳</td><td>10 万行以内流畅，超过会卡</td></tr>
+    <tr><td>函数</td><td>更全（XLOOKUP、动态数组）</td><td>常用函数齐全，财务函数强</td></tr>
+    <tr><td>跨平台</td><td>桌面端强，移动端一般</td><td>浏览器即用，移动端好</td></tr>
   </table>
-  <h2>选择建议</h2>
+  <p>简单说：单人重数据用 Excel，多人协作和接自动化用 Sheets。</p>
+  <h2>跨境运营的典型场景</h2>
+  <ul>
+    <li>选品表：Sheets 更方便团队协作打分</li>
+    <li>利润核算：Excel 函数更全，适合复杂模型</li>
+    <li>广告报表：Sheets 可用 Supermetrics/Apps Script 自动拉数</li>
+    <li>库存跟踪：Sheets 可接 Shopify/ERP 的 API</li>
+    <li>财务对账：Excel 的 Power Query 处理大表更稳</li>
+  </ul>
+  <p>广告报表是 Sheets 的强项：Supermetrics、Google Ads 插件都能直接把数据拉进表格，每天自动更新。</p>
+  <h2>Sheets 的自动化怎么用</h2>
+  <p>Apps Script 是 Sheets 的脚本环境（JavaScript），可以定时拉数据、发邮件、生成报表。</p>
   <ol>
-    <li>团队协作 → Google Sheets</li>
-    <li>复杂计算/宏 → Excel</li>
-    <li>和 <a href="/posts/shopify-seo.html">Shopify</a>/<a href="/posts/analytics-setup.html">GA4</a> 对接 → Sheets（有插件）</li>
-    <li>财务 → Excel（更稳定）</li>
-    <li>选品表 → Sheets（方便共享）</li>
+    <li>打开表格 → 扩展程序 → Apps Script</li>
+    <li>写脚本调用 API 或读取其它表格</li>
+    <li>设置触发器（定时执行，如每天早上 8 点）</li>
+    <li>把结果写入指定 sheet</li>
   </ol>
+  <p>常见用法：每天早上自动把 Shopify 订单拉进表格、把广告花费汇总、把库存低于阈值的商品发邮件提醒。</p>
+  <h2>Excel 的强项</h2>
+  <ul>
+    <li>Power Query：清洗和合并多个数据源</li>
+    <li>Power Pivot：百万行数据建模</li>
+    <li>XLOOKUP：比 VLOOKUP 更灵活</li>
+    <li>动态数组：FILTER、SORT、UNIQUE</li>
+    <li>宏（VBA）：复杂自动化</li>
+  </ul>
+  <p>数据量超过 10 万行，或需要复杂的数据清洗，Excel 更稳。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>用 Excel 协作——版本混乱</li>
-    <li>用 Sheets 做复杂宏——受限</li>
-    <li>不备份——数据丢失</li>
-    <li>不设权限——数据泄露</li>
+    <li>用 Sheets 处理百万行数据，卡到打不开</li>
+    <li>团队协作还在用邮件发 Excel 附件</li>
+    <li>公式写死单元格，复制到别的表就错</li>
+    <li>没有版本管理，改错了回不去</li>
+    <li>把敏感数据放在公开链接的 Sheets 里</li>
   </ul>
+  <h2>怎么选：三个问题</h2>
+  <ol>
+    <li>几个人用？多人协作用 Sheets</li>
+    <li>数据量多大？超过 10 万行用 Excel</li>
+    <li>要不要自动拉数？要就用 Sheets + Apps Script</li>
+  </ol>
+  <p>很多团队的做法是「两个都用」：协作和自动化用 Sheets，重型数据分析和财务模型用 Excel。</p>
+  <h2>权限与安全</h2>
+  <p>Sheets 的分享权限要设好：默认「仅特定人员可查看」，不要设成「任何有链接的人可编辑」。敏感数据（成本、利润、客户信息）建议只给必要的人。</p>
+  <p>Excel 文件用 OneDrive 或 SharePoint 共享，开启版本历史，改错了能回滚。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -353,7 +394,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Excel 和 Google Sheets：跨境运营用哪个&url=https://kuajingtools.top/posts/excel-vs-sheets.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/event-marketing.html"><span class="pn-label">← 上一篇</span><span class="pn-title">线下活动：小成本办活动</span></a><a class="pn-item pn-next" href="/posts/export-tax-rebate-basics.html"><span class="pn-label">下一篇 →</span><span class="pn-title">出口退税入门：跨境卖家需要了解的三个要点</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-customer-service-chatbot.html">AI 客服机器人：独立站怎么落地</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

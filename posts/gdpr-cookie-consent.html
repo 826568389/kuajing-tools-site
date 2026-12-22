@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,80 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/gdpr-cookie-consent.jpg" alt="GDPR Cookie 同意：独立站必须做的合规设置" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>GDPR 对 Cookie 的要求</h2>
-  <p>GDPR 要求：在用户「明确同意」之前，不能设置跟踪 Cookie（如 <a href="/posts/analytics-setup.html">GA4</a>、Meta Pixel）。也就是说，用户点「接受」之前，你的统计代码不能加载。</p>
-  <p>罚款上限：€2,000 万或全球营收 4%。</p>
-  <h2>合规做法</h2>
+  <h2>GDPR 对 Cookie 的要求</h2>
+  <p>GDPR（欧盟通用数据保护条例）要求：在用户同意之前，网站不能设置非必要的 Cookie（如分析、广告追踪）。也就是说，必须先弹同意横幅，用户点了「同意」之后才能加载追踪脚本。</p>
+  <p>违反的罚款最高可达全球营收的 4%。虽然小站被罚的概率低，但欧盟用户投诉、平台审核都会带来麻烦。</p>
+  <h2>哪些 Cookie 需要同意</h2>
   <table>
-    <tr><th>要求</th><th>做法</th><th>反例</th></tr>
-    <tr><td>明确同意</td><td>「接受」和「拒绝」同样显眼</td><td>只有「接受」按钮</td></tr>
-    <tr><td>同意前不跟踪</td><td>拒绝后不加载 GA4/Pixel</td><td>默认加载</td></tr>
-    <tr><td>可撤回</td><td>随时能改设置</td><td>没有入口</td></tr>
-    <tr><td>记录同意</td><td>保存同意日志</td><td>不记录</td></tr>
+    <tr><th>类型</th><th>例子</th><th>是否需要同意</th></tr>
+    <tr><td>必要 Cookie</td><td>购物车、登录状态、支付</td><td>不需要</td></tr>
+    <tr><td>分析 Cookie</td><td>Google Analytics、Hotjar</td><td>需要</td></tr>
+    <tr><td>广告 Cookie</td><td>Meta Pixel、Google Ads</td><td>需要</td></tr>
+    <tr><td>偏好 Cookie</td><td>语言、货币</td><td>通常不需要</td></tr>
   </table>
-  <h2>设置步骤</h2>
+  <p>关键区分是「必要」和「非必要」。分析、广告、追踪类都需要用户明确同意。</p>
+  <h2>同意横幅要满足什么</h2>
+  <ul>
+    <li>「拒绝」按钮和「同意」一样显眼（不能只给同意）</li>
+    <li>不能默认勾选</li>
+    <li>说明每个 Cookie 的用途和提供方</li>
+    <li>用户可随时撤回同意</li>
+    <li>拒绝后非必要脚本不能加载</li>
+    <li>不能强制「同意才能访问网站」</li>
+  </ul>
+  <p>「拒绝按钮一样显眼」是近年监管的重点。很多网站把「拒绝」做成灰色小字，这不符合要求。</p>
+  <h2>怎么实现</h2>
   <ol>
-    <li>装 Cookie 同意工具（CookieYes 免费版）</li>
-    <li>设置「拒绝」和「接受」同样显眼</li>
-    <li>配置「同意前不加载」GA4 / Meta Pixel</li>
-    <li>在页脚加「Cookie 设置」入口</li>
-    <li>记录同意日志</li>
+    <li>选一个 Cookie 同意工具（Cookiebot、Pandectes、Osano、Termly）</li>
+    <li>在工具后台配置 Cookie 分类和脚本</li>
+    <li>把 Google Analytics、Meta Pixel 等脚本改成「同意后加载」</li>
+    <li>在网站页脚加「Cookie 设置」入口，方便撤回</li>
+    <li>测试：拒绝后检查网络请求，确认追踪脚本没加载</li>
   </ol>
+  <p>Shopify 店可以用 Pandectes 或 Shopify 自带的 Customer Privacy 功能；WordPress 用 CookieYes 或 Complianz。</p>
+  <h2>隐私政策要写什么</h2>
+  <ul>
+    <li>收集哪些数据（邮箱、地址、Cookie）</li>
+    <li>用途（订单履约、营销、分析）</li>
+    <li>保存多久</li>
+    <li>与谁共享（支付服务商、物流、广告平台）</li>
+    <li>用户的权利（访问、删除、导出、撤回同意）</li>
+    <li>联系方式（DPO 或客服邮箱）</li>
+  </ul>
+  <p>隐私政策不能直接抄模板，要按自己实际用的工具写。比如用了 Klaviyo 做邮件营销，就要写明数据共享给 Klaviyo。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只有「接受」按钮——违反 GDPR</li>
-    <li>同意前就加载跟踪——违规</li>
-    <li>没有撤回入口</li>
-    <li>不记录同意</li>
+    <li>只有「同意」按钮，没有「拒绝」</li>
+    <li>默认勾选分析 Cookie</li>
+    <li>用户拒绝后脚本还在加载</li>
+    <li>没有撤回同意的入口</li>
+    <li>隐私政策抄模板，与实际不符</li>
+    <li>没有 Cookie 设置入口</li>
   </ul>
+  <h2>怎么验证是否合规</h2>
+  <p>用 Chrome DevTools 的 Network 面板：点「拒绝」后刷新页面，看有没有 Google Analytics、Meta Pixel 的请求。有就说明没生效。</p>
+  <p>也可以用 Cookiebot 的扫描工具或 CookieYes 的合规检查，看网站设置了哪些 Cookie、是否在同意前加载。</p>
+  <h2>多久检查一次</h2>
+  <p>每次新增工具（分析、广告、聊天、邮件）后检查一次，因为新工具可能带新的追踪脚本。</p>
+  <p>每半年复查一次隐私政策，确认与实际使用的工具一致。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -352,7 +391,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=GDPR Cookie 同意：独立站必须做的合规设置&url=https://kuajingtools.top/posts/gdpr-cookie-consent.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/gdpr-compliance.html"><span class="pn-label">← 上一篇</span><span class="pn-title">GDPR 合规：面向欧洲用户的必备项</span></a><a class="pn-item pn-next" href="/posts/google-ads-basics.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Google Ads 入门：新手怎么不烧钱</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering.html">反洗钱：跨境收款为什么会被风控</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-dumping-duty.html">反倾销税入门：跨境卖家如何判断风险</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

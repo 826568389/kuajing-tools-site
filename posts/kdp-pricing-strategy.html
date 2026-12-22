@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,55 +310,86 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">KDP</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/kdp-pricing-strategy.jpg" alt="KDP 定价策略：0.99 还是 9.99" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>KDP 定价的规则</h2>
-  <p>KDP <a href="/posts/kdp-publishing-tips.html">电子书</a>定价 $0.99-$9.99 可拿 70% 版税；$2.99 以下或 $9.99 以上是 35%。纸质书按印刷成本 + 版税计算。</p>
-  <p><a href="/posts/pricing-strategy.html">定价策略</a>要考虑：品类、页数、竞争、目标读者。</p>
-  <h2>定价参考</h2>
+  <h2>KDP 定价的底层规则</h2>
+  <p>KDP 电子书定价在 $2.99-$9.99 之间可拿 70% 版税；低于 $2.99 或高于 $9.99 只能拿 35%。这条规则决定了大多数书的定价区间。</p>
+  <p>纸质书版税固定 60%，但印刷成本从版税里扣，所以定价要考虑「页数 × 印刷成本」。</p>
+  <h2>定价参考区间</h2>
   <table>
-    <tr><th>类型</th><th>价格区间</th><th>版税</th></tr>
-    <tr><td>电子书（小说）</td><td>$2.99-5.99</td><td>70%</td></tr>
-    <tr><td>电子书（非虚构）</td><td>$5.99-9.99</td><td>70%</td></tr>
-    <tr><td>纸质书（小说）</td><td>$9.99-14.99</td><td>60% 减印刷成本</td></tr>
-    <tr><td>低内容书</td><td>$6.99-9.99</td><td>60% 减印刷成本</td></tr>
+    <tr><th>类型</th><th>价格区间</th><th>版税</th><th>说明</th></tr>
+    <tr><td>电子书（小说）</td><td>$2.99-5.99</td><td>70%</td><td>竞争激烈，低价冲量</td></tr>
+    <tr><td>电子书（非虚构）</td><td>$5.99-9.99</td><td>70%</td><td>价值感强，可定高价</td></tr>
+    <tr><td>纸质书（小说）</td><td>$9.99-14.99</td><td>60% 减印刷成本</td><td>印刷成本随页数涨</td></tr>
+    <tr><td>低内容书</td><td>$6.99-9.99</td><td>60% 减印刷成本</td><td>页数少，成本低</td></tr>
   </table>
+  <p>非虚构可以定到 $9.99，因为读者买的是「解决方案」；小说定 $9.99 会流失大量读者，通常定 $2.99-4.99。</p>
   <h2>定价步骤</h2>
   <ol>
-    <li>看<a href="/posts/competitor-analysis.html">竞品</a>：同类书的价格区间</li>
+    <li>看竞品：同类书的价格区间（前 20 名）</li>
     <li>算成本：印刷成本 + 平台费</li>
     <li>定价格：新手可以定低一点（$2.99）冲销量和评价</li>
     <li>用「$0.99 促销」做限时活动</li>
     <li>看「销售排名」和「收入」，调整价格</li>
   </ol>
+  <p>第 3 步「新手定低价」的策略是：先用 $0.99 或 $2.99 冲评价，有 20-30 条评价后再涨到正常价。</p>
+  <h2>$0.99 促销怎么用</h2>
+  <p>$0.99 促销（Countdown Deal）只在 KDP Select 可用。它的逻辑是「低价冲排名 → 排名上去后恢复原价 → 靠排名带销量」。</p>
+  <ul>
+    <li>促销前确保有 10 条以上评价</li>
+    <li>促销 3-5 天，不要太长</li>
+    <li>促销期间配合站外推广（邮件列表、社媒）</li>
+    <li>促销后观察排名能维持多久</li>
+  </ul>
+  <p>没有评价的新书做 $0.99 促销，效果通常不好——便宜不是购买理由，「有人买过且评价好」才是。</p>
+  <h2>定价和版税的关系</h2>
+  <table>
+    <tr><th>定价</th><th>版税比例</th><th>作者实得（估算）</th></tr>
+    <tr><td>$0.99</td><td>35%</td><td>约 $0.35</td></tr>
+    <tr><td>$2.99</td><td>70%</td><td>约 $2.09</td></tr>
+    <tr><td>$4.99</td><td>70%</td><td>约 $3.49</td></tr>
+    <tr><td>$9.99</td><td>70%</td><td>约 $6.99</td></tr>
+    <tr><td>$12.99</td><td>35%</td><td>约 $4.55</td></tr>
+  </table>
+  <p>$9.99 是「甜点」：版税 70%，作者实得 $6.99。超过 $9.99 版税掉到 35%，作者实得反而可能下降。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>定价 $9.99 以上——版税降到 35%</li>
-    <li>定价太低——<a href="/posts/profit-calculation.html">利润</a>不够</li>
-    <li>不做促销——新品没曝光</li>
-    <li>不调整——价格定完就不管</li>
+    <li>定价 $9.99 以上，版税降到 35%</li>
+    <li>定价太低，$0.99 只拿 35%</li>
+    <li>只看竞品价格，不算自己的成本</li>
+    <li>纸质书页数太多，印刷成本吃掉利润</li>
+    <li>促销后不恢复原价</li>
+    <li>定价后从不调整</li>
   </ul>
+  <h2>怎么测试价格</h2>
+  <p>KDP 允许随时改价，改价后 24 小时内生效。可以每 4-6 周测试一次：改价 → 观察 2 周 → 对比销量和收入。</p>
+  <p>测试时只改价格，不要同时改封面或描述，否则不知道是哪个因素起作用。</p>
+  <h2>不同市场的定价</h2>
+  <p>KDP 支持按市场单独定价（美国、英国、德国、日本等）。建议按购买力调整：美国 $9.99、英国 £7.99、德国 €8.99。</p>
+  <p>不要直接按汇率换算，要参考当地同类书的价格。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=KDP 定价策略：0.99 还是 9.99&url=https://kuajingtools.top/posts/kdp-pricing-strategy.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=KDP 定价策略：0.99 还是 9.99&url=https://kuajingtools.top/posts/kdp-pricing-strategy.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/kdp-low-content-books.html"><span class="pn-label">← 上一篇</span><span class="pn-title">KDP 低内容书：笔记本与手账类怎么做</span></a><a class="pn-item pn-next" href="/posts/kdp-publishing-tips.html"><span class="pn-label">下一篇 →</span><span class="pn-title">KDP 电子书定价策略：2.99 到 9.99 美元之间怎么定</span></a></nav>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/kdp-niche-research.html"><span class="pn-label">← 上一篇</span><span class="pn-title">KDP 细分市场调研：找到有需求但竞争小的选题</span></a><a class="pn-item pn-next" href="/posts/kdp-publishing-tips.html"><span class="pn-label">下一篇 →</span><span class="pn-title">KDP 电子书定价策略：2.99 到 9.99 美元之间怎么定</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-ads-basics.html">Amazon Ads 投书广告：新手入门</a></div><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-author-platform.html">KDP 作者平台：建立读者邮件列表</a></div><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-book-cover-design.html">KDP 封面设计：影响点击率的关键要素</a></div></div></section>
   
   <div class="cta">

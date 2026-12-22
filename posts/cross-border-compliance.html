@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,49 +310,79 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">合规</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/cross-border-compliance.jpg" alt="跨境合规清单：收款、税务、隐私政策，哪些不能省" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>合规为什么不能省</h2>
-  <p>跨境合规（Compliance）不是「大公司才要做的事」。产品没有 CE 认证，海关直接扣；网站没有 Cookie 同意，<a href="/posts/gdpr-compliance.html">GDPR</a> 罚款；<a href="/posts/cross-border-tax-basics.html">税务</a>没注册，平台直接代扣代缴。</p>
-  <p>合规成本是「一次性投入」，不合规的成本是「持续风险」。</p>
-  <h2>合规清单</h2>
+  <h2>跨境合规的三块</h2>
+  <p>跨境卖家要处理的合规问题主要分三块：收款合规、税务合规、隐私与消费者保护合规。三块都做到位，账号和资金才安全。</p>
+  <p>很多卖家只关注「能不能收到钱」，忽略了税务和隐私，结果被平台下架或被罚款。</p>
+  <h2>收款合规</h2>
   <table>
-    <tr><th>领域</th><th>要求</th><th>市场</th></tr>
-    <tr><td><a href="/posts/product-certification.html">产品认证</a></td><td>CE / FCC / UL</td><td>欧盟 / 美国</td></tr>
-    <tr><td>税务</td><td><a href="/posts/amazon-vat-eu.html">VAT</a> / 销售税</td><td>欧盟 / 美国</td></tr>
-    <tr><td><a href="/posts/data-privacy-gdpr.html">隐私</a></td><td>GDPR / Cookie 同意</td><td>欧盟</td></tr>
-    <tr><td>标签</td><td>成分 / 产地 / 警告</td><td>所有</td></tr>
-    <tr><td>知识产权</td><td><a href="/posts/intellectual-property.html">商标</a> / 专利</td><td>所有</td></tr>
+    <tr><th>项目</th><th>要求</th><th>常见做法</th></tr>
+    <tr><td>收款账户</td><td>与公司主体一致</td><td>用公司名义开 Stripe/PayPal/空中云汇</td></tr>
+    <tr><td>KYC 资料</td><td>营业执照、法人身份、地址证明</td><td>提前备好，避免冻结</td></tr>
+    <tr><td>反洗钱</td><td>大额交易需说明来源</td><td>保留采购合同、发票</td></tr>
+    <tr><td>外汇</td><td>合规结汇</td><td>通过持牌支付机构</td></tr>
   </table>
-  <h2>合规步骤</h2>
+  <p>收款账户被冻结，最常见的原因是「KYC 资料不全」和「交易与业务不符」。提前备好资料，能减少很多麻烦。</p>
+  <h2>税务合规</h2>
+  <ul>
+    <li>欧盟：VAT 注册与申报（OSS/IOSS）</li>
+    <li>美国：销售税（各州不同，亚马逊代扣代缴部分州）</li>
+    <li>英国：VAT 注册（超过门槛必须注册）</li>
+    <li>中国：出口退税、跨境人民币结算</li>
+    <li>平台代扣代缴：亚马逊、eBay 等平台会代扣部分税</li>
+  </ul>
+  <p>税务合规的核心是「搞清楚谁该交、交到哪」。平台代扣代缴的部分不用重复交，但要保留凭证。</p>
+  <h2>隐私与消费者保护</h2>
+  <ul>
+    <li>GDPR（欧盟）：Cookie 同意、隐私政策、数据删除权</li>
+    <li>CCPA（加州）：隐私政策、退出销售个人信息</li>
+    <li>消费者保护：退换货政策、价格标示清晰</li>
+    <li>产品合规：CE、RoHS、WEEE、GPSR（欧盟通用产品安全法规）</li>
+  </ul>
+  <p>欧盟的 GPSR 从 2024 年 12 月起要求所有在欧盟销售的产品有「欧盟负责人」，这是新的合规要求。</p>
+  <h2>合规清单怎么落地</h2>
   <ol>
-    <li>列清单：目标市场需要哪些合规</li>
-    <li>找认证机构：SGS / TÜV / BV</li>
-    <li>注册税号：VAT / EIN</li>
-    <li>网站加隐私政策 + Cookie 同意</li>
-    <li>保留所有证书和文件（至少 5 年）</li>
+    <li>列出销售目标国家，查该国的主要合规要求</li>
+    <li>确认公司主体和收款账户一致</li>
+    <li>注册必要的税号（VAT、EORI、销售税许可）</li>
+    <li>在网站放隐私政策、退换货政策、Cookie 同意</li>
+    <li>产品合规文件（CE、RoHS 报告）存档</li>
+    <li>指定欧盟负责人（GPSR 要求）</li>
+    <li>每季度复查一次法规变化</li>
   </ol>
+  <p>第 7 步「复查法规变化」很重要。欧盟的合规要求每年都在更新，去年合规今年可能就不合规了。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>不认证——被扣</li>
-    <li>不注册税号——被代扣</li>
-    <li>不做 Cookie 同意——GDPR 罚款</li>
-    <li>不保留文件——审核拿不出</li>
+    <li>用个人账户收公司货款</li>
+    <li>以为平台代扣了税就不用管</li>
+    <li>网站没有隐私政策或 Cookie 同意</li>
+    <li>产品没有 CE 标志就卖到欧盟</li>
+    <li>没指定欧盟负责人（GPSR）</li>
+    <li>合规文件只有口头保证，没有书面报告</li>
   </ul>
+  <h2>合规成本怎么算</h2>
+  <p>合规成本包括：税号注册费、检测报告费、代理服务费、律师费。电子产品进欧盟，合规成本通常占售价的 3%-8%。</p>
+  <p>把合规成本算进定价，而不是等被罚款才补。一次罚款可能比几年的合规成本还高。</p>
+  <h2>找谁帮忙</h2>
+  <p>税务可以找跨境税务代理（如 Avalara、TaxJar 或本地会计师事务所）；产品合规找第三方检测机构（SGS、TÜV）；隐私合规可以用 Cookie 同意工具（Cookiebot、Pandectes）。</p>
+  <p>金额大的市场建议找当地律师或会计师过一遍，避免踩坑。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -353,7 +390,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=跨境合规清单：收款、税务、隐私政策，哪些不能省&url=https://kuajingtools.top/posts/cross-border-compliance.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/cross-border-brand.html"><span class="pn-label">← 上一篇</span><span class="pn-title">跨境品牌出海：商标注册与保护</span></a><a class="pn-item pn-next" href="/posts/cross-border-legal-dispute.html"><span class="pn-label">下一篇 →</span><span class="pn-title">跨境纠纷处理：投诉、平台申诉与法律途径</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering.html">反洗钱：跨境收款为什么会被风控</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-dumping-duty.html">反倾销税入门：跨境卖家如何判断风险</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

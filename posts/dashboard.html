@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,72 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/dashboard.jpg" alt="数据看板：跨境运营该看哪些指标" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>数据看板为什么有用</h2>
-  <p>没有看板，每天要看 4 个后台：<a href="/posts/shopify-seo.html">Shopify</a>、<a href="/posts/analytics-setup.html">GA4</a>、Meta、<a href="/posts/google-ads-basics.html">Google Ads</a>——每个打开 5 分钟，看完还是不知道「今天生意怎么样」。</p>
-  <p>看板（Dashboard）把这些指标放到一页上，每天 5 分钟看懂。</p>
-  <h2>看板要放什么</h2>
+  <h2>数据看板解决什么问题</h2>
+  <p>数据看板（Dashboard）是把关键指标集中在一页上，让你每天花 5 分钟就能判断生意是否正常。它解决的是「数据散落在 Shopify、Amazon、广告后台、表格里，要一个个打开看」的问题。</p>
+  <p>看板不是「把所有数据都放上去」，而是「只放能触发行动的指标」。指标太多，反而看不出异常。</p>
+  <h2>跨境运营该看哪些指标</h2>
   <table>
-    <tr><th>模块</th><th>指标</th><th>数据源</th></tr>
-    <tr><td>销售</td><td>订单数、营收、客单价</td><td>Shopify</td></tr>
-    <tr><td>流量</td><td>访客、来源、<a href="/posts/cro-checklist.html">转化</a>率</td><td>GA4</td></tr>
-    <tr><td>广告</td><td>花费、<a href="/posts/ads-roas.html">ROAS</a>、CAC</td><td>Meta/Google</td></tr>
-    <tr><td><a href="/posts/inventory-management.html">库存</a></td><td>库存天数、缺货</td><td>Shopify</td></tr>
+    <tr><th>层级</th><th>指标</th><th>看什么</th></tr>
+    <tr><td>流量</td><td>会话数、来源占比、跳出率</td><td>流量是否稳定、哪个渠道在涨</td></tr>
+    <tr><td>转化</td><td>转化率、加购率、结账率</td><td>漏斗哪一步在漏</td></tr>
+    <tr><td>收入</td><td>GMV、客单价、复购率</td><td>收入结构和质量</td></tr>
+    <tr><td>利润</td><td>毛利率、广告 ACOS、退款率</td><td>赚钱还是赔钱</td></tr>
+    <tr><td>库存</td><td>库存周转天数、断货 SKU 数</td><td>会不会断货或压货</td></tr>
   </table>
-  <h2>搭建步骤</h2>
+  <p>五个层级里，「利润」和「库存」最容易被忽略，但它们决定生意能不能持续。</p>
+  <h2>看板怎么搭</h2>
   <ol>
-    <li>用 Looker Studio 新建报表（免费）</li>
-    <li>连接数据源：GA4、Shopify（用插件）、Google Sheets</li>
-    <li>拖入指标卡：营收、订单数、转化率</li>
-    <li>加时间筛选器（本周/本月/上月）</li>
-    <li>每天看一次，异常时深入</li>
+    <li>先定 3-5 个「北极星指标」（如「单件贡献毛利」）</li>
+    <li>每个指标配一个「异常阈值」（如 ACOS > 30% 变红）</li>
+    <li>用 Looker Studio（免费）或 Google Sheets 接数据源</li>
+    <li>把看板设成每天早上自动刷新</li>
+    <li>每周复盘一次，看趋势不看单日</li>
   </ol>
+  <p>Looker Studio 是免费的，能直接连 Google Analytics、Google Ads、Sheets。Shopify 数据可以用 Shopify 的导出或第三方连接器（如 Supermetrics）。</p>
+  <h2>指标怎么设阈值</h2>
+  <p>阈值的作用是「一眼看出异常」。比如：</p>
+  <ul>
+    <li>转化率低于 1.5% → 黄色预警</li>
+    <li>ACOS 高于 30% → 红色预警</li>
+    <li>库存周转天数超过 60 天 → 黄色预警</li>
+    <li>退款率高于 5% → 红色预警</li>
+  </ul>
+  <p>阈值要按自己的历史数据定，不要照搬行业平均值。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>指标太多——看不懂</li>
-    <li>不更新——数据过时</li>
-    <li>只看不行动</li>
-    <li>数据源不准</li>
+    <li>指标太多，一页放 30 个数字</li>
+    <li>只看 GMV，不看利润</li>
+    <li>数据不自动刷新，看的是上周的</li>
+    <li>没有阈值，看不出异常</li>
+    <li>看板只给老板看，运营不看</li>
   </ul>
+  <h2>不同角色的看板</h2>
+  <p>老板看「利润 + 现金流 + 库存」，运营看「流量 + 转化 + 广告」，客服看「退款率 + 差评」。同一个数据源，不同视图。</p>
+  <p>用 Looker Studio 的「筛选器」可以做到一页多视图，不用做多个看板。</p>
+  <h2>怎么开始</h2>
+  <p>第一版不要追求完美：先用 Google Sheets 手填 5 个指标，跑两周，看哪些指标真的会触发行动，再搬到 Looker Studio 自动化。</p>
+  <p>看板的价值在于「每天看」，而不是「做得漂亮」。</p>
+  <h2>多久更新一次</h2>
+  <p>流量和转化指标每天更新，利润和库存每周更新，现金流每月更新。</p>
+  <p>大促期间可以改成每天看利润和库存，避免卖爆了却亏钱。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

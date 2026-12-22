@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,49 +310,72 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">增长</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/user-acquisition.svg" alt="用户获取：从 0 到 1000 个种子用户" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>获客渠道怎么选</h2>
-  <p>获客（User Acquisition）是「让新用户第一次买你」。渠道分三类：付费（广告）、自然（SEO/社媒）、合作（联盟/网红）。</p>
-  <p>新手最常见的问题：只做一个渠道——渠道一断，生意就停。</p>
-  <h2>渠道对比</h2>
+  <h2>从 0 到 1000 个种子用户</h2>
+  <p>种子用户（Seed Users）是产品早期最活跃、最愿意反馈的一批用户。他们不是靠广告买来的，而是靠「找到对的人 + 给对的价值」吸引来的。</p>
+  <p>1000 个种子用户比 10 万个泛用户更有价值——他们会帮你验证产品、提供反馈、带来口碑。</p>
+  <h2>种子用户从哪来</h2>
   <table>
-    <tr><th>渠道</th><th>成本</th><th>见效速度</th><th>适合</th></tr>
-    <tr><td><a href="/posts/google-ads-basics.html">Google Ads</a></td><td>高</td><td>快</td><td>有明确搜索需求</td></tr>
-    <tr><td>Meta Ads</td><td>中</td><td>快</td><td><a href="/posts/visual-identity.html">视觉</a>产品</td></tr>
-    <tr><td>SEO</td><td>低（时间成本）</td><td>慢（3-6 月）</td><td>长期</td></tr>
-    <tr><td>网红</td><td>中</td><td>中</td><td><a href="/posts/brand-building.html">品牌</a></td></tr>
-    <tr><td>联盟</td><td>按成交付费</td><td>中</td><td>有口碑</td></tr>
+    <tr><th>渠道</th><th>适合</th><th>成本</th></tr>
+    <tr><td>垂直社区（Reddit、Facebook 群组、知乎）</td><td>有明确痛点的产品</td><td>低（时间成本）</td></tr>
+    <tr><td>内容（博客、SEO、视频）</td><td>能讲清价值的产品</td><td>中</td></tr>
+    <tr><td>冷启动邮件 / 私信</td><td>B2B、工具类</td><td>低</td></tr>
+    <tr><td>合作 / 互换推荐</td><td>有互补产品</td><td>低</td></tr>
+    <tr><td>付费广告</td><td>已验证转化路径</td><td>高</td></tr>
   </table>
-  <h2>获客流程</h2>
+  <p>早期最有效的是「垂直社区 + 冷启动私信」。广告适合「已经验证过转化路径」之后再用。</p>
+  <h2>冷启动私信怎么写</h2>
   <ol>
-    <li>先算 CAC 上限：LTV ÷ 3</li>
-    <li>选 1-2 个渠道测试，每个预算 $500-1000</li>
-    <li>看「CAC」和「ROI」，保留表现好的</li>
-    <li>优化<a href="/posts/landing-page-design.html">落地页</a>：<a href="/posts/cro-checklist.html">转化</a>率翻倍，CAC 减半</li>
-    <li>逐步加渠道，不要把鸡蛋放一个篮子</li>
+    <li>找到目标用户聚集的地方（群组、论坛、评论区）</li>
+    <li>先观察他们在抱怨什么</li>
+    <li>私信里先说明「我看到了你的问题」，再介绍你的方案</li>
+    <li>不要一上来就推销，先提供价值（免费试用、建议）</li>
+    <li>记录回复率，优化话术</li>
   </ol>
+  <p>冷启动私信的回复率通常 5%-15%。关键是「先提供价值」，而不是「先卖东西」。</p>
+  <h2>怎么留住种子用户</h2>
+  <ul>
+    <li>给早期用户特殊身份（创始会员、终身折扣）</li>
+    <li>建一个专属群，直接听反馈</li>
+    <li>每周发一次进展更新，让他们有参与感</li>
+    <li>把他们的反馈真的做进产品，并告诉他们</li>
+    <li>邀请他们做推荐，给奖励</li>
+  </ul>
+  <p>「把反馈做进产品并告诉他们」是最有效的留存手段——用户会觉得自己是产品的一部分。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只做一个渠道——风险高</li>
-    <li>不设 CAC 上限——亏钱还不知道</li>
-    <li>不优化落地页——流量浪费</li>
-    <li>不追踪——不知道哪个渠道有效</li>
+    <li>一上来就投广告，没验证转化路径</li>
+    <li>在泛流量平台找用户，不精准</li>
+    <li>私信一上来就推销</li>
+    <li>不记录数据，不知道哪个渠道有效</li>
+    <li>种子用户来了不维护，很快流失</li>
   </ul>
+  <h2>怎么衡量</h2>
+  <p>看三个指标：获客成本（CAC）、激活率（注册后完成关键动作的比例）、留存率（7 天/30 天回访）。</p>
+  <p>早期不追求规模，追求「找到可复制的渠道」。一个渠道跑通了，再放大。</p>
+  <h2>从 1000 到 10000</h2>
+  <p>种子阶段验证「有人要」，增长阶段验证「能规模化」。从 1000 到 10000 的关键是：找到可复制的获客渠道（SEO、广告、合作），把 CAC 控制在 LTV 的 1/3 以内。</p>
+  <p>不要跳过种子阶段直接买量——没有验证过留存的产品，买来的用户会很快流失。</p>
+  <h2>什么时候开始投广告</h2>
+  <p>三个信号：有稳定的自然留存、有可复制的转化路径、LTV 大于 3 倍 CAC。三个信号都出现，再投广告。</p>
+  <p>提前投广告，等于花钱买教训。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

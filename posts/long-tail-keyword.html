@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,51 +310,79 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-20</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/long-tail-keyword.jpg" alt="长尾关键词：小站获取流量的突破口" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
-<h2>为什么小站要做长尾词</h2>
-  <p>大词（如「跨境电商」）竞争激烈，小站根本排不上去。长尾词（如「<a href="/posts/tiktok-shop-guide.html">TikTok Shop</a> 英国站怎么入驻」）搜索量小，但竞争低、<a href="/posts/cro-checklist.html">转化</a>高。</p>
-  <p>长尾词是小站获取流量的突破口。</p>
-  <h2>长尾词的三个特点</h2>
-  <ul>
-    <li>搜索量小，但精准</li>
-    <li>竞争低，容易排上去</li>
-    <li>转化高，因为用户需求明确</li>
-  </ul>
-  <h2>怎么挖掘长尾词</h2>
+
+  <h2>长尾关键词是什么</h2>
+  <p>长尾关键词（Long-tail Keyword）是搜索量低、但意图更具体的词。比如「跨境」是短尾词，「跨境独立站收款用哪个通道」是长尾词。</p>
+  <p>长尾词的特点是：单个搜索量小，但竞争低、转化高，而且数量多，累积起来能带来稳定流量。</p>
+  <h2>短尾 vs 长尾</h2>
   <table>
-    <tr><th>方法</th><th>工具</th><th>说明</th></tr>
-    <tr><td>搜索下拉</td><td>Google</td><td>输入主词，看下拉建议</td></tr>
-    <tr><td>相关问题</td><td>Google People Also Ask</td><td>看用户还在问什么</td></tr>
-    <tr><td>关键词工具</td><td>Ahrefs / Ubersuggest</td><td>按难度筛选</td></tr>
-    <tr><td><a href="/posts/competitor-analysis.html">竞品分析</a></td><td>Semrush</td><td>看对手排了哪些长尾词</td></tr>
+    <tr><th>维度</th><th>短尾词</th><th>长尾词</th></tr>
+    <tr><td>搜索量</td><td>高</td><td>低</td></tr>
+    <tr><td>竞争度</td><td>高</td><td>低</td></tr>
+    <tr><td>意图</td><td>模糊</td><td>明确</td></tr>
+    <tr><td>转化率</td><td>低</td><td>高</td></tr>
+    <tr><td>适合</td><td>大站、有外链资源</td><td>新站、小站</td></tr>
   </table>
-  <h2>怎么用长尾词写文章</h2>
+  <p>新站最现实的路径是「先做长尾词」：竞争小，容易排上去，有了排名和流量再逐步攻短尾词。</p>
+  <h2>怎么找长尾词</h2>
   <ol>
-    <li>一个长尾词写一篇文章</li>
-    <li>标题直接包含长尾词</li>
-    <li>正文回答用户的具体问题</li>
-    <li><a href="/posts/internal-linking.html">内链</a>到相关的长文章</li>
+    <li>在 Google 搜索框输入核心词，看「相关搜索」和「人们还问」</li>
+    <li>用 Google Search Console 看已有展示的长尾查询</li>
+    <li>用 AnswerThePublic、AlsoAsked 找问题型长尾</li>
+    <li>用 Ahrefs、SEMrush 的「关键词难度」筛选低竞争词</li>
+    <li>看竞品的文章标题和目录，找他们没覆盖的细分问题</li>
   </ol>
+  <p>GSC 是最好的长尾词来源：你已经有了展示，说明 Google 认可你的相关性，只需要把内容写得更完整。</p>
+  <h2>长尾词怎么用</h2>
+  <ul>
+    <li>一个长尾词做一篇独立文章，或做成一个大文章里的小节</li>
+    <li>标题直接用长尾词或它的变体</li>
+    <li>正文开头 100 字内出现关键词</li>
+    <li>H2/H3 用问句型长尾词</li>
+    <li>文章之间用内链串联</li>
+  </ul>
+  <p>「一个长尾词做一篇独立文章」适合竞争低、意图明确的词；如果长尾词之间很接近，可以合在一篇里做小节。</p>
+  <h2>内容怎么写才能排上去</h2>
+  <p>长尾词的竞争低，但也不是随便写就能排。核心是「比现有结果更完整」：</p>
+  <ul>
+    <li>覆盖该词的所有相关子问题</li>
+    <li>给出具体数字、步骤、工具名</li>
+    <li>加对比表或清单，方便摘录</li>
+    <li>用 FAQ 小节回答「人们还问」里的问题</li>
+    <li>内链到相关文章</li>
+  </ul>
+  <p>Google 排名靠前的页面往往不是最长的，而是「最直接回答问题的」。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只追大词，排不上去</li>
-    <li>长尾词太偏，没有搜索量</li>
-    <li>一篇文章堆多个长尾词，主题不聚焦</li>
+    <li>只追高搜索量的短尾词，竞争不过大站</li>
+    <li>长尾词堆砌，文章读起来不自然</li>
+    <li>一个长尾词写一篇很薄的文章，内容重复</li>
+    <li>不覆盖相关子问题，用户还要再搜一次</li>
+    <li>做完不内链，权重分散</li>
   </ul>
+  <h2>怎么衡量效果</h2>
+  <p>在 GSC 里按「查询」维度看长尾词的展示和点击。长尾词的特点是「单个词展示少，但词的数量多」——看「总展示」和「有展示的词数」比看单个词更有意义。</p>
+  <p>如果长尾词带来的总点击持续增长，说明策略有效。</p>
+  <h2>长尾策略的节奏</h2>
+  <p>新站前 3 个月集中做长尾词，每月 8-12 篇；有了基础排名后，把表现好的长尾词合并成「支柱文章」，再攻中等竞争的词。</p>
+  <p>这个节奏的核心是「先易后难」：用长尾词积累权重和收录，再逐步往上打。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -355,7 +390,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=长尾关键词：小站获取流量的突破口&url=https://kuajingtools.top/posts/long-tail-keyword.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/logistics-cost.html"><span class="pn-label">← 上一篇</span><span class="pn-title">物流成本核算：每单到底花多少</span></a><a class="pn-item pn-next" href="/posts/ltv-cac-ratio.html"><span class="pn-label">下一篇 →</span><span class="pn-title">LTV 与 CAC：判断增长是否健康</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

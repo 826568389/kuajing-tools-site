@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,49 +310,82 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">营销</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/email-list-building.jpg" alt="邮件列表：怎么从 0 积累订阅者" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>邮件列表怎么建</h2>
-  <p>邮件列表（Email List）是「你拥有的用户」。社媒账号是平台的，邮件列表是你自己的——不受算法影响。</p>
-  <p>行业数据：<a href="/posts/email-marketing-tools.html">邮件营销</a>的 ROI 约 $36:1（每花 $1 赚 $36）。</p>
-  <h2>获取订阅者的 5 个方法</h2>
-  <table>
-    <tr><th>方法</th><th>做法</th><th><a href="/posts/cro-checklist.html">转化</a>率</th></tr>
-    <tr><td>首单折扣</td><td>「订阅得 10% off」</td><td>5%-10%</td></tr>
-    <tr><td>弹窗</td><td>退出意图弹窗</td><td>2%-5%</td></tr>
-    <tr><td>内容引流</td><td>博客文末订阅</td><td>1%-3%</td></tr>
-    <tr><td>免费工具/模板</td><td>「下载模板」</td><td>10%-20%</td></tr>
-    <tr><td>抽奖</td><td>「参与抽奖」</td><td>高但质量低</td></tr>
-  </table>
-  <h2>设置步骤</h2>
+  <h2>邮件列表为什么重要</h2>
+  <p>邮件列表是你「真正拥有」的用户资产。社交媒体账号可能被封，平台流量可能涨价，但邮件列表里的地址永远是你的。</p>
+  <p>对跨境卖家来说，邮件是复购和唤醒老客最便宜的工具——一封邮件的成本几乎为零，打开率却能达到 20%-40%。</p>
+  <h2>从 0 开始的三步</h2>
   <ol>
-    <li>在 <a href="/posts/shopify-seo.html">Shopify</a> 装邮件工具（Klaviyo/Omnisend）</li>
-    <li>建「订阅表单」：首单 10% 折扣</li>
-    <li>设置「欢迎流」：3-5 封邮件</li>
-    <li>在网站放弹窗（退出意图）</li>
-    <li>每月看「订阅数」和「打开率」</li>
+    <li>放一个「订阅入口」：首页弹窗、页脚、文章末尾、结账页</li>
+    <li>给一个「订阅理由」：首单折扣、免费指南、独家内容</li>
+    <li>用「欢迎邮件」建立信任：3-5 封，介绍品牌 + 推荐产品 + 给折扣</li>
   </ol>
+  <p>三步里最关键的是「订阅理由」。只写「订阅我们的邮件」没人会点，写「订阅领 10% 首单折扣」转化率高得多。</p>
+  <h2>订阅入口放哪里</h2>
+  <table>
+    <tr><th>位置</th><th>转化率参考</th><th>说明</th></tr>
+    <tr><td>首页弹窗（延迟 5 秒）</td><td>2%-5%</td><td>最常见，但别太频繁</td></tr>
+    <tr><td>文章末尾</td><td>1%-3%</td><td>内容型站点效果好</td></tr>
+    <tr><td>结账页勾选</td><td>30%-50%</td><td>已有购买意图，转化最高</td></tr>
+    <tr><td>页脚</td><td>0.5%-1%</td><td>长期入口</td></tr>
+    <tr><td>退出意图弹窗</td><td>2%-4%</td><td>鼠标移出页面时触发</td></tr>
+  </table>
+  <p>「结账页勾选」的转化率最高，因为用户已经准备下单。但要注意：营销同意不能默认勾选（GDPR 要求）。</p>
+  <h2>订阅理由怎么设计</h2>
+  <ul>
+    <li>首单折扣（10%-15%）</li>
+    <li>免费指南/模板（如「跨境选品清单」）</li>
+    <li>独家内容（新品预告、限时优惠）</li>
+    <li>会员权益（积分、生日礼）</li>
+  </ul>
+  <p>折扣是最直接的，但会吸引「只等折扣」的用户。免费内容吸引的是「对主题感兴趣」的用户，长期价值更高。</p>
+  <h2>欢迎邮件怎么写</h2>
+  <p>欢迎邮件是打开率最高的一封（40%-60%），值得花心思。建议 3-5 封：</p>
+  <ol>
+    <li>第 1 封（立即）：欢迎 + 品牌故事 + 折扣码</li>
+    <li>第 2 封（第 2 天）：最畅销的 3 个产品 + 买家评价</li>
+    <li>第 3 封（第 4 天）：使用指南 / 常见问题</li>
+    <li>第 4 封（第 7 天）：折扣码到期提醒</li>
+  </ol>
+  <p>每封只做一件事。第 1 封「欢迎」，第 2 封「推荐」，第 3 封「教你怎么用」，第 4 封「提醒」。</p>
+  <h2>工具怎么选</h2>
+  <table>
+    <tr><th>工具</th><th>价格</th><th>适合</th></tr>
+    <tr><td>Shopify Email</td><td>免费（每月 1 万封）</td><td>Shopify 新手</td></tr>
+    <tr><td>Klaviyo</td><td>$20/月起</td><td>功能最强，适合成长期</td></tr>
+    <tr><td>Omnisend</td><td>$16/月起</td><td>性价比高</td></tr>
+    <tr><td>Mailchimp</td><td>$13/月起</td><td>通用型</td></tr>
+  </table>
+  <p>新手先用 Shopify Email 跑通流程，有稳定订单后再换 Klaviyo（分群和自动化更强）。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>没有「钩子」——没人订阅</li>
-    <li>弹窗太早——用户还没看就走</li>
-    <li>不设欢迎流——订阅后没互动</li>
-    <li>买列表——退订率高</li>
+    <li>没有订阅入口，或入口藏得太深</li>
+    <li>订阅理由不明确，只写「订阅我们」</li>
+    <li>欢迎邮件只发 1 封</li>
+    <li>群发促销邮件太频繁，用户退订</li>
+    <li>营销同意默认勾选（GDPR 违规）</li>
+    <li>不清理无效邮箱，影响送达率</li>
   </ul>
+  <h2>怎么衡量效果</h2>
+  <p>看四个指标：订阅转化率、打开率（目标 30%+）、点击率（目标 3%+）、每封邮件收入（Revenue per Email）。</p>
+  <p>如果打开率低，改标题；点击率低，改内容；收入低，改优惠或选品。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

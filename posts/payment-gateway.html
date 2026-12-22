@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,74 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">跨境</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/payment-gateway.jpg" alt="收款通道选型：Stripe、PayPal、PingPong 怎么选" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>支付网关怎么选</h2>
-  <p>支付网关（Payment Gateway）是「处理信用卡支付的工具」。<a href="/posts/independent-site-traffic.html">独立站</a>常用的：Stripe、PayPal、Square、2Checkout。</p>
-  <p>选网关看：费率、支持的支付方式、<a href="/posts/risk-management.html">风控</a>、结算周期。</p>
+  <h2>支付网关是什么</h2>
+  <p>支付网关（Payment Gateway）是处理信用卡、PayPal 等在线支付的服务。独立站常用的有 Stripe、PayPal、Square、2Checkout、Airwallex。</p>
+  <p>选网关看五个维度：费率、支持的支付方式、风控能力、结算周期、是否支持你的国家/品类。</p>
   <h2>主流网关对比</h2>
   <table>
-    <tr><th>网关</th><th>费率</th><th>特点</th></tr>
-    <tr><td>Stripe</td><td>2.9% + $0.30</td><td>开发友好、风控强</td></tr>
-    <tr><td>PayPal</td><td>2.9%-3.49% + $0.49</td><td>买家信任度高</td></tr>
-    <tr><td>Square</td><td>2.9% + $0.30</td><td>线下 + 线上</td></tr>
-    <tr><td>2Checkout</td><td>5.5% + $0.50</td><td>支持高风险品类</td></tr>
+    <tr><th>网关</th><th>费率</th><th>结算周期</th><th>特点</th></tr>
+    <tr><td>Stripe</td><td>2.9% + $0.30</td><td>2-7 天</td><td>开发友好、风控强、支持订阅</td></tr>
+    <tr><td>PayPal</td><td>2.9%-3.49% + $0.49</td><td>1-3 天</td><td>买家信任度高、争议处理偏买家</td></tr>
+    <tr><td>Square</td><td>2.9% + $0.30</td><td>1-2 天</td><td>线下 + 线上打通</td></tr>
+    <tr><td>2Checkout</td><td>5.5% + $0.50</td><td>周结</td><td>支持高风险品类</td></tr>
+    <tr><td>Airwallex</td><td>约 2.5% + $0.20</td><td>1-3 天</td><td>多币种、适合跨境</td></tr>
   </table>
+  <p>费率只是成本的一部分，还要看「拒付处理费」「货币转换费」「退款手续费」。</p>
+  <h2>怎么选</h2>
+  <ul>
+    <li>独立站首选 Stripe（体验好、风控强）</li>
+    <li>同时接 PayPal（很多买家只认 PayPal）</li>
+    <li>多币种收款用 Airwallex 或 PingPong</li>
+    <li>高风险品类（成人、电子烟）用 2Checkout 或专门的收单行</li>
+    <li>订阅制用 Stripe Billing</li>
+  </ul>
+  <p>最常见的组合是「Stripe + PayPal」：覆盖信用卡和 PayPal 两种支付习惯。</p>
   <h2>配置步骤</h2>
   <ol>
-    <li>在 <a href="/posts/shopify-seo.html">Shopify</a> 后台「设置 → 付款」</li>
+    <li>在 Shopify 后台「设置 → 付款」</li>
     <li>选「添加支付方式」→ Stripe / PayPal</li>
-    <li>填 API 密钥</li>
-    <li>开启「3D Secure」</li>
-    <li>测试一笔订单</li>
+    <li>填 API 密钥（Stripe 用 publishable key 和 secret key）</li>
+    <li>开启「3D Secure」（减少欺诈拒付）</li>
+    <li>测试一笔订单（用测试卡号）</li>
+    <li>确认结算账户已绑定</li>
   </ol>
+  <p>第 4 步「开启 3D Secure」很重要：它把欺诈责任转移给发卡行，能显著降低拒付率。</p>
+  <h2>费率怎么算才准确</h2>
+  <p>以 Stripe 为例：一笔 $100 的订单，手续费 = 2.9% × 100 + $0.30 = $3.20。如果跨境，还要加 1% 的跨境费。</p>
+  <p>算利润时要把「支付手续费 + 退款手续费 + 拒付费」都算进去。退款时 Stripe 不退手续费，所以退款率高的品类成本更高。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只接一个网关——<a href="/posts/churn-reduction.html">流失</a>客户</li>
-    <li>不开 3D Secure——<a href="/posts/chargeback-handling.html">拒付</a>率高</li>
-    <li>不测试——支付失败</li>
-    <li>不看费率——成本高</li>
+    <li>只接一个网关，流失只用 PayPal 的客户</li>
+    <li>不开 3D Secure，欺诈拒付多</li>
+    <li>不绑定结算账户，钱收不到</li>
+    <li>用个人账户收公司货款</li>
+    <li>忽略货币转换费</li>
+    <li>不测试就上线</li>
   </ul>
+  <h2>风控和拒付</h2>
+  <p>Stripe 的 Radar 会自动拦截高风险订单；PayPal 的卖家保护只覆盖「已发货且有追踪号」的订单。</p>
+  <p>拒付率超过 1% 会被卡组织监控，超过 1.5% 可能被罚款。所以风控要前置，不要等拒付发生。</p>
+  <h2>多网关怎么管理</h2>
+  <p>用 Shopify 的「多支付方式」或 Stripe 的「智能路由」可以让不同用户看到不同支付方式。</p>
+  <p>多网关的好处是「分散风险」：一个网关被冻结，还有其他能收款。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

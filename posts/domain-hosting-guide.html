@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,47 +310,81 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">建站</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/domain-hosting-guide.jpg" alt="建站成本清单：域名、托管、CDN，一年到底要花多少钱" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>域名和主机怎么选</h2>
-  <p>建<a href="/posts/independent-site-traffic.html">独立站</a>第一步：买域名 + 主机。域名是「网址」，主机是「放网站的地方」。</p>
-  <p>对 <a href="/posts/shopify-seo.html">Shopify</a> 卖家，域名是必需的（自定义域名），主机由 Shopify 提供；对 WordPress/<a href="/posts/woocommerce-guide.html">WooCommerce</a>，需要自己买主机。</p>
-  <h2>域名选择</h2>
+  <h2>域名和主机是什么</h2>
+  <p>域名（Domain）是网站的「地址」，主机（Hosting）是「放网站的地方」。建独立站第一步就是买域名 + 主机。</p>
+  <p>用 Shopify 的话，域名要自己买（自定义域名），主机由 Shopify 提供；用 WordPress/WooCommerce，主机要自己买。</p>
+  <h2>域名怎么选</h2>
   <table>
     <tr><th>项目</th><th>建议</th><th>价格</th></tr>
     <tr><td>后缀</td><td>.com 优先</td><td>$10-15/年</td></tr>
-    <tr><td>长度</td><td>短、好记</td><td>—</td></tr>
-    <tr><td>关键词</td><td>可含关键词</td><td>—</td></tr>
-    <tr><td>注册商</td><td>Namecheap / Cloudflare</td><td>便宜</td></tr>
+    <tr><td>长度</td><td>短、好记、能拼读</td><td>—</td></tr>
+    <tr><td>关键词</td><td>可含关键词，但不强求</td><td>—</td></tr>
+    <tr><td>注册商</td><td>Namecheap / Cloudflare / GoDaddy</td><td>便宜</td></tr>
+    <tr><td>隐私保护</td><td>开启 WHOIS 隐私</td><td>免费或 $2/年</td></tr>
   </table>
-  <h2>主机选择</h2>
-  <ol>
+  <p>.com 的信任度最高。.xyz、.top 这类便宜后缀在邮件送达和用户信任上会吃亏。</p>
+  <h2>主机怎么选</h2>
+  <ul>
     <li>Shopify：不需要主机（自带）</li>
-    <li>WordPress：SiteGround（$10/月）、Cloudways（$14/月）</li>
-    <li>静态站：GitHub Pages（免费）、Vercel（免费）</li>
-    <li>看「加载速度」和「<a href="/posts/customer-support-ai.html">客服</a>」</li>
+    <li>WordPress：SiteGround（$10/月）、Cloudways（$14/月）、Hostinger（$3/月）</li>
+    <li>静态站：GitHub Pages（免费）、Vercel（免费）、Cloudflare Pages（免费）</li>
+    <li>看三件事：加载速度、客服响应、是否支持一键备份</li>
+  </ul>
+  <p>小站不要买贵的主机。月流量 1 万以下，$10/月的主机足够。</p>
+  <h2>一年成本清单</h2>
+  <table>
+    <tr><th>项目</th><th>费用（年）</th><th>说明</th></tr>
+    <tr><td>域名</td><td>$10-15</td><td>首年便宜，续费贵</td></tr>
+    <tr><td>主机</td><td>$0-600</td><td>静态站免费，WordPress 付费</td></tr>
+    <tr><td>SSL 证书</td><td>$0</td><td>Let's Encrypt 免费</td></tr>
+    <tr><td>CDN</td><td>$0-100</td><td>Cloudflare 免费版够用</td></tr>
+    <tr><td>主题/模板</td><td>$0-100</td><td>免费主题够用</td></tr>
+    <tr><td>插件/App</td><td>$0-500</td><td>按需</td></tr>
+  </table>
+  <p>最低配置（静态站 + 免费 CDN）一年不到 $20；WordPress 电商站一年 $200-800。</p>
+  <h2>配置步骤</h2>
+  <ol>
+    <li>在注册商买域名</li>
+    <li>买主机（或选 Shopify）</li>
+    <li>把域名 DNS 指向主机（改 A 记录或 NS）</li>
+    <li>在主机后台装 SSL 证书（Let's Encrypt 免费）</li>
+    <li>装 WordPress 或建站工具</li>
+    <li>测试网站能打开、HTTPS 正常</li>
   </ol>
+  <p>第 3 步「改 DNS」通常要等 24-48 小时生效。生效前网站打不开是正常的。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>买贵的主机——小站用不上</li>
-    <li>域名用 .xyz——信任度低</li>
-    <li>不买<a href="/posts/data-privacy-gdpr.html">隐私</a>保护——信息泄露</li>
-    <li>不续费——域名被抢注</li>
+    <li>买贵的主机，小站用不上</li>
+    <li>域名用 .xyz/.top，信任度低</li>
+    <li>没开 WHOIS 隐私，邮箱被骚扰</li>
+    <li>域名和主机不在同一家，DNS 配置麻烦</li>
+    <li>没装 SSL，浏览器显示「不安全」</li>
+    <li>域名到期忘了续费，被抢注</li>
   </ul>
+  <h2>域名续费陷阱</h2>
+  <p>很多注册商「首年 $1」但续费 $20-30。买之前看清楚续费价格，或者一次买 2-3 年。</p>
+  <p>开启自动续费，避免忘记续费导致域名过期。</p>
+  <h2>怎么选 CDN</h2>
+  <p>Cloudflare 免费版就够用：加速、防攻击、免费 SSL。配置只需把 DNS 托管到 Cloudflare。</p>
+  <p>如果主要用户在欧美，Cloudflare 的节点覆盖好；如果用户在东南亚，可以考虑 Bunny CDN 或 AWS CloudFront。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,47 +310,77 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/cash-flow.jpg" alt="现金流管理：跨境卖家怎么不差钱" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>现金流为什么比利润重要</h2>
-  <p>现金流（Cash Flow）是「账上有没有钱」。很多店「账面赚钱」但「现金流断了」——因为钱都在<a href="/posts/inventory-management.html">库存</a>里、在应收账款里。</p>
-  <p>跨境卖家尤其容易断：备货要提前 2-3 个月付钱，平台回款要等 14-30 天，广告费每周扣。</p>
+  <h2>现金流为什么比利润重要</h2>
+  <p>现金流（Cash Flow）是「账上有没有钱」。很多店「账面赚钱」但「现金流断了」——因为钱都压在库存里、在等平台回款。利润是会计概念，现金流才是你能不能发工资、能不能进货的现实。</p>
+  <p>跨境卖家尤其容易断：备货要提前 2-3 个月付钱，平台回款要等 14-30 天，广告费每周扣，物流费月结。三笔钱进出时间错开，账上就容易空。</p>
   <h2>现金流的三个坑</h2>
   <table>
     <tr><th>坑</th><th>表现</th><th>对策</th></tr>
-    <tr><td>压货太多</td><td>库存占 60% 资金</td><td>按销定采、小批量</td></tr>
-    <tr><td>回款慢</td><td>平台 30 天回款</td><td>用提前<a href="/posts/payment-gateway.html">收款</a>工具</td></tr>
+    <tr><td>压货太多</td><td>库存占 60% 资金</td><td>按销定采、小批量多批次</td></tr>
+    <tr><td>回款慢</td><td>平台 30 天回款</td><td>用提前收款工具、缩短账期</td></tr>
     <tr><td>旺季备货</td><td>一次性付 3 个月货款</td><td>分批备货、预留现金</td></tr>
   </table>
-  <h2>怎么管现金流</h2>
+  <p>三个坑里，「压货」最常见。很多卖家看到爆款就一次备 3 个月货，结果销量不及预期，钱全变成库存，连广告费都拿不出来。</p>
+  <h2>现金转换周期怎么算</h2>
+  <p>现金转换周期（Cash Conversion Cycle）= 库存天数 + 回款天数 - 付款天数。它衡量「钱从付出去到收回来要多久」。</p>
+  <table>
+    <tr><th>项目</th><th>示例</th><th>说明</th></tr>
+    <tr><td>库存天数</td><td>60 天</td><td>从进货到卖完</td></tr>
+    <tr><td>回款天数</td><td>20 天</td><td>平台结算周期</td></tr>
+    <tr><td>付款天数</td><td>30 天</td><td>供应商账期</td></tr>
+    <tr><td>现金转换周期</td><td>50 天</td><td>60 + 20 - 30</td></tr>
+  </table>
+  <p>周期越长，需要的周转资金越多。50 天的周期，意味着你垫出去的钱要 50 天才能回来。缩短周期的方法：加快周转、争取更长账期、用提前收款。</p>
+  <h2>怎么做 13 周现金流预测</h2>
   <ol>
-    <li>做 13 周现金流预测：每周的收入、支出、余额</li>
-    <li>算「现金转换周期」：库存天数 + 回款天数 - 付款天数</li>
-    <li>留 3 个月运营现金作为安全垫</li>
-    <li>大额支出前先看「预测表」</li>
-    <li>每月复盘：钱花在哪、回款快不快</li>
+    <li>列出未来 13 周每周的「预计收入」：已确认订单 + 预估新订单</li>
+    <li>列出每周的「预计支出」：采购、物流、广告、工资、订阅</li>
+    <li>算出每周的「净流入」和「期末余额」</li>
+    <li>标出余额低于安全线的周次</li>
+    <li>提前安排融资或推迟支出</li>
   </ol>
+  <p>13 周（一个季度）足够覆盖备货和回款周期。用 Google Sheets 做一张表，每周更新一次实际数，对比预测数。</p>
+  <h2>安全垫留多少</h2>
+  <p>建议留「3 个月运营现金」作为安全垫：3 个月的固定支出（工资、房租、订阅）+ 3 个月的采购预算。</p>
+  <p>安全垫不是「闲钱」，是「过冬的钱」。旺季前、平台政策变化前、广告账户被限前，它都能救你一命。</p>
+  <h2>怎么改善现金流</h2>
+  <ul>
+    <li>缩短回款周期：用 Stripe 即时到账、PayPal 快速提现</li>
+    <li>延长付款周期：和供应商谈 30-60 天账期</li>
+    <li>降低库存：按销定采，小批量多批次</li>
+    <li>减少固定支出：砍掉不用的 App 订阅</li>
+    <li>用提前收款工具：如 Payoneer、空中云汇的提前放款</li>
+  </ul>
+  <p>「按销定采」是最有效的。用过去 30 天的日均销量 × 补货周期 × 1.2 倍安全系数，算出合理库存。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>只看利润不看现金——账上没钱才发现</li>
-    <li>备货太多——库存变现金</li>
-    <li>不回款——平台拖账</li>
-    <li>不做预测——突然要付钱才发现不够</li>
+    <li>只看利润不看现金，账上没钱才发现</li>
+    <li>备货太多，库存变现金</li>
+    <li>不回款，平台拖账也不催</li>
+    <li>不做预测，突然要付钱才发现不够</li>
+    <li>把安全垫的钱拿去投广告</li>
   </ul>
+  <h2>什么时候该融资</h2>
+  <p>三个信号：现金流预测显示 8 周内会断、有明确的增长机会但缺周转资金、旺季备货缺口大。</p>
+  <p>融资前先算清「这笔钱能带来多少回报」。如果回报率低于资金成本，不如不融。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>

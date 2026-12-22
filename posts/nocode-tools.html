@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,72 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">AI</span>
       <span>2026-12-20</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/nocode-tools.jpg" alt="无代码工具：不会编程也能做产品" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>无代码工具能做什么</h2>
-  <p>无代码（No-code）工具让「不会写代码的人」也能搭网站、做<a href="/posts/automation-workflow.html">自动化</a>、建应用。对跨境卖家，最实用的是：<a href="/posts/static-site-guide.html">建站</a>、自动化、<a href="/posts/dashboard.html">数据看板</a>。</p>
-  <p>2026 年主流：Webflow、Bubble、Airtable、<a href="/posts/automation-make.html">Make</a>、<a href="/posts/automation-zapier.html">Zapier</a>。</p>
-  <h2>工具分类</h2>
+  <h2>无代码工具能做什么</h2>
+  <p>无代码（No-code）工具让你不用写代码就能搭网站、做自动化、建数据库、做表单。对跨境卖家和小团队来说，它能省下开发成本和时间。</p>
+  <p>它不是「替代程序员」，而是「把简单的事自己做掉」——比如做个落地页、接个表单、跑个自动化。</p>
+  <h2>常用工具分类</h2>
   <table>
     <tr><th>类型</th><th>工具</th><th>用途</th></tr>
-    <tr><td>建站</td><td>Webflow、Framer</td><td><a href="/posts/landing-page-design.html">落地页</a></td></tr>
-    <tr><td>自动化</td><td>Zapier、Make</td><td>流程自动化</td></tr>
-    <tr><td>数据库</td><td>Airtable、<a href="/posts/notion-alternatives.html">Notion</a></td><td>管理数据</td></tr>
-    <tr><td>应用</td><td>Bubble、Glide</td><td>小工具</td></tr>
+    <tr><td>建站</td><td>Webflow、Framer、Carrd</td><td>落地页、品牌站</td></tr>
+    <tr><td>自动化</td><td>Zapier、Make、n8n</td><td>连接不同工具，自动跑流程</td></tr>
+    <tr><td>数据库</td><td>Airtable、Notion</td><td>管理客户、库存、内容</td></tr>
+    <tr><td>表单</td><td>Typeform、Tally</td><td>收集信息、问卷</td></tr>
+    <tr><td>电商</td><td>Shopify、Squarespace</td><td>开店</td></tr>
   </table>
-  <h2>上手建议</h2>
+  <p>最实用的是「自动化」类：Zapier / Make 能把 Shopify、Gmail、Sheets、Slack 连起来，省掉大量手动复制粘贴。</p>
+  <h2>自动化怎么用</h2>
+  <p>自动化的基本结构是「触发器 → 动作」。比如「新订单进来（触发器）→ 在 Sheets 里加一行（动作）」。</p>
   <ol>
-    <li>先找一个「重复」的任务（如每天导订单）</li>
-    <li>用 Zapier/Make 搭流程</li>
-    <li>用 Notion/Airtable 建数据库</li>
-    <li>用 Webflow 做落地页</li>
-    <li>先做小项目，再扩大</li>
+    <li>列出你每天重复做的手动操作</li>
+    <li>找一个最耗时的，拆成「触发条件 + 动作」</li>
+    <li>在 Zapier / Make 里搭起来</li>
+    <li>跑一周，看有没有出错</li>
+    <li>稳定后再搭下一个</li>
   </ol>
+  <p>常见自动化：新订单同步到表格、库存低于阈值发提醒、新客户加到邮件列表、表单提交后发 Slack 通知。</p>
+  <h2>建站工具怎么选</h2>
+  <ul>
+    <li>Webflow：设计自由度高，适合品牌站</li>
+    <li>Framer：适合设计师，动效强</li>
+    <li>Carrd：单页落地页，便宜简单</li>
+    <li>Shopify：电商首选</li>
+  </ul>
+  <p>做落地页用 Carrd 或 Framer，做品牌站用 Webflow，做电商用 Shopify。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>工具太多——学不完</li>
-    <li>不做小项目——光学不练</li>
-    <li>不看成本——<a href="/posts/subscription-model.html">订阅</a>费累积</li>
-    <li>不用无代码——什么都找开发</li>
+    <li>工具装太多，互相不连通</li>
+    <li>自动化没做错误处理，出错没人知道</li>
+    <li>用无代码做复杂功能，后期维护难</li>
+    <li>不备份数据，工具停服就丢</li>
+    <li>忽略 SEO，建站工具默认设置不友好</li>
   </ul>
+  <h2>成本大概多少</h2>
+  <p>Zapier 免费版每月 100 次任务，付费 $20/月起；Make 免费版每月 1000 次操作，付费 $9/月起；Webflow $14/月起；Airtable 免费版够小团队用。</p>
+  <p>小团队每月 50-100 美元能搭一套完整的无代码工具链。</p>
+  <h2>什么时候该写代码</h2>
+  <p>三种情况：需要高性能（大量数据处理）、需要深度定制（无代码工具做不到）、长期维护成本高（工具费比开发费还贵）。</p>
+  <p>除此之外，大部分「内部工具」用无代码就够了。</p>
+  <h2>怎么开始</h2>
+  <p>从一个具体痛点开始：比如「每天手动把订单复制到表格」很烦，就用 Zapier 自动化它。跑通一个，再扩展。</p>
+  <p>不要一上来就搭「全自动系统」——先解决一个小问题，验证有效再扩展。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -352,7 +383,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=无代码工具：不会编程也能做产品&url=https://kuajingtools.top/posts/nocode-tools.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/newsletter-monetization.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Newsletter 变现：从 0 订阅到付费订阅的路径</span></a><a class="pn-item pn-next" href="/posts/north-star-metric.html"><span class="pn-label">下一篇 →</span><span class="pn-title">北极星指标：团队该盯哪个数字</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-customer-service-chatbot.html">AI 客服机器人：独立站怎么落地</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

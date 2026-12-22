@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,48 +310,72 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">广告</span>
       <span>2026-12-21</span>
-      <span>约 4 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/facebook-ads-lookalike-audience.jpg" alt="Facebook 类似受众：如何找到更多潜在客户" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<h2>Lookalike Audience 是什么</h2>
-  <p>Lookalike Audience（相似<a href="/posts/facebook-ads-audience.html">受众</a>）是 Meta 的「找和你现有客户相似的人」。你给一个「种子受众」（如购买过的客户），Meta 会找 1%-10% 相似度的人群。</p>
-  <p>它是 Meta 广告「扩量」的核心工具——比兴趣定向更准。</p>
+  <h2>类似受众是什么</h2>
+  <p>类似受众（Lookalike Audience）是 Meta 广告的一个功能：你提供一个「种子受众」（如已购买客户、网站访客、邮件订阅者），Meta 会找出一群「特征相似」的新用户。</p>
+  <p>它是冷启动阶段最有效的扩量方式——不用猜用户画像，让算法帮你找。</p>
   <h2>种子受众怎么选</h2>
   <table>
-    <tr><th>种子</th><th>大小</th><th>效果</th></tr>
-    <tr><td>购买客户</td><td>> 1,000</td><td>最好</td></tr>
-    <tr><td>加购未购买</td><td>> 1,000</td><td>较好</td></tr>
-    <tr><td>邮件<a href="/posts/subscription-model.html">订阅</a>者</td><td>> 1,000</td><td>一般</td></tr>
-    <tr><td>网站访客</td><td>> 5,000</td><td>一般</td></tr>
+    <tr><th>种子</th><th>规模要求</th><th>效果</th></tr>
+    <tr><td>已购买客户</td><td>至少 100 人（建议 1000+）</td><td>最好，转化最高</td></tr>
+    <tr><td>加购未付款</td><td>1000+</td><td>很好，意图明确</td></tr>
+    <tr><td>网站访客（30 天）</td><td>1000+</td><td>中等</td></tr>
+    <tr><td>邮件订阅者</td><td>1000+</td><td>中等</td></tr>
+    <tr><td>视频观看 75%</td><td>1000+</td><td>中等</td></tr>
   </table>
-  <h2>设置步骤</h2>
+  <p>种子受众质量比数量重要。1000 个真实购买客户，比 10 万个泛访客效果好得多。</p>
+  <h2>相似度怎么设</h2>
+  <p>Meta 让你选「相似度百分比」：1% 是最相似（受众最小），10% 是最宽泛（受众最大）。</p>
+  <ul>
+    <li>1%-2%：最相似，适合精准扩量</li>
+    <li>3%-5%：平衡，适合大多数场景</li>
+    <li>6%-10%：宽泛，适合大预算放量</li>
+  </ul>
+  <p>新手建议从 1%-2% 开始，跑通了再逐步放宽。</p>
+  <h2>怎么创建</h2>
   <ol>
-    <li>在 Meta 后台「受众 → 创建受众 → 相似受众」</li>
-    <li>选种子：购买客户（过去 180 天）</li>
-    <li>选地区：目标市场</li>
-    <li>选相似度：1%（最相似）先测试，再扩到 3%-5%</li>
-    <li>建广告组，用相似受众投放</li>
+    <li>进入 Meta 广告管理工具 → 受众（Audiences）</li>
+    <li>点「创建受众」→「类似受众」</li>
+    <li>选择种子受众（客户列表、网站访客、Pixel 事件）</li>
+    <li>选择目标国家/地区</li>
+    <li>选择相似度（1%-10%）</li>
+    <li>保存后等待系统生成（通常几小时到 1 天）</li>
   </ol>
+  <p>种子受众要先在「受众」里建好（如「过去 180 天购买客户」），才能用来创建类似受众。</p>
   <h2>常见错误</h2>
   <ul>
-    <li>种子太小——< 100 人，效果差</li>
-    <li>相似度选 10%——太宽泛</li>
-    <li>种子质量差——用「所有访客」当种子</li>
-    <li>不测试——不知道哪个种子好</li>
+    <li>种子受众太小（<100 人），系统无法生成</li>
+    <li>种子受众太泛（如「所有网站访客」），效果差</li>
+    <li>一开始就用 10% 宽泛受众，转化低</li>
+    <li>种子受众长期不更新，效果衰减</li>
+    <li>多个类似受众重叠，互相抢流量</li>
   </ul>
+  <h2>怎么优化</h2>
+  <p>三个方向：换种子（用购买客户代替访客）、调相似度（1% 跑不通就试 2%-3%）、排除已购买用户（避免广告费浪费在老客身上）。</p>
+  <p>「排除已购买」很重要：类似受众里可能包含已购买的人，把他们排除掉，广告只投新用户。</p>
+  <h2>和自定义受众的区别</h2>
+  <p>自定义受众（Custom Audience）是「你已有的用户」（客户名单、访客、互动用户）；类似受众是「和已有用户相似的新用户」。</p>
+  <p>两者配合用：自定义受众做再营销，类似受众做拉新。</p>
+  <h2>什么时候用</h2>
+  <p>冷启动阶段用类似受众拉新；有了一定客户基础后，用类似受众扩量；大促前用「高价值客户」做种子，找相似的高消费人群。</p>
+  <p>如果种子受众只有几百人，先积累到 1000 人以上再用，效果会好很多。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
@@ -352,7 +383,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Facebook 类似受众：如何找到更多潜在客户&url=https://kuajingtools.top/posts/facebook-ads-lookalike-audience.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/facebook-ads-guide.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Facebook 广告投放：从 0 到跑通第一条转化</span></a><a class="pn-item pn-next" href="/posts/facebook-ads-retargeting-funnel.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Facebook 再营销：分层触达提升转化</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-budget-allocation.html">广告预算分配：新账户怎么花钱</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-landing-page.html">广告落地页：和广告一致才有效</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-roas.html">ROAS 计算：投广告到底赚不赚钱</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">广告</span><a href="/posts/ad-creative-testing-framework.html">广告素材测试框架：怎么测才不浪费预算</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-budget-allocation.html">广告预算分配：新账户怎么花钱</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-landing-page.html">广告落地页：和广告一致才有效</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

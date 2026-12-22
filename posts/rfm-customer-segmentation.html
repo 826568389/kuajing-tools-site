@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,53 +310,89 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">数据</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/rfm-customer-segmentation.svg" alt="RFM 客户分层：把精力花在最有价值的客户身上" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>不是所有客户都一样值钱。RFM 模型用三个维度给客户打分：最近一次购买（Recency）、购买频次（Frequency）、消费金额（Monetary）。分层之后，运营动作就能有的放矢。</p>
-  <h2>一、三个维度</h2>
+  <h2>RFM 是什么</h2>
+  <p>RFM 模型用三个维度给客户打分：最近一次购买（Recency）、购买频次（Frequency）、消费金额（Monetary）。分层之后，运营动作就能有的放矢——不是给所有人发一样的邮件。</p>
+  <p>RFM 不需要复杂工具，用表格就能算。它的价值不在「分层」，而在「分层之后做什么」。</p>
+  <h2>三个维度怎么算</h2>
   <table>
-    <tr><th>维度</th><th>含义</th><th>高分意味着</th></tr>
-    <tr><td>R</td><td>最近一次购买时间</td><td>越近越好</td></tr>
-    <tr><td>F</td><td>购买频次</td><td>越频繁越好</td></tr>
-    <tr><td>M</td><td>消费金额</td><td>越高越好</td></tr>
+    <tr><th>维度</th><th>含义</th><th>高分意味着</th><th>计算方式</th></tr>
+    <tr><td>R（Recency）</td><td>最近一次购买距今天数</td><td>越近越好</td><td>今天 - 最后下单日</td></tr>
+    <tr><td>F（Frequency）</td><td>购买次数</td><td>越频繁越好</td><td>订单数</td></tr>
+    <tr><td>M（Monetary）</td><td>消费总金额</td><td>越高越好</td><td>累计消费额</td></tr>
   </table>
-  <h2>二、常见分层</h2>
-  <ul>
-    <li>高价值客户：R、F、M 都高 → 重点维护</li>
-    <li>潜力客户：频次低但金额高 → 引导复购</li>
-    <li>沉睡客户：很久没买 → 唤醒</li>
-    <li>流失风险：频次下降 → 主动联系</li>
-  </ul>
-  <h2>三、应用方法</h2>
+  <p>三个维度按「分位数」打分（1-5 分），比如 R 最近 20% 的客户打 5 分，最久 20% 打 1 分。</p>
+  <h2>八类客户分层</h2>
+  <table>
+    <tr><th>分层</th><th>特征</th><th>运营动作</th></tr>
+    <tr><td>重要价值客户</td><td>R 高、F 高、M 高</td><td>专属权益、VIP 客服、新品优先</td></tr>
+    <tr><td>重要发展客户</td><td>R 高、F 低、M 高</td><td>引导复购、推荐关联品</td></tr>
+    <tr><td>重要保持客户</td><td>R 低、F 高、M 高</td><td>主动联系、专属优惠唤醒</td></tr>
+    <tr><td>重要挽留客户</td><td>R 低、F 低、M 高</td><td>高力度召回、问清流失原因</td></tr>
+    <tr><td>一般价值客户</td><td>R 高、F 高、M 低</td><td>提高客单价、捆绑销售</td></tr>
+    <tr><td>一般发展客户</td><td>R 高、F 低、M 低</td><td>引导二次购买</td></tr>
+    <tr><td>一般保持客户</td><td>R 低、F 高、M 低</td><td>低成本触达、邮件营销</td></tr>
+    <tr><td>一般挽留客户</td><td>R 低、F 低、M 低</td><td>不投入过多资源</td></tr>
+  </table>
+  <p>八类里，「重要保持」和「重要挽留」最值得投入——他们消费高但很久没来，挽回一个的价值远高于拉一个新客。</p>
+  <h2>怎么做分层</h2>
   <ol>
-    <li>导出订单数据，计算每个客户的 R、F、M</li>
-    <li>按分位数打分并分层</li>
-    <li>为每层设计不同的运营动作</li>
-    <li>每月更新一次分层</li>
+    <li>从 Shopify / Amazon 后台导出订单数据（客户 ID、订单日期、金额）</li>
+    <li>按客户汇总：最后下单日、订单数、总金额</li>
+    <li>算 R 值：今天 - 最后下单日</li>
+    <li>按分位数给 R、F、M 各打 1-5 分</li>
+    <li>把三个分数组合成 8 类（用 IF 公式或透视表）</li>
+    <li>为每类设计运营动作</li>
   </ol>
-  <h2>四、实操建议</h2>
-  <p>RFM 不需要复杂工具，用表格就能算。重点是分层之后要有对应的动作：高价值客户给专属权益，沉睡客户发唤醒优惠。分层不是目的，运营才是。</p>
+  <p>第 4 步「按分位数打分」比「按固定阈值」更合理，因为不同品类的购买频次差异很大。</p>
+  <h2>每类客户怎么运营</h2>
+  <ul>
+    <li>重要价值客户：生日礼、专属折扣、新品优先购</li>
+    <li>重要发展客户：买 A 推荐 B、满减凑单</li>
+    <li>重要保持客户：发「好久不见」邮件 + 专属优惠</li>
+    <li>重要挽留客户：电话/短信回访，问清原因</li>
+    <li>一般价值客户：捆绑销售、提高客单价</li>
+    <li>一般挽留客户：低成本邮件，不投入人工</li>
+  </ul>
+  <p>「重要保持客户」的唤醒邮件打开率通常比群发高 2-3 倍，因为他们曾经是高价值客户，对品牌有记忆。</p>
+  <h2>怎么用工具做</h2>
+  <p>小团队用 Google Sheets 或 Excel 就能做；有规模的用 Klaviyo（自带 RFM 分层）、Segments、Metrilo。</p>
+  <p>Klaviyo 的「客户终身价值」和「预测性分析」可以自动分层，不用手动算。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>只分层不做动作</li>
+    <li>用固定阈值而不是分位数</li>
+    <li>只看 M 不看 R 和 F</li>
+    <li>分层后不更新（客户会流动）</li>
+    <li>给所有层发一样的邮件</li>
+  </ul>
+  <h2>多久更新一次</h2>
+  <p>建议每月更新一次分层。客户的 R 值每天都在变，一个月前的「重要价值客户」可能已经变成「重要保持客户」。</p>
+  <p>大促前后各更新一次，用来决定促销发给谁。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=RFM 客户分层：把精力花在最有价值的客户身上&url=https://kuajingtools.top/posts/rfm-customer-segmentation.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=RFM 客户分层：把精力花在最有价值的客户身上&url=https://kuajingtools.top/posts/rfm-customer-segmentation.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/retention-strategy.html"><span class="pn-label">← 上一篇</span><span class="pn-title">留存策略：让用户回来比拉新更重要</span></a><a class="pn-item pn-next" href="/posts/risk-management.html"><span class="pn-label">下一篇 →</span><span class="pn-title">风险管理：跨境生意的 5 大风险</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-tools.html">网站分析工具：Google Analytics 4 之外，还有哪些轻量选择</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/business-plan.html">商业计划：一页纸讲清你的生意</a></div></div></section>
   
   <div class="cta">

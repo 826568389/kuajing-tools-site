@@ -122,10 +122,11 @@ img{max-width:100%;}
 .post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
 
 /* article */
-.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.article-wrap{max-width:100%;margin:0 auto;padding:36px 24px 72px;}
 .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
 .breadcrumb a{color:var(--muted);}
 .breadcrumb a:hover{color:var(--accent);}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 .article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
 .article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
   padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
@@ -220,11 +221,11 @@ img{max-width:100%;}
 
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
   background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
-.article-wrap{max-width:760px;position:relative;}
-.article-layout{display:block;}
-.article-body{max-width:760px;}
-.article-aside{position:fixed;top:96px;right:24px;width:240px;z-index:40;}
-.article-aside .toc{position:sticky;top:88px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
 .toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
 .toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
 .toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -268,14 +269,20 @@ img{max-width:100%;}
 .affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
   border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
 .aff-link{font-weight:600;}
-@media(max-width:1360px){
+@media(max-width:1320px){
+  .article-layout{display:block;}
   .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
 }
 @media(max-width:900px){
   .related-grid{grid-template-columns:1fr 1fr;}
 }
 @media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 
+.article-cover{margin:0 auto 24px;max-width:760px;border-radius:12px;overflow:hidden;background:var(--bg-soft);}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+@media(max-width:640px){.article-cover{margin-bottom:18px;}}
 </style>
 
 
@@ -303,55 +310,87 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">SEO</span>
       <span>2026-12-22</span>
-      <span>约 6 分钟阅读</span>
+      <span>约 5 分钟阅读</span>
     </div>
   </div>
+  <figure class="article-cover"><img src="/assets/covers/seo-mobile-first-indexing.svg" alt="移动优先索引：手机端体验决定排名" width="1200" height="630" loading="eager" decoding="async"></figure>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>Google 的索引已经以移动版页面为准。也就是说，搜索引擎看到的是你手机端的页面，而不是桌面端。如果移动端内容缺失、加载慢或体验差，排名会受影响。</p>
-  <h2>一、移动优先意味着什么</h2>
-  <ul>
-    <li>移动端内容要与桌面端一致</li>
-    <li>移动端加载速度影响索引</li>
-    <li>隐藏内容在移动端可能不被索引</li>
-    <li>结构化数据在移动端同样需要</li>
-  </ul>
-  <h2>二、检查要点</h2>
+  <h2>移动优先索引是什么</h2>
+  <p>移动优先索引（Mobile-First Indexing）是 Google 的抓取和排名方式：Google 主要用你网站的「移动版」来判断内容和排名，而不是桌面版。</p>
+  <p>这意味着：如果移动版缺了内容、加载慢、体验差，桌面版做得再好也没用。</p>
+  <h2>移动版和桌面版要一致</h2>
   <table>
-    <tr><th>检查项</th><th>标准</th></tr>
-    <tr><td>内容一致性</td><td>移动端可见内容与桌面端一致</td></tr>
-    <tr><td>加载速度</td><td>首屏快速呈现</td></tr>
-    <tr><td>可点击元素</td><td>按钮足够大，间距合理</td></tr>
-    <tr><td>字体大小</td><td>无需缩放即可阅读</td></tr>
+    <tr><th>元素</th><th>移动版要求</th><th>常见问题</th></tr>
+    <tr><td>正文内容</td><td>与桌面版一致</td><td>移动版隐藏了大段内容</td></tr>
+    <tr><td>标题与 meta</td><td>与桌面版一致</td><td>移动版 title 被截短</td></tr>
+    <tr><td>图片与视频</td><td>可正常加载</td><td>移动版用低清图或缺失</td></tr>
+    <tr><td>结构化数据</td><td>与桌面版一致</td><td>只在桌面版有 JSON-LD</td></tr>
+    <tr><td>内链</td><td>可正常点击</td><td>移动版导航被隐藏</td></tr>
   </table>
-  <h2>三、常见问题</h2>
+  <p>最常见的问题是「移动版隐藏内容」：用 CSS 把某些段落 display:none，Google 在移动版里看不到这些内容。</p>
+  <h2>移动端体验要点</h2>
+  <ul>
+    <li>字体不小于 16px，行高 1.5 以上</li>
+    <li>可点击元素间距至少 48px，避免误触</li>
+    <li>视口设置 `<meta name="viewport" content="width=device-width, initial-scale=1">`</li>
+    <li>不要用横向滚动</li>
+    <li>弹窗不要遮挡首屏内容</li>
+    <li>图片用响应式（srcset），不要加载桌面大图</li>
+  </ul>
+  <p>「弹窗遮挡首屏」是常见扣分项。Google 的「侵入式插页广告」规则会惩罚遮挡内容的弹窗。</p>
+  <h2>怎么检查</h2>
   <ol>
-    <li>移动端隐藏了大段正文</li>
-    <li>弹窗遮挡主要内容</li>
-    <li>移动端缺少结构化数据</li>
-    <li>移动端图片过大导致加载慢</li>
+    <li>用 Google 的「移动设备易用性测试」检查</li>
+    <li>用 Search Console 的「移动设备易用性」报告看全站问题</li>
+    <li>用 Chrome DevTools 的设备模拟看移动版渲染</li>
+    <li>用「网址检查」里的「移动版」对比桌面版内容</li>
+    <li>检查 robots.txt 有没有屏蔽移动版资源（CSS/JS）</li>
   </ol>
-  <h2>四、实操建议</h2>
-  <p>用手机实际打开网站，检查首屏是否清晰、按钮是否好点、内容是否完整。再用搜索控制台的移动可用性报告排查问题。移动端体验做好，桌面端自然也不会差。</p>
+  <p>第 5 步很重要：如果 robots.txt 屏蔽了 CSS/JS，Google 无法渲染移动版，排名会受影响。</p>
+  <h2>响应式 vs 独立移动站</h2>
+  <p>响应式设计（同一套 HTML，CSS 适配不同屏幕）是 Google 推荐的做法；独立移动站（m. 域名）需要做好 hreflang 和 canonical 互指。</p>
+  <table>
+    <tr><th>方案</th><th>优点</th><th>注意</th></tr>
+    <tr><td>响应式</td><td>维护一套代码，权重集中</td><td>移动端加载速度要优化</td></tr>
+    <tr><td>独立移动站</td><td>移动体验可单独优化</td><td>canonical 互指、内容一致</td></tr>
+  </table>
+  <p>新建站建议直接用响应式。独立移动站维护成本高，容易内容不一致。</p>
+  <h2>常见错误</h2>
+  <ul>
+    <li>移动版隐藏了正文内容</li>
+    <li>移动版缺结构化数据</li>
+    <li>robots.txt 屏蔽了 CSS/JS</li>
+    <li>弹窗遮挡首屏</li>
+    <li>移动端加载超过 3 秒</li>
+    <li>移动版内链不可点</li>
+  </ul>
+  <h2>怎么优化移动端速度</h2>
+  <p>移动端速度的核心是「减少首屏资源」：压缩图片、延迟加载非首屏内容、减少第三方脚本、用 CDN。</p>
+  <p>用 PageSpeed Insights 的移动端报告看具体问题，优先修「阻塞渲染的资源」和「图片未压缩」。</p>
+  <h2>多久检查一次</h2>
+  <p>每次改版后检查一次；平时每月看一次 Search Console 的「移动设备易用性」报告。</p>
+  <p>如果报告里出现「内容宽度超过屏幕」或「可点击元素过近」，按提示修即可。</p>
 
     </article>
+      <aside class="article-aside">
+      <div class="toc" id="toc">
+        <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+        <div class="toc-progress"><span id="tocBar"></span></div>
+        <ul id="tocList"></ul>
+      </div>
+    </aside>
   </div>
-  <aside class="article-aside">
-    <div class="toc" id="toc">
-      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
-      <div class="toc-progress"><span id="tocBar"></span></div>
-      <ul id="tocList"></ul>
-    </div>
-  </aside>
+
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=移动优先索引：手机端体验决定排名&url=https://kuajingtools.top/posts/seo-mobile-first-indexing.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=移动优先索引：手机端体验决定排名&url=https://kuajingtools.top/posts/seo-mobile-first-indexing.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/bing-webmaster.html">Bing 站长工具：被忽略的流量来源</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/seo-local-business.html"><span class="pn-label">← 上一篇</span><span class="pn-title">本地 SEO 进阶：地图排名与评价管理</span></a><a class="pn-item pn-next" href="/posts/seo-ranking-factors.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Google 排名因素：哪些最重要</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>
