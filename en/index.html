@@ -208,7 +208,7 @@ img{max-width:100%;}
           <div class="stats">
             <div class="stat"><b>101</b><span>in-depth articles</span></div>
             <div class="stat"><b>21</b><span>topics covered</span></div>
-            <div class="stat"><b>Daily</b><span>new guides</span></div>
+            <div class="stat"><b id="siteViews">—</b><span>page views</span></div>
           </div>
         </div>
         <img class="hero-art" src="/assets/hero-en.svg" alt="Cross-border growth map" width="520" height="420">
@@ -295,6 +295,20 @@ img{max-width:100%;}
   var t = document.getElementById('navToggle');
   var n = document.getElementById('siteNav');
   if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+<script>
+(function(){
+  var el = document.getElementById('siteViews');
+  if(!el) return;
+  var KEY = 'kuajingtools-site/home';
+  function show(n){ el.textContent = Number(n).toLocaleString('en-US'); }
+  try {
+    fetch('https://abacus.jasoncameron.dev/hit/' + KEY)
+      .then(function(r){ return r.json(); })
+      .then(function(d){ if(d && typeof d.value === 'number') show(d.value); })
+      .catch(function(){});
+  } catch(e) {}
 })();
 </script>
 </body>

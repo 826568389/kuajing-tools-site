@@ -245,7 +245,7 @@ img{max-width:100%;}
           <div class="stats">
             <div class="stat"><b>397</b><span>篇实操文章</span></div>
             <div class="stat"><b>22</b><span>个内容主题</span></div>
-            <div class="stat"><b>每日更新</b><span>持续输出</span></div>
+            <div class="stat"><b id="siteViews">—</b><span>次浏览</span></div>
           </div>
         </div>
         <img class="hero-art" src="/assets/hero-cn.svg" alt="跨境出海增长地图" width="520" height="420">
@@ -332,6 +332,20 @@ img{max-width:100%;}
   var t = document.getElementById('navToggle');
   var n = document.getElementById('siteNav');
   if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+<script>
+(function(){
+  var el = document.getElementById('siteViews');
+  if(!el) return;
+  var KEY = 'kuajingtools-site/home';
+  function show(n){ el.textContent = Number(n).toLocaleString('zh-CN'); }
+  try {
+    fetch('https://abacus.jasoncameron.dev/hit/' + KEY)
+      .then(function(r){ return r.json(); })
+      .then(function(d){ if(d && typeof d.value === 'number') show(d.value); })
+      .catch(function(){});
+  } catch(e) {}
 })();
 </script>
 </body>
