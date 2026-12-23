@@ -342,8 +342,21 @@ img{max-width:100%;}
     <li>只翻产品页——政策页没翻</li>
     <li>不测试——语言切换不生效</li>
   </ul>
-
-    </article>
+  <h2>翻译插件不等于本地化</h2>
+  <p>插件能把文字翻成目标语言，但本地化还包括货币、尺码、支付方式、退换货习惯和客服时区。只翻译文字，用户点进来看到美元标价、只支持信用卡，转化照样上不去。先确定主攻市场，再按市场逐个补齐。</p>
+  <ul>
+    <li>先定主攻市场再逐个做本地化</li>
+    <li>货币、尺码、支付方式同步调整</li>
+    <li>客服时区与退货政策按市场写</li>
+  </ul>
+  <h2>hreflang 别漏</h2>
+  <p>多语言站最容易出的技术问题是 hreflang 缺失或写错，导致 Google 把几个语言版本当成重复内容，只收录一个。每个语言版本都要互相声明，并且带上 x-default 指向默认版本。上线后用 Search Console 的国际定位报告核对。</p>
+  <ul>
+    <li>每个语言版本互相声明 hreflang</li>
+    <li>加上 x-default 指向默认版本</li>
+    <li>用 Search Console 国际定位报告核对</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>

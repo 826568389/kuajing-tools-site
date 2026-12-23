@@ -342,8 +342,21 @@ img{max-width:100%;}
   </ol>
   <h2>四、实操建议</h2>
   <p>robots.txt 只用来「引导」，不要用它来隐藏敏感信息（它只是建议，不是安全措施）。每次改完都要用测试工具确认关键页面仍可抓取，避免一个字符的错误造成整站流量下滑。</p>
-
-    </article>
+  <h2>常见错误</h2>
+  <p>最常见的错误是把整站屏蔽了（Disallow: /），或者误屏蔽了 CSS 和 JS 文件，导致 Google 无法正确渲染页面。另一个是屏蔽了分页和筛选，结果大量商品页没被收录。</p>
+  <ul>
+    <li>不要整站屏蔽</li>
+    <li>不要屏蔽 CSS 与 JS</li>
+    <li>谨慎屏蔽分页与筛选</li>
+  </ul>
+  <h2>怎么写</h2>
+  <p>基本结构：User-agent 指定爬虫，Allow/Disallow 指定路径，最后加 Sitemap 行。要允许的爬虫逐个写清楚，尤其是 AI 爬虫。改完用 Search Console 的 robots 测试工具验证。</p>
+  <ul>
+    <li>逐条写清 User-agent 与路径</li>
+    <li>末尾加 Sitemap 行</li>
+    <li>改完用测试工具验证</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>

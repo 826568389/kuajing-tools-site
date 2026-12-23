@@ -342,8 +342,21 @@ img{max-width:100%;}
     <li>不测试——装完不验证，可能根本没生效</li>
     <li>iOS 14 后不做 Conversions API——数据丢失严重</li>
   </ul>
-
-    </article>
+  <h2>必须装的四个事件</h2>
+  <p>最基础的是四个事件：PageView、ViewContent、AddToCart、Purchase。少装一个，漏斗就断一环，优化目标就选不准。装完用 Meta 的事件测试工具逐个验证。</p>
+  <ul>
+    <li>至少装 PageView、ViewContent、AddToCart、Purchase</li>
+    <li>用事件测试工具逐个验证</li>
+    <li>漏斗断一环会影响优化</li>
+  </ul>
+  <h2>和 CAPI 配合</h2>
+  <p>只靠浏览器像素，iOS 用户的事件会大量丢失。建议同时接入 Conversions API，服务器端回传，两边用同一个 event_id 去重。这样事件覆盖更全，归因也更准。</p>
+  <ul>
+    <li>同时接入 Conversions API</li>
+    <li>两边共用 event_id 去重</li>
+    <li>对比去重后的转化数与后台订单</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>

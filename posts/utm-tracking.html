@@ -344,8 +344,21 @@ img{max-width:100%;}
     <li>不统一命名——数据乱</li>
     <li>忘记加——流量归为 referral</li>
   </ul>
-
-    </article>
+  <h2>命名规范怎么定</h2>
+  <p>UTM 最怕的是同一个渠道出现三种写法：Facebook、facebook、FB。建议统一小写、用下划线分隔，渠道名固定一张对照表，团队里所有人照表填。规范定下来之后写进文档，新成员入职先看这张表，比事后清洗数据省事得多。</p>
+  <ul>
+    <li>统一小写、下划线分隔</li>
+    <li>维护一张渠道名对照表</li>
+    <li>把规范写进团队文档</li>
+  </ul>
+  <h2>内部链接不要加 UTM</h2>
+  <p>站内互链加 UTM 会覆盖掉真实来源，导致 GA4 里「自然搜索」被拆成一堆奇怪的自定义渠道，原始归因丢失。站内跳转用普通链接，需要区分位置就用 GA4 的事件参数或自定义维度，不要用 UTM。</p>
+  <ul>
+    <li>站内链接不加 UTM</li>
+    <li>需要区分位置用事件参数</li>
+    <li>定期检查「未设置」流量占比</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>

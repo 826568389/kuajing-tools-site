@@ -342,8 +342,14 @@ img{max-width:100%;}
   </ol>
   <h2>四、实操建议</h2>
   <p>对于没有对应语言版本的页面，不要输出指向不存在页面的 hreflang。最稳妥的做法是：只有两个语言版本都存在时，才互相声明。模板层面按「文件是否存在」动态输出，能避免大量死链。</p>
-
-    </article>
+  <h2>常见错误</h2>
+  <p>hreflang 最常见的错误是：只在一侧声明、指向不存在的页面、以及语言代码写错（比如用 zh-CN 和 zh 混用）。每个语言版本都要互相声明，并且用 x-default 指向默认版。</p>
+  <ul>
+    <li>不能只在一侧声明</li>
+    <li>不要指向不存在的页面</li>
+    <li>语言代码要统一</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
