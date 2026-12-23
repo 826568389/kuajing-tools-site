@@ -278,14 +278,14 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>Stripe Radar scores every payment for fraud risk. The default rules catch a lot, but every store has its own pattern of legitimate and suspicious orders. Tuning Radar is about raising the cost of fraud without turning away paying customers.</p>
+<p>Stripe Radar scores every <a href="/en/posts/payment-gateway-approval-rate.html">payment</a> for <a href="/en/posts/chargeback-reason-codes.html">fraud</a> risk. The default rules catch a lot, but every store has its own pattern of legitimate and suspicious orders. Tuning Radar is about raising the cost of fraud without turning away paying customers.</p>
   <h2>What Radar looks at</h2>
   <ul>
     <li>Card and issuer history</li>
     <li>IP address and device fingerprint</li>
     <li>Billing and shipping address match</li>
     <li>Velocity: how many attempts from one source</li>
-    <li>Risk score from Stripe's network</li>
+    <li>Risk score from <a href="/en/posts/cross-border-payments.html">Stripe</a>'s network</li>
   </ul>
   <h2>Common rule actions</h2>
   <table>
@@ -302,7 +302,7 @@ img{max-width:100%;}
     <li>Re-check monthly as order volume grows</li>
   </ol>
   <h2>Balance the trade-off</h2>
-  <p>Every block rule has a cost: some legitimate orders will be declined. Track the share of blocked payments that turned out to be genuine. If it is high, loosen the rule and rely on 3D Secure or manual review instead.</p>
+  <p>Every <a href="/en/posts/paypal-account-limitation.html">block</a> rule has a cost: some legitimate orders will be declined. Track the share of blocked payments that turned out to be genuine. If it is high, loosen the rule and rely on 3D Secure or manual review instead.</p>
   <h2>Start with the built-in signals</h2>
   <p>Stripe's default rules already block the most obvious fraud: mismatched CVC, blocked cards, unusual velocity. Before writing custom rules, look at the payments you have already processed and see which ones turned out to be fraudulent. That gives you the pattern you actually need to catch.</p>
   <h2>Reviewing blocked payments</h2>
