@@ -247,7 +247,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Stripe Radar Rules: Blocking Fraud Without Blocking Good Customers", "description": "How to configure Stripe Radar rules, what the default rules do and how to tune them over time.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/en/posts/stripe-radar-rules.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kuajingtools.top/en/"}, {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://kuajingtools.top/en/posts.html"}, {"@type": "ListItem", "position": 3, "name": "Payments"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Stripe Radar Rules: Blocking Fraud Without Blocking Good Customers", "description": "How to configure Stripe Radar rules, what the default rules do and how to tune them over time.", "datePublished": "2026-12-22", "dateModified": "2026-12-23", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/en/posts/stripe-radar-rules.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kuajingtools.top/en/"}, {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://kuajingtools.top/en/posts.html"}, {"@type": "ListItem", "position": 3, "name": "Payments"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -271,7 +271,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Payments</span>
       <span>2026-12-22</span>
-      <span>About 6 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -316,8 +316,35 @@ img{max-width:100%;}
   <p>For medium-risk orders, send the payment to a review queue rather than blocking it. You can then check the order details and approve genuine customers. This keeps conversion high while still catching suspicious patterns.</p>
   <h2>Document your changes</h2>
   <p>Write down every rule you add and why. When a rule starts blocking good customers months later, you will know which one to adjust.</p>
-
-    </article>
+  <h2>What Radar does</h2>
+  <p>Stripe Radar scores each payment for fraud risk and applies rules you configure. Default rules block the highest-risk payments; custom rules let you block specific patterns such as mismatched country, high-value first orders or repeated failed attempts.</p>
+  <ul>
+    <li>Radar scores each payment for fraud risk</li>
+    <li>Default rules block the highest-risk payments</li>
+    <li>Custom rules target specific patterns</li>
+  </ul>
+  <h2>Blocking fraud without blocking good customers</h2>
+  <p>Aggressive rules reject legitimate buyers, which costs more than the fraud they prevent. Start with the default rules, review blocked payments weekly, and only add a rule when you see a pattern. Always check the false-positive rate.</p>
+  <ul>
+    <li>Start with default rules</li>
+    <li>Review blocked payments weekly</li>
+    <li>Check false positives before adding rules</li>
+  </ul>
+  <h2>Checking false positives weekly</h2>
+  <p>Every week, review the payments Radar blocked and check whether any were legitimate. False positives cost more than the fraud they prevent. Adjust rules when you see a pattern of good customers being rejected, and record why each rule exists.</p>
+  <ul>
+    <li>Review blocked payments weekly</li>
+    <li>Check for false positives</li>
+    <li>Document why each rule exists</li>
+  </ul>
+  <h2>Using Radar for subscriptions</h2>
+  <p>For subscriptions, block high-risk cards at signup and monitor failed payments. Card testing attacks often hit subscription forms with small amounts. Rate-limit attempts per IP and watch for many small failed charges.</p>
+  <ul>
+    <li>Block high-risk cards at signup</li>
+    <li>Rate-limit attempts per IP</li>
+    <li>Watch for card testing patterns</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">Contents<span class="toc-pct" id="tocPct">0%</span></div>

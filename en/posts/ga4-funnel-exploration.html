@@ -271,7 +271,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Marketing</span>
       <span>2026-12-23</span>
-      <span>About 7 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -312,8 +312,28 @@ img{max-width:100%;}
     <li>Fix the single largest drop first, then re-measure.</li>
     <li>Re-check the funnel after every checkout change.</li>
   </ul>
-
-    </article>
+  <h2>Building the funnel</h2>
+  <p>Open Explore, choose Funnel Exploration, and add the steps that matter: view item, add to cart, begin checkout, purchase. Set the step type to 'event' and turn on 'show elapsed time'. The drop-off percentages between steps are where the money is leaking.</p>
+  <ul>
+    <li>Use Funnel Exploration with event steps</li>
+    <li>Turn on elapsed time between steps</li>
+    <li>Look at drop-off percentages, not totals</li>
+  </ul>
+  <h2>Reading it without fooling yourself</h2>
+  <p>GA4 funnels are open by default, meaning users can skip steps and still count. Switch to closed funnel if you want strict sequences. Also check that your events fire reliably - a missing event looks exactly like a drop-off and will send you chasing the wrong problem.</p>
+  <ul>
+    <li>Switch to closed funnel for strict sequences</li>
+    <li>Verify events fire before trusting the drop-off</li>
+    <li>Compare two date ranges to separate trend from noise</li>
+  </ul>
+  <h2>Segmenting the funnel</h2>
+  <p>Break the funnel down by device, traffic source and new versus returning users. A drop-off that appears on mobile but not desktop points to a layout problem; one that appears on paid traffic but not organic points to a message mismatch.</p>
+  <ul>
+    <li>Segment by device, source and new vs returning</li>
+    <li>Mobile-only drop-off means layout</li>
+    <li>Paid-only drop-off means message mismatch</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">Contents<span class="toc-pct" id="tocPct">0%</span></div>

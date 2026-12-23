@@ -271,7 +271,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Marketing</span>
       <span>2026-12-23</span>
-      <span>About 7 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -316,8 +316,28 @@ img{max-width:100%;}
   <h2>Common questions about email warm-up</h2>
   <p>How long does warm-up take? Four to six weeks is typical for a new domain. Rushing it can damage reputation before you have sent a single campaign, and recovery takes far longer than a careful ramp.</p>
   <p>Do I need a separate domain for marketing? Many stores send marketing email from a subdomain to protect the main domain's reputation. It is a simple precaution that keeps transactional email reliable.</p>
-
-    </article>
+  <h2>Why warm-up is needed</h2>
+  <p>A new sending domain has no reputation, so mailbox providers throttle or filter its mail. Warm-up means starting with small volumes to engaged recipients and increasing gradually over four to six weeks. Skipping it means landing in spam.</p>
+  <ul>
+    <li>New domains get throttled without warm-up</li>
+    <li>Start with small volumes to engaged recipients</li>
+    <li>Increase gradually over four to six weeks</li>
+  </ul>
+  <h2>Warm-up steps</h2>
+  <p>Send only to your most engaged segment first, keep volume steady for a week, then increase by about 20 percent weekly. Monitor bounce and complaint rates daily. If complaints rise, slow down rather than pushing through.</p>
+  <ul>
+    <li>Start with the most engaged segment</li>
+    <li>Increase volume by about 20 percent weekly</li>
+    <li>Slow down if complaints rise</li>
+  </ul>
+  <h2>Authentication is not optional</h2>
+  <p>Before warm-up, set up SPF, DKIM and DMARC records for your sending domain. Without them, mailbox providers have no way to verify you and will filter or reject your mail. Check the records with a free authentication tester before the first send.</p>
+  <ul>
+    <li>Set up SPF, DKIM and DMARC first</li>
+    <li>Verify with an authentication tester</li>
+    <li>Do not start sending without them</li>
+  </ul>
+</article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">Contents<span class="toc-pct" id="tocPct">0%</span></div>

@@ -272,7 +272,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Analytics</span>
       <span>2026-12-23</span>
-      <span>About 9 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -318,6 +318,27 @@ img{max-width:100%;}
     <li>Generate event_id once and share it</li>
     <li>Verify deduplication before scaling spend</li>
     <li>Compare deduplicated conversions with backend orders</li>
+  </ul>
+  <h2>Why the pixel alone is not enough</h2>
+  <p>Browser-based pixels lose events to ad blockers, privacy settings and iOS restrictions. The Conversions API sends events from your server, which recovers much of that loss and improves the quality of the signals Meta uses to optimise ads.</p>
+  <ul>
+    <li>Recover events lost to blockers and privacy settings</li>
+    <li>Improve signal quality for ad optimisation</li>
+    <li>Run both pixel and server events together</li>
+  </ul>
+  <h2>Getting deduplication right</h2>
+  <p>When both pixel and server send the same event, they must share an event ID so Meta counts it once. Generate the ID at the source and pass it to both. Verify in Events Manager that deduplication is working before you increase spend.</p>
+  <ul>
+    <li>Share one event ID between pixel and server</li>
+    <li>Verify deduplication before scaling spend</li>
+    <li>Compare reported conversions with backend orders</li>
+  </ul>
+  <h2>Which events to send</h2>
+  <p>Send the events that matter for optimisation: view content, add to cart, initiate checkout, purchase and lead. Sending every event adds noise and cost. Match the event names to the standard ones Meta expects.</p>
+  <ul>
+    <li>Send purchase, add to cart and lead events</li>
+    <li>Use Meta's standard event names</li>
+    <li>Do not send every micro-event</li>
   </ul>
 </article>
     <aside class="article-aside">

@@ -272,7 +272,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Analytics</span>
       <span>2026-12-23</span>
-      <span>About 9 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -316,6 +316,27 @@ img{max-width:100%;}
     <li>Assign an owner for uptime and updates</li>
     <li>Set an alert for event volume drops</li>
     <li>Review the setup quarterly</li>
+  </ul>
+  <h2>What you need before you start</h2>
+  <p>Server-side tracking needs three things in place: a domain you control with DNS access, a place to run the container, and a clear list of which events matter. Without the event list, teams migrate everything and then cannot tell which tag is broken.</p>
+  <ul>
+    <li>Confirm DNS access and hosting before starting</li>
+    <li>List the events that affect revenue first</li>
+    <li>Migrate in stages and verify each event</li>
+  </ul>
+  <h2>Common failure modes</h2>
+  <p>The usual failures are duplicate events, missing identifiers and silent outages. Duplicates come from sending the same event from browser and server without a shared ID; missing identifiers break attribution; silent outages happen when nobody monitors event volume. Set an alert on daily event counts.</p>
+  <ul>
+    <li>Share one event ID between browser and server</li>
+    <li>Pass hashed email and phone where allowed</li>
+    <li>Alert when daily event volume drops sharply</li>
+  </ul>
+  <h2>Events that can stay client-side</h2>
+  <p>Not everything needs to move. Scroll depth, video plays and hover events are cheap in the browser and rarely blocked. Move the events that matter for money: purchase, subscription, lead and the funnel steps that feed them.</p>
+  <ul>
+    <li>Keep low-value behavioural events in the browser</li>
+    <li>Move purchase, subscription and lead events first</li>
+    <li>Migrate in stages</li>
   </ul>
 </article>
     <aside class="article-aside">

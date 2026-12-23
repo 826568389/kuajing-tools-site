@@ -272,7 +272,7 @@ img{max-width:100%;}
     <div class="article-meta">
       <span class="pill">Analytics</span>
       <span>2026-12-23</span>
-      <span>About 9 min read</span>
+      <span>About 3 min read</span>
       <span class="page-views"><b id="pageViews">—</b> views</span>
     </div>
   </div>
@@ -317,6 +317,27 @@ img{max-width:100%;}
     <li>Send refunds with the original transaction ID</li>
     <li>Use a negative value for the reversal</li>
     <li>Confirm reporting treats it as a reversal</li>
+  </ul>
+  <h2>When to use the Measurement Protocol</h2>
+  <p>Use it for events the browser cannot see: backend-confirmed orders, refunds, subscription renewals and offline sales. It is not a replacement for the front-end tag - it complements it for events that happen after the browser closes.</p>
+  <ul>
+    <li>Use for backend-confirmed events</li>
+    <li>Refunds and renewals are the classic cases</li>
+    <li>It complements, not replaces, the front-end tag</li>
+  </ul>
+  <h2>Getting the client ID right</h2>
+  <p>The client_id must match the front-end session or the event is attributed to a new user. Store it on the front end and pass it with the order. Verify in DebugView that the event arrives with the right client_id before relying on the data.</p>
+  <ul>
+    <li>Store client_id on the front end</li>
+    <li>Pass it with the order to the backend</li>
+    <li>Verify in DebugView before trusting the data</li>
+  </ul>
+  <h2>Testing before you rely on it</h2>
+  <p>Send a test event with a known client_id and check it appears in DebugView with the right parameters. Then compare the server-side event count against backend orders for a week. Do not switch off the front-end tag until the server events are verified.</p>
+  <ul>
+    <li>Send a test event and check DebugView</li>
+    <li>Compare counts against backend orders</li>
+    <li>Keep the front-end tag until verified</li>
   </ul>
 </article>
     <aside class="article-aside">
