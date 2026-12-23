@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kuajingtools.top/</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts.html</loc>
@@ -19,6 +21,8 @@
   <url>
     <loc>https://kuajingtools.top/en/</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts.html</loc>
@@ -38,11 +42,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/acos-tacos-calculation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ad-creative-testing-framework.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ads-budget-allocation.html</loc>
@@ -78,7 +82,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-ad-creative-generation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-agent.html</loc>
@@ -87,6 +91,8 @@
   <url>
     <loc>https://kuajingtools.top/posts/ai-content-policy.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ai-content-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ai-content-policy.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-copywriting.html</loc>
@@ -94,23 +100,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-customer-service-chatbot.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-data-analysis-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-detector-tools.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-email-personalization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-image-editing-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-image-generation.html</loc>
@@ -118,19 +124,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-inventory-forecast.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-invoice-processing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-keyword-clustering.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-product-description-generator.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-prompt.html</loc>
@@ -138,11 +144,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-prompt-library-for-marketing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-review-analysis.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-seo-content.html</loc>
@@ -150,7 +156,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-seo-content-brief.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-translation.html</loc>
@@ -158,7 +164,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-translation-quality-check.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-video-generation.html</loc>
@@ -166,7 +172,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-video-script-workflow.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-video-tools.html</loc>
@@ -174,7 +180,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-voiceover-video.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-workflow.html</loc>
@@ -182,23 +188,25 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-workflow-automation-tools.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ai-writing-tools.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ai-writing-tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ai-writing-tools.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/airwallex-account-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/allegro-poland-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-a-plus-content.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-account-health.html</loc>
@@ -206,11 +214,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-account-reinstatement.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-account-suspension-appeal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-advertising.html</loc>
@@ -226,11 +234,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-brand-registry-benefits.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-coupon-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-fba-fees.html</loc>
@@ -239,10 +247,12 @@
   <url>
     <loc>https://kuajingtools.top/posts/amazon-fba-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/amazon-fba-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/amazon-fba-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-fba-removal-order.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-fbm-vs-fba.html</loc>
@@ -250,11 +260,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-hijack-prevention.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-inventory-restock.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-kdp-guide.html</loc>
@@ -262,31 +272,33 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-listing-image-requirements.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-listing-optimization.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/amazon-listing-optimization.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/amazon-listing-optimization.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-listing-suppressed.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-odr-metrics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-referral-fee.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-return-rate-control.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-review-manipulation-warning.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-review-policy.html</loc>
@@ -298,7 +310,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-sponsored-products.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-vat-eu.html</loc>
@@ -306,11 +318,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-video-verification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/amazon-vine-program.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/analytics-setup.html</loc>
@@ -322,7 +334,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/anti-dumping-duty.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/anti-money-laundering.html</loc>
@@ -330,11 +342,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/anti-money-laundering-kyc.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/australia-gst-registration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/automation-make.html</loc>
@@ -350,7 +362,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/back-to-school-marketing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/backlink-building.html</loc>
@@ -358,15 +370,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/battery-logistics-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/bfcm-marketing-calendar.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/bigcommerce-vs-shopify.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/bing-webmaster.html</loc>
@@ -382,7 +394,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/breakeven-roas-calculation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/business-license.html</loc>
@@ -394,23 +406,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/california-prop65.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/canada-compliance-2026.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/canada-gst-hst-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/canva-alternatives.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/capcut-video-editing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/case-study.html</loc>
@@ -426,7 +438,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ce-marking-self-declaration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/chargeback-handling.html</loc>
@@ -434,15 +446,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/chargeback-prevention-checklist.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/chatgpt-vs-claude-vs-gemini.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/christmas-marketing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/churn-reduction.html</loc>
@@ -454,7 +466,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cohort-retention-analysis.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cold-email.html</loc>
@@ -514,11 +526,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/coupang-korea-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cpc-children-product-certificate.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/crm-selection.html</loc>
@@ -530,15 +542,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cro-homepage-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cro-product-photography.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cro-trust-badges.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-brand.html</loc>
@@ -550,11 +562,13 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-legal-dispute.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-logistics.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/cross-border-logistics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/cross-border-logistics.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-payment-guide.html</loc>
@@ -570,15 +584,17 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-settlement-cycle.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/cross-border-tax-basics.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/cross-border-tax-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/cross-border-tax-basics.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/currency-risk-hedging-small-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/customer-lifetime-value.html</loc>
@@ -598,11 +614,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/customs-clearance-documents.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/dangerous-goods-shipping.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/dashboard.html</loc>
@@ -614,11 +630,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/data-privacy-policy-page.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/dcc-currency-conversion.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/digital-nomad-tax.html</loc>
@@ -635,6 +651,8 @@
   <url>
     <loc>https://kuajingtools.top/posts/dropshipping-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/dropshipping-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/dropshipping-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/dropshipping-product-research.html</loc>
@@ -642,7 +660,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ebay-account-restricted.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ebay-cross-border.html</loc>
@@ -650,15 +668,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ebay-item-not-received-case.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ebay-promoted-listings.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ecommerce-unit-economics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/email-deliverability.html</loc>
@@ -674,11 +692,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/eori-number-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/epr-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/erp-for-ecommerce.html</loc>
@@ -690,23 +708,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/etsy-shop-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/eu-customs-duty-calculation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/eu-dsa-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/eu-vat-filing-process.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/eu-vat-oss-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/event-marketing.html</loc>
@@ -718,15 +736,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/exchange-rate-loss.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/export-tax-rebate-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ad-account-restricted.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-audience.html</loc>
@@ -734,7 +752,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-catalog-sales.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-creative.html</loc>
@@ -743,14 +761,16 @@
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/facebook-ads-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/facebook-ads-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-lookalike-audience.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-ads-retargeting-funnel.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/facebook-pixel.html</loc>
@@ -762,19 +782,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/fba-inbound-requirements.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/fba-storage-fee.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/fda-registration-supplements.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/first-leg-shipping-modes.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/fiverr-gig.html</loc>
@@ -782,11 +802,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/flipkart-india-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/france-triman-label.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/fraud-prevention.html</loc>
@@ -798,11 +818,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-client-onboarding.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-client-retainer.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-contract.html</loc>
@@ -810,11 +830,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-contract-essentials.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-fiverr-levels.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-growth.html</loc>
@@ -822,11 +842,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-niche-positioning.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-passive-income.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-platforms.html</loc>
@@ -838,7 +858,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-portfolio-site.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-pricing.html</loc>
@@ -846,11 +866,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-pricing-hourly-vs-fixed.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-rate-raising.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-scam.html</loc>
@@ -858,7 +878,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-scope-creep.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-tax.html</loc>
@@ -870,19 +890,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-time-zone-management.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freelance-upwork-jss.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/freight-forwarder-selection.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ga4-ecommerce-setup.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/gdpr-compliance.html</loc>
@@ -890,19 +910,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/gdpr-cookie-consent.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/geo-generative-engine-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/germany-verpackg-lucid.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-account-suspension.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-basics.html</loc>
@@ -914,7 +934,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-performance-max.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-quality-score.html</loc>
@@ -926,19 +946,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-responsive-search-ads.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ads-shopping-feed.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-ai-overviews-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-algorithm-update-recovery.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/google-search-console.html</loc>
@@ -950,7 +970,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/gpsr-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/growth-experiment.html</loc>
@@ -958,7 +978,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/growth-experiment-design.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/growth-hacking.html</loc>
@@ -966,15 +986,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/halloween-marketing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/helium10-vs-jungle-scout.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/incoterms-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/independent-site-traffic.html</loc>
@@ -982,7 +1002,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/inmetro-brazil-certification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/intellectual-property.html</loc>
@@ -1006,71 +1026,71 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/italy-epr.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/japan-jct-tax.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/japan-pse-certification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kc-certification-korea.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-ads-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-author-platform.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-book-cover-design.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-book-description-copy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-book-launch-plan.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-ebook-vs-paperback.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-formatting-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-hardcover-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-keyword-research.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-ku-select.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-low-content-books.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-niche-research.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-pricing-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-publishing-tips.html</loc>
@@ -1078,7 +1098,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kdp-series-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/keyword-intent.html</loc>
@@ -1090,7 +1110,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/klaviyo-vs-mailchimp.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/kpi-system.html</loc>
@@ -1098,7 +1118,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/landed-cost-calculation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/landing-page-design.html</loc>
@@ -1106,7 +1126,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/last-mile-delivery-options.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/lazada-guide.html</loc>
@@ -1114,7 +1134,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/lazada-seller-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/linkedin-marketing.html</loc>
@@ -1123,18 +1143,22 @@
   <url>
     <loc>https://kuajingtools.top/posts/live-streaming-ecommerce.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/live-streaming-ecommerce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/live-streaming-ecommerce.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/llc-for-ecommerce.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/llc-for-ecommerce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/llc-for-ecommerce.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/llms-txt-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/local-payment-methods-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/local-seo.html</loc>
@@ -1146,7 +1170,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/logistics-insurance-claims.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/long-tail-keyword.html</loc>
@@ -1154,11 +1178,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ltv-cac-ratio.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/madrid-trademark-registration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/market-research.html</loc>
@@ -1178,15 +1202,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/mercado-libre-advanced.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/mexico-rfc-tax-id.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/midjourney-vs-dalle.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/monetization-path.html</loc>
@@ -1210,15 +1234,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/nom-certification-mexico.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/noon-middle-east-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/north-star-metric.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/notion-alternatives.html</loc>
@@ -1246,19 +1270,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/overseas-company-setup-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/overseas-warehouse-selection.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ozon-russia-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/packaging-compliance-labels.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/packaging-design.html</loc>
@@ -1270,11 +1294,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/patent-search-before-launch.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/payment-fraud-screening.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/payment-gateway.html</loc>
@@ -1282,31 +1306,31 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/payoneer-account-review.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/payoneer-vs-paypal-fees.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/payout-account-verification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/paypal-account-limited.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/paypal-dispute-claim-resolution.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/paypal-hold-policy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/peak-season-logistics-planning.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/podcast-launch-guide.html</loc>
@@ -1326,7 +1350,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/pricing-psychology-anchoring.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/pricing-research.html</loc>
@@ -1350,7 +1374,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/product-certification-ce-fcc.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/product-hunt-launch.html</loc>
@@ -1358,7 +1382,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/product-liability-insurance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/product-photography.html</loc>
@@ -1394,15 +1418,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/rakuten-japan-seller.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/rcm-mark-australia.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/reach-regulation-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/reddit-marketing.html</loc>
@@ -1414,7 +1438,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/referral-program-design.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/remote-work.html</loc>
@@ -1430,15 +1454,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/return-cost-calculation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/reverse-logistics-returns.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/rfm-customer-segmentation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/risk-management.html</loc>
@@ -1446,7 +1470,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/rohs-weee-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/saas-affiliate.html</loc>
@@ -1458,7 +1482,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/saudi-vat-registration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/schema-markup.html</loc>
@@ -1466,7 +1490,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-404-redirect-management.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-ai-search.html</loc>
@@ -1474,23 +1498,25 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-ai-search-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-backlink-outreach.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-beginner-roadmap.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/seo-beginner-roadmap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/seo-beginner-roadmap.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-breadcrumb-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-canonical-tag-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-competitor.html</loc>
@@ -1498,11 +1524,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-content-audit.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-content-refresh-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-content-update.html</loc>
@@ -1510,7 +1536,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-core-web-vitals.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-ecommerce.html</loc>
@@ -1518,27 +1544,27 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-ecommerce-category-page.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-evergreen-content.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-faq-schema.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-featured-snippet.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-google-indexing-issues.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-hreflang-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-image.html</loc>
@@ -1546,11 +1572,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-internal-link-structure.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-keyword-difficulty.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-local-business.html</loc>
@@ -1558,7 +1584,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-mobile-first-indexing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-ranking-factors.html</loc>
@@ -1566,15 +1592,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-robots-txt-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-search-intent-mapping.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-title-meta-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/seo-tools-compare.html</loc>
@@ -1594,19 +1620,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shein-supplier-violation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shipping-lead-time-management.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopee-ads-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopee-late-shipment-penalty.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopee-sea.html</loc>
@@ -1614,11 +1640,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopee-seller-growth.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopee-store-frozen.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-abandoned-cart.html</loc>
@@ -1638,11 +1664,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-app-stack-minimal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-blog-content-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-checkout.html</loc>
@@ -1650,11 +1676,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-checkout-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-collection-page-seo.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-currency.html</loc>
@@ -1662,15 +1688,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-customer-accounts.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-discount-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-email-automation-flows.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-email-flow.html</loc>
@@ -1678,7 +1704,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-image-alt-seo.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-influencer.html</loc>
@@ -1686,15 +1712,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-inventory-locations.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-landing-page-builder.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-metafields-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-migration.html</loc>
@@ -1706,15 +1732,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-multilingual-store.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-payout-hold.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-product-page-anatomy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-review-app.html</loc>
@@ -1722,7 +1748,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-review-collection.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-seo.html</loc>
@@ -1730,7 +1756,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-seo-product-title.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-speed.html</loc>
@@ -1738,11 +1764,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-subscription-box.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-tags-vs-collections.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-theme-guide.html</loc>
@@ -1754,15 +1780,15 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-upsell-cross-sell.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-vs-squarespace.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-vs-wix.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-vs-woocommerce.html</loc>
@@ -1774,7 +1800,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/shopify-wholesale-b2b.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/short-video-script.html</loc>
@@ -1790,7 +1816,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/spain-packaging-law.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/sponsorship.html</loc>
@@ -1802,19 +1828,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/stripe-account-review.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/stripe-chargeback-dispute.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/stripe-vs-paypal-independent-site.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/subscription-failed-payment-recovery.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/subscription-model.html</loc>
@@ -1830,7 +1856,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tax-invoice-cross-border.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tax-residency.html</loc>
@@ -1838,7 +1864,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tax-treaty-withholding.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/team-building.html</loc>
@@ -1850,11 +1876,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/temu-fine-appeal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/temu-quality-return-penalty.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/temu-seller.html</loc>
@@ -1862,7 +1888,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/temu-seller-operations.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/terms-of-service.html</loc>
@@ -1870,7 +1896,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/terms-of-service-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-ads.html</loc>
@@ -1878,7 +1904,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-ads-bidding.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-ads-creative.html</loc>
@@ -1886,39 +1912,41 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-ads-spark-ads.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-affiliate-creators.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-commission-fee.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/tiktok-shop-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/tiktok-shop-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-live-selling.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-product-rejected.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-product-selection.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/tiktok-shop-violation-points.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/transfer-pricing-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/translation-tools.html</loc>
@@ -1926,19 +1954,21 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/uk-vat-filing-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/uk-vat-registration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/uk-vat-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/uk-vat-registration.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ukca-mark-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/ul-certification-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/upwork-profile.html</loc>
@@ -1946,23 +1976,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/upwork-proposal-template.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/us-de-minimis-change.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/us-llc-tax-obligations.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/us-sales-tax-by-state.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/us-sales-tax-nexus.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/user-acquisition.html</loc>
@@ -1974,11 +2004,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/utm-tracking-naming-convention.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/valentines-day-marketing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/visual-identity.html</loc>
@@ -1986,7 +2016,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/walmart-account-suspension.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/walmart-marketplace.html</loc>
@@ -1994,7 +2024,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/walmart-marketplace-onboarding.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/warehouse-overseas.html</loc>
@@ -2006,11 +2036,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/wise-account-verification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/wise-business-multi-currency.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/woocommerce-guide.html</loc>
@@ -2030,7 +2060,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/affiliate-program-setup.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-automation-workflows.html</loc>
@@ -2038,27 +2068,31 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-chatbot-lead-qualification.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-content-policy.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ai-content-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ai-content-policy.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-content-repurposing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-copy-editing-checklist.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-product-title-optimization.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ai-writing-tools.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ai-writing-tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ai-writing-tools.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-advertising-guide.html</loc>
@@ -2066,27 +2100,31 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-deal-types.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-fba-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/amazon-fba-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/amazon-fba-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-listing-optimization.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/amazon-listing-optimization.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/amazon-listing-optimization.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-review-request-email.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/amazon-variation-listings.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/b2b-quote-template.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/backlink-building-guide.html</loc>
@@ -2094,7 +2132,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/black-friday-prep-timeline.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/brand-building-small.html</loc>
@@ -2102,35 +2140,35 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/brand-story-framework.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/break-even-analysis-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/bundle-pricing-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/cash-flow-forecast-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/chargeback-reason-codes.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/churn-reduction-playbook.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/cogs-calculation-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/community-building-for-brands.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/community-operations-guide.html</loc>
@@ -2142,7 +2180,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/content-repurposing-workflow.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/conversion-rate-optimization.html</loc>
@@ -2151,6 +2189,8 @@
   <url>
     <loc>https://kuajingtools.top/en/posts/cross-border-logistics.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/cross-border-logistics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/cross-border-logistics.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/cross-border-payments.html</loc>
@@ -2159,10 +2199,12 @@
   <url>
     <loc>https://kuajingtools.top/en/posts/cross-border-tax-basics.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/cross-border-tax-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/cross-border-tax-basics.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/customer-lifetime-value-formula.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/customer-research-guide.html</loc>
@@ -2170,43 +2212,45 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/customer-support-sla.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/customer-support-templates.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/customs-hs-code-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/data-privacy-marketing-compliance.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ddp-vs-dap-incoterms.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/dropshipping-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/dropshipping-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/dropshipping-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/dropshipping-supplier-vetting.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ecommerce-kpi-dashboard.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/email-deliverability-warmup.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/email-list-growth-tactics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/email-marketing-ecommerce.html</loc>
@@ -2219,14 +2263,16 @@
   <url>
     <loc>https://kuajingtools.top/en/posts/facebook-ads-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/facebook-ads-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/facebook-ads-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freelance-invoice-payment-terms.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freelance-niche-portfolio.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freelance-platforms-guide.html</loc>
@@ -2234,19 +2280,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freelance-portfolio-case-study.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freelance-to-agency-transition.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/freight-cost-audit.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ga4-funnel-exploration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/gdpr-compliance-guide.html</loc>
@@ -2258,7 +2304,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/google-ads-negative-keywords.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/google-search-console-guide.html</loc>
@@ -2266,7 +2312,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/gpsr-eu-product-safety.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/growth-hacking-tactics.html</loc>
@@ -2274,23 +2320,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/hiring-first-va.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/import-duty-calculation-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/influencer-contract-terms.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/instagram-reels-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/inventory-forecasting-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/inventory-management-guide.html</loc>
@@ -2298,19 +2344,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/inventory-turnover-ratio.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/kdp-arc-readers.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/kdp-book-series-page.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/kdp-print-book-interior.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/keyword-research-guide.html</loc>
@@ -2318,39 +2364,43 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/landing-page-above-the-fold.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/linkedin-b2b-lead-generation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/live-streaming-ecommerce.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/live-streaming-ecommerce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/live-streaming-ecommerce.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/llc-for-ecommerce.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/llc-for-ecommerce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/llc-for-ecommerce.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/localization-beyond-translation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/loyalty-program-design.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/marketplace-review-request.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/multi-currency-payout-routing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/multi-currency-pricing-strategy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/mvp-validation-guide.html</loc>
@@ -2358,23 +2408,23 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/partnership-marketing-basics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/payment-gateway-approval-rate.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/paypal-account-limitation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/pinterest-marketing-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/podcast-for-product-brands.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/pricing-strategy-guide.html</loc>
@@ -2382,7 +2432,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/pricing-tiers-good-better-best.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/print-on-demand-guide.html</loc>
@@ -2390,27 +2440,27 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-compliance-electronics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-compliance-label-checklist.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-launch-checklist.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-page-copy-framework.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-photography-diy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-photography-lighting.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/product-research-methods.html</loc>
@@ -2422,11 +2472,11 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/refund-policy-that-converts.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/sales-tax-amazon-fba.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/schema-markup-guide.html</loc>
@@ -2435,54 +2485,56 @@
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-beginner-roadmap.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/seo-beginner-roadmap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/seo-beginner-roadmap.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-faceted-navigation.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-google-business-profile.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-image-file-naming.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-internal-link-anchor-text.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-pillar-page-template.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/seo-topic-clusters.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/sepa-direct-debit-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-b2b-companies.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-checkout-extensions.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-gift-cards.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-international-shipping.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-order-editing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-seo-guide.html</loc>
@@ -2494,7 +2546,7 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/shopify-store-speed-audit.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/short-video-script-guide.html</loc>
@@ -2502,19 +2554,19 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/social-proof-beyond-reviews.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/sop-documentation-ecommerce.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/stripe-radar-rules.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/subscription-box-economics.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/supplier-sourcing-guide.html</loc>
@@ -2526,42 +2578,46 @@
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/tiktok-ads-hook-formulas.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/tiktok-organic-content-plan.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/tiktok-shop-guide.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/tiktok-shop-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/tiktok-shop-guide.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/trade-show-lead-followup.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/ugc-content-rights.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/uk-vat-registration.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/uk-vat-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/uk-vat-registration.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/voice-of-customer-research.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/wholesale-line-sheet.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/wholesale-vs-retail-pricing.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/win-back-email-campaign.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
