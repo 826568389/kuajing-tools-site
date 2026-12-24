@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "亚马逊退货率控制：降低退货的五个动作", "description": "退货率高会侵蚀利润。本文讲清降低退货率的五个动作。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/amazon-return-rate-control.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "亚马逊退货率控制：降低退货的五个动作", "description": "亚马逊的退货率（Return Rate）直接影响利润：一次退货，损失的不只是货值，还有配送费、退货处理费、重新上架的成本。对低客单价产品，一次退货可能吃掉 3-5 单的利润。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/amazon-return-rate-control.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -358,7 +366,8 @@ img{max-width:100%;}
   <p>对长期合作的供应商，可以派 QC 驻厂或第三方验货（如 SGS 验货，约 $300/次），把问题拦在发货前。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/amazon-odr-metrics.html">亚马逊账号健康指标怎么看</a></li><li><a href="/posts/amazon-referral-fee.html">亚马逊佣金（Referral Fee</a></li><li><a href="/posts/amazon-review-manipulation-warning.html">收到亚马逊操纵评论警告怎么办</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -373,8 +382,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=亚马逊退货率控制：降低退货的五个动作&url=https://kuajingtools.top/posts/amazon-return-rate-control.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=亚马逊退货率控制：降低退货的五个动作&url=https://kuajingtools.top/posts/amazon-return-rate-control.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/amazon-referral-fee.html"><span class="pn-label">← 上一篇</span><span class="pn-title">亚马逊佣金（Referral Fee）怎么算：类目费率与常见误区</span></a><a class="pn-item pn-next" href="/posts/amazon-review-policy.html"><span class="pn-label">下一篇 →</span><span class="pn-title">亚马逊评论合规：哪些做法会被封号</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/amazon-referral-fee.html"><span class="pn-label">← 上一篇</span><span class="pn-title">亚马逊佣金（Referral Fee）怎么算：类目费率与常见误区</span></a><a class="pn-item pn-next" href="/posts/amazon-review-manipulation-warning.html"><span class="pn-label">下一篇 →</span><span class="pn-title">收到亚马逊操纵评论警告怎么办：原因与应对</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/allegro-poland-seller.html">Allegro 波兰开店：入驻、物流与运营要点</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kindle Unlimited 与 KDP Select：要不要加入", "description": "加入 KDP Select 能进 KU 借阅库，但有独家要求。本文讲清利弊与判断方法。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/kdp-ku-select.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "KDP"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kindle Unlimited 与 KDP Select：要不要加入", "description": "KDP Select 是亚马逊的一个可选计划：你把电子书在亚马逊独家销售 90 天，就能进入 Kindle Unlimited（KU）借阅库，读者可以免费借阅，你按「阅读页数」拿分成。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/kdp-ku-select.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "KDP"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -376,7 +384,8 @@ img{max-width:100%;}
   <p>另一个判断是「读者在哪」：如果你的读者主要是 Kindle 用户，KU 的价值大；如果读者分散在苹果、Kobo，全渠道更合适。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/kdp-author-platform.html">KDP 作者平台</a></li><li><a href="/posts/kdp-book-cover-design.html">KDP 封面设计</a></li><li><a href="/posts/kdp-book-description-copy.html">KDP 书籍描述</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>

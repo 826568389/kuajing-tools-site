@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Shopify 还是 WooCommerce：成本与运维对比", "description": "两大建站方案的对比。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/shopify-vs-woocommerce.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "独立站"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Shopify 还是 WooCommerce：成本与运维对比", "description": "Shopify 是 SaaS 建站平台：开箱即用、月费 $39 起、服务器和维护由平台负责。WooCommerce 是 WordPress 的电商插件：免费但要自己买主机、装插件、维护安全。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/shopify-vs-woocommerce.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "独立站"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -384,7 +392,8 @@ img{max-width:100%;}
   <p>三个问题答完，基本就定了。拿不准就先 Shopify 试水，跑通再考虑迁移。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/shopify-vs-wix.html">Shopify 与 Wix 对比</a></li><li><a href="/posts/shopify-wholesale-b2b.html">Shopify 批发业务</a></li><li><a href="/posts/shopify-wholesale.html">独立站批发业务</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -399,8 +408,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Shopify 还是 WooCommerce：成本与运维对比&url=https://kuajingtools.top/posts/shopify-vs-woocommerce.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Shopify 还是 WooCommerce：成本与运维对比&url=https://kuajingtools.top/posts/shopify-vs-woocommerce.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-upsell-cross-sell.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Shopify 追加销售：提升客单价的五种方式</span></a><a class="pn-item pn-next" href="/posts/shopify-wholesale.html"><span class="pn-label">下一篇 →</span><span class="pn-title">独立站批发业务：B2B 怎么开</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/shopify-vs-wix.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Shopify 与 Wix 对比：建站平台怎么选</span></a><a class="pn-item pn-next" href="/posts/shopify-wholesale.html"><span class="pn-label">下一篇 →</span><span class="pn-title">独立站批发业务：B2B 怎么开</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/klaviyo-vs-mailchimp.html">Klaviyo 与 Mailchimp 对比：独立站邮件工具怎么选</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

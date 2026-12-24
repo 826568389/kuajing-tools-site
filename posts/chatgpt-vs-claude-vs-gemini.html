@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT、Claude、Gemini 对比：跨境运营用哪个", "description": "三款主流 AI 助手在写作、翻译、数据分析上的差异，帮你按任务选择。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/chatgpt-vs-claude-vs-gemini.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "AI"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT、Claude、Gemini 对比：跨境运营用哪个", "description": "ChatGPT、Claude、Gemini 是跨境运营最常用的三款 AI 助手。没有绝对的最好，关键是按任务选。本文讲清能力对比、按场景选、成本与隐私等要点。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/chatgpt-vs-claude-vs-gemini.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "AI"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -317,7 +325,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>ChatGPT、Claude、Gemini 是跨境运营最常用的三款 <a href="/posts/ai-writing-tools.html">AI</a> 助手。没有绝对的最好，关键是按任务选。</p>
+<p>ChatGPT、Claude、Gemini 是跨境运营最常用的三款 <a href="/posts/ai-writing-tools.html">AI</a> 助手。没有绝对的最好，关键是按任务选。</p>
   <h2>一、能力对比</h2>
   <table>
     <tr><th>任务</th><th>更擅长的工具</th></tr>
@@ -355,7 +363,8 @@ img{max-width:100%;}
     <li>文案初稿用长文模型</li>
     <li>重要输出交叉验证</li>
   </ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -370,8 +379,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=ChatGPT、Claude、Gemini 对比：跨境运营用哪个&url=https://kuajingtools.top/posts/chatgpt-vs-claude-vs-gemini.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=ChatGPT、Claude、Gemini 对比：跨境运营用哪个&url=https://kuajingtools.top/posts/chatgpt-vs-claude-vs-gemini.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/chatgpt-shopping-optimization.html"><span class="pn-label">← 上一篇</span><span class="pn-title">ChatGPT 购物搜索优化：产品怎么被 AI 推荐</span></a><a class="pn-item pn-next" href="/posts/christmas-marketing.html"><span class="pn-label">下一篇 →</span><span class="pn-title">圣诞营销：选品、备货与投放的时间表</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/agentic-commerce-guide.html">代理电商（Agentic Commerce）是什么：AI 购物代理怎么改变流量入口</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent-product-data.html">给 AI 代理准备产品数据：属性、库存、价格 API</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "留存分析：用同期群看清用户质量", "description": "留存分析能揭示用户质量。本文讲清同期群分析的方法与应用。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/cohort-retention-analysis.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "数据"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "留存分析：用同期群看清用户质量", "description": "Cohort（同期群）分析是把用户按「首次购买时间」分组，看每组在之后每个月的留存/复购。它能回答「新客户质量是在变好还是变差」。本文讲清 Cohort 分析是什么、怎么做、分析流程等要点。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/cohort-retention-analysis.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "数据"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -365,7 +373,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=留存分析：用同期群看清用户质量&url=https://kuajingtools.top/posts/cohort-retention-analysis.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/cohort-analysis.html"><span class="pn-label">← 上一篇</span><span class="pn-title">同期群分析：看用户留存的变化</span></a><a class="pn-item pn-next" href="/posts/cold-email.html"><span class="pn-label">下一篇 →</span><span class="pn-title">冷邮件：怎么写出高回复率</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-tools.html">网站分析工具：Google Analytics 4 之外，还有哪些轻量选择</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/business-plan.html">商业计划：一页纸讲清你的生意</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-citation-tracking.html">怎么追踪品牌在 AI 回答里的引用</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-search-traffic-analytics.html">怎么在 GA4 里识别 AI 搜索流量</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "亚马逊 SP 广告：关键词与出价怎么设", "description": "SP 广告是亚马逊最常用的广告类型。本文讲清关键词分层与出价策略。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/amazon-sponsored-products.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "亚马逊 SP 广告：关键词与出价怎么设", "description": "Sponsored Products（SP）是亚马逊最基础的广告：按点击付费（CPC），广告出现在搜索结果页和商品详情页。本文讲清 SP 广告是什么，为什么新手先做它、四种匹配方式对比、新品广告的 4 周启动流程等要点。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/amazon-sponsored-products.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -362,7 +370,8 @@ img{max-width:100%;}
   <p>稳定期（4 周后）：把 70% 预算给手动精准（已验证的高转化词），30% 给自动广告（继续找新词）。这时候自动广告的角色从「主力」变成「探子」。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/amazon-review-manipulation-warning.html">收到亚马逊操纵评论警告怎么办</a></li><li><a href="/posts/amazon-review-policy.html">亚马逊评论合规</a></li><li><a href="/posts/amazon-seasonal.html">亚马逊旺季备货</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -378,7 +387,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=亚马逊 SP 广告：关键词与出价怎么设&url=https://kuajingtools.top/posts/amazon-sponsored-products.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/amazon-seasonal.html"><span class="pn-label">← 上一篇</span><span class="pn-title">亚马逊旺季备货：Prime Day 和黑五怎么准备</span></a><a class="pn-item pn-next" href="/posts/amazon-vat-eu.html"><span class="pn-label">下一篇 →</span><span class="pn-title">欧洲站 VAT：什么时候要注册，怎么申报</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/allegro-poland-seller.html">Allegro 波兰开店：入驻、物流与运营要点</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

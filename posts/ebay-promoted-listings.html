@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "eBay 推广商品（Promoted Listings）：费率与策略", "description": "eBay 的推广商品按成交付费。本文讲清费率设置、适用场景与优化方法。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/ebay-promoted-listings.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "eBay 推广商品（Promoted Listings）：费率与策略", "description": "eBay 的 Promoted Listings 让卖家为商品设置额外费率，成交后按比例付费。它不产生点击费用，只在卖出时收费，适合想要提升曝光又担心广告浪费的卖家。本文讲清计费方式、适用场景、优化方法等要点。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/ebay-promoted-listings.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -347,7 +355,8 @@ img{max-width:100%;}
   </ul>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/dcc-currency-conversion.html">DCC 动态货币转换</a></li><li><a href="/posts/dropshipping-guide.html">一件代发入门</a></li><li><a href="/posts/ebay-account-restricted.html">eBay 账号受限怎么办</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -362,8 +371,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=eBay 推广商品（Promoted Listings）：费率与策略&url=https://kuajingtools.top/posts/ebay-promoted-listings.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=eBay 推广商品（Promoted Listings）：费率与策略&url=https://kuajingtools.top/posts/ebay-promoted-listings.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/ebay-cross-border.html"><span class="pn-label">← 上一篇</span><span class="pn-title">eBay 跨境卖货：老平台的流量红利还在吗</span></a><a class="pn-item pn-next" href="/posts/ecommerce-unit-economics.html"><span class="pn-label">下一篇 →</span><span class="pn-title">单位经济模型：每一单到底赚不赚钱</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/ebay-item-not-received-case.html"><span class="pn-label">← 上一篇</span><span class="pn-title">eBay 未收到货纠纷（INR）怎么处理：流程与举证</span></a><a class="pn-item pn-next" href="/posts/ecommerce-unit-economics.html"><span class="pn-label">下一篇 →</span><span class="pn-title">单位经济模型：每一单到底赚不赚钱</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/allegro-poland-seller.html">Allegro 波兰开店：入驻、物流与运营要点</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

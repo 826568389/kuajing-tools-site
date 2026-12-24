@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "404 与重定向管理：别让流量白白流失", "description": "改版或下架产品后，旧链接会失效。本文讲清 404 处理与重定向规则。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/seo-404-redirect-management.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "SEO"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "404 与重定向管理：别让流量白白流失", "description": "404 是「页面不存在」，重定向（301）是「旧地址永久指向新地址」。两者处理错了，会直接损失已有流量：一个有 500 次/月访问的旧页面被删掉，如果没做 301，这 500 次访问就变成 404，排名也会在几周内消失。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/seo-404-redirect-management.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "SEO"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -366,8 +374,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=404 与重定向管理：别让流量白白流失&url=https://kuajingtools.top/posts/seo-404-redirect-management.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=404 与重定向管理：别让流量白白流失&url=https://kuajingtools.top/posts/seo-404-redirect-management.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/schema-markup.html"><span class="pn-label">← 上一篇</span><span class="pn-title">结构化数据：让搜索结果更好看</span></a><a class="pn-item pn-next" href="/posts/seo-ai-search.html"><span class="pn-label">下一篇 →</span><span class="pn-title">AI 搜索时代：内容怎么被 AI 引用</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/backlink-building.html">外链建设：10 种安全获取外链的方法</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/sea-local-wallet-payment.html"><span class="pn-label">← 上一篇</span><span class="pn-title">东南亚本地钱包收款：GrabPay、GoPay、DANA 怎么接</span></a><a class="pn-item pn-next" href="/posts/seo-ai-search.html"><span class="pn-label">下一篇 →</span><span class="pn-title">AI 搜索时代：内容怎么被 AI 引用</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">SEO</span><a href="/posts/aeo-answer-engine-optimization.html">AEO 答案引擎优化：从关键词到问题</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-keyword-clustering.html">AI 关键词聚类：把上千个词整理成内容地图</a></div><div class="related-item"><span class="tag">SEO</span><a href="/posts/ai-seo-content-brief.html">用 AI 生成内容大纲：SEO 内容简报怎么做</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

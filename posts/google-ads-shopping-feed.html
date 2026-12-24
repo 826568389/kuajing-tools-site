@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Google Shopping Feed 优化：产品数据决定效果", "description": "购物广告的效果取决于产品数据。本文讲清 Feed 优化要点。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/google-ads-shopping-feed.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "广告"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Google Shopping Feed 优化：产品数据决定效果", "description": "Google Shopping 的广告靠「商品 Feed」驱动：你把产品信息（标题、描述、图片、价格、GTIN）上传到 Google Merchant Center，Google 自动匹配搜索词展示。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/google-ads-shopping-feed.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "广告"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -359,7 +367,8 @@ img{max-width:100%;}
     <li>价格必须与落地页一致</li>
     <li>按影响商品数排序处理</li>
   </ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -374,8 +383,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Google Shopping Feed 优化：产品数据决定效果&url=https://kuajingtools.top/posts/google-ads-shopping-feed.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Google Shopping Feed 优化：产品数据决定效果&url=https://kuajingtools.top/posts/google-ads-shopping-feed.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/google-ads-responsive-search-ads.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Google 自适应搜索广告（RSA）：素材怎么配</span></a><a class="pn-item pn-next" href="/posts/google-search-console.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Google Search Console 使用指南</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">广告</span><a href="/posts/ad-creative-testing-framework.html">广告素材测试框架：怎么测才不浪费预算</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-budget-allocation.html">广告预算分配：新账户怎么花钱</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-landing-page.html">广告落地页：和广告一致才有效</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/google-ads-responsive-search-ads.html"><span class="pn-label">← 上一篇</span><span class="pn-title">Google 自适应搜索广告（RSA）：素材怎么配</span></a><a class="pn-item pn-next" href="/posts/google-ai-mode-ecommerce.html"><span class="pn-label">下一篇 →</span><span class="pn-title">Google AI Mode 电商：搜索变成对话后怎么获客</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">广告</span><a href="/posts/acos-tacos-calculation.html">ACOS 与 TACOS 怎么算：亚马逊广告的两个核心指标</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ad-creative-testing-framework.html">广告素材测试框架：怎么测才不浪费预算</a></div><div class="related-item"><span class="tag">广告</span><a href="/posts/ads-budget-allocation.html">广告预算分配：新账户怎么花钱</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

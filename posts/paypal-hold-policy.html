@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "PayPal 资金预留怎么办：原因、解冻与预防", "description": "讲清 PayPal 资金预留（Hold）的常见触发原因、申诉材料与日常预防做法，帮卖家尽快恢复现金流。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/paypal-hold-policy.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "PayPal 资金预留怎么办：原因、解冻与预防", "description": "PayPal 资金预留是跨境卖家最常遇到的突发状况之一：货已经发了，钱却卡在账户里动不了。它并不等于封号，多数情况下只要按要求补充资料，资金会在规定时间内释放。本文讲清资金预留的常见原因、处理步骤、常见材料清单等要点。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/paypal-hold-policy.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "跨境"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -346,7 +354,8 @@ img{max-width:100%;}
   <p>如果预留超过承诺时限仍未释放，可以通过后台消息或客服电话再次确认进度，并说明你的业务与订单情况。态度专业、材料齐全，通常比反复催促更有效。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/local-payment-methods-guide.html">本地支付方式指南</a></li><li><a href="/posts/mercado-libre-advanced.html">美客多（Mercado Libre）</a></li><li><a href="/posts/mercado-libre.html">Mercado Libre 拉美电商</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -361,8 +370,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=PayPal 资金预留怎么办：原因、解冻与预防&url=https://kuajingtools.top/posts/paypal-hold-policy.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=PayPal 资金预留怎么办：原因、解冻与预防&url=https://kuajingtools.top/posts/paypal-hold-policy.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/paypal-account-limited.html"><span class="pn-label">← 上一篇</span><span class="pn-title">PayPal 账户受限（Limited）怎么解除：原因与材料</span></a><a class="pn-item pn-next" href="/posts/podcast-launch-guide.html"><span class="pn-label">下一篇 →</span><span class="pn-title">播客起号指南：从 0 到 1000 订阅的完整路径</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-account-health.html">亚马逊账号健康度：指标怎么看、异常怎么救</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/paypal-dispute-claim-resolution.html"><span class="pn-label">← 上一篇</span><span class="pn-title">PayPal 争议处理：开案、举证与升级流程</span></a><a class="pn-item pn-next" href="/posts/peak-season-logistics-planning.html"><span class="pn-label">下一篇 →</span><span class="pn-title">旺季物流规划：备货节奏、锁舱与应急预案</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">跨境</span><a href="/posts/airwallex-account-guide.html">Airwallex 空中云汇账户：多币种收款与换汇实操</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/allegro-poland-seller.html">Allegro 波兰开店：入驻、物流与运营要点</a></div><div class="related-item"><span class="tag">跨境</span><a href="/posts/amazon-a-plus-content.html">亚马逊 A+ 页面：模块选择与内容规划</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

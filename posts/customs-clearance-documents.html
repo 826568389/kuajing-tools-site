@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "跨境清关单据清单：商业发票、装箱单与原产地证", "description": "整理出口与进口清关常用单据，说明每份单据的关键字段与常见填写错误。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/customs-clearance-documents.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "物流"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "跨境清关单据清单：商业发票、装箱单与原产地证", "description": "清关延误十有八九出在单据上。品名描述模糊、申报价值不符、单据之间数据打架，都会触发查验。把单据做规范，是最省钱的提速方式。本文讲清常用单据、常见填写错误、实操补充等要点。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/customs-clearance-documents.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "物流"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -317,7 +325,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p><a href="/posts/customs-clearance.html">清关</a>延误十有八九出在单据上。品名描述模糊、申报价值不符、单据之间数据打架，都会触发查验。把单据做规范，是最省钱的提速方式。</p>
+<p><a href="/posts/customs-clearance.html">清关</a>延误十有八九出在单据上。品名描述模糊、申报价值不符、单据之间数据打架，都会触发查验。把单据做规范，是最省钱的提速方式。</p>
   <h2>一、常用单据</h2>
   <table>
     <tr><th>单据</th><th>作用</th><th>关键字段</th></tr>
@@ -349,7 +357,8 @@ img{max-width:100%;}
     <li>装箱单写清件数与重量</li>
     <li>原产地证用于协定税率</li>
   </ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -364,7 +373,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=跨境清关单据清单：商业发票、装箱单与原产地证&url=https://kuajingtools.top/posts/customs-clearance-documents.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=跨境清关单据清单：商业发票、装箱单与原产地证&url=https://kuajingtools.top/posts/customs-clearance-documents.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/customs-clearance.html"><span class="pn-label">← 上一篇</span><span class="pn-title">清关入门：报关、关税与常见卡关原因</span></a><a class="pn-item pn-next" href="/posts/dangerous-goods-shipping.html"><span class="pn-label">下一篇 →</span><span class="pn-title">跨境危险品判断：哪些商品属于敏感货或危险品</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">物流</span><a href="/posts/battery-logistics-compliance.html">带电产品跨境物流：UN38.3、MSDS 与运输鉴定怎么做</a></div><div class="related-item"><span class="tag">物流</span><a href="/posts/dangerous-goods-shipping.html">跨境危险品判断：哪些商品属于敏感货或危险品</a></div><div class="related-item"><span class="tag">物流</span><a href="/posts/fba-inbound-requirements.html">FBA 入仓要求与常见拒收原因：发货前逐项核对</a></div></div></section>
   
   <div class="cta">

@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "商业计划：一页纸讲清你的生意", "description": "一页商业计划。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/business-plan.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "数据"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "商业计划：一页纸讲清你的生意", "description": "商业计划书（Business Plan）不是「给投资人看的作业」，而是「帮自己把生意想清楚的工具」。写的过程比写出来的文档更重要——很多人在写「目标客户」那一栏时才发现，自己从来没认真想过客户是谁。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/business-plan.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "数据"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -351,7 +359,8 @@ img{max-width:100%;}
   <p>另外，融资前一定要重写一遍。投资人看的是「你现在做什么」，不是「你三年前想做什么」。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/ai-citation-tracking.html">怎么追踪品牌在 AI 回答里的引用</a></li><li><a href="/posts/ai-search-traffic-analytics.html">怎么在 GA4 里识别 AI 搜索流</a></li><li><a href="/posts/analytics-setup.html">数据分析入门</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -366,8 +375,8 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=商业计划：一页纸讲清你的生意&url=https://kuajingtools.top/posts/business-plan.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=商业计划：一页纸讲清你的生意&url=https://kuajingtools.top/posts/business-plan.html" target="_blank" rel="noopener">微博</a>
   </div>
-  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/business-license.html"><span class="pn-label">← 上一篇</span><span class="pn-title">跨境营业执照：个体户还是公司</span></a><a class="pn-item pn-next" href="/posts/california-prop65.html"><span class="pn-label">下一篇 →</span><span class="pn-title">加州 65 号提案：警示标签与合规要点</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-tools.html">网站分析工具：Google Analytics 4 之外，还有哪些轻量选择</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/cash-flow.html">现金流管理：跨境卖家怎么不差钱</a></div></div></section>
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/business-license.html"><span class="pn-label">← 上一篇</span><span class="pn-title">跨境营业执照：个体户还是公司</span></a><a class="pn-item pn-next" href="/posts/california-packaging-law.html"><span class="pn-label">下一篇 →</span><span class="pn-title">加州包装与回收法规：卖家合规要点</span></a></nav>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-citation-tracking.html">怎么追踪品牌在 AI 回答里的引用</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-search-traffic-analytics.html">怎么在 GA4 里识别 AI 搜索流量</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/ar-product-viewer.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ar-product-viewer.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ar-product-viewer.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -72,6 +73,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -297,6 +305,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -316,8 +325,9 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/ar-product-viewer.html">Read in English →</a></p>
 
-  <p>AR 产品预览让用户在手机上把产品「放到」自己的房间里看。它对家具、家居、家电这类「尺寸敏感」的品类效果最明显，能显著降低因尺寸不符导致的退货。</p>
+<p>AR 产品预览让用户在手机上把产品「放到」自己的房间里看。它对家具、家居、家电这类「尺寸敏感」的品类效果最明显，能显著降低因尺寸不符导致的退货。</p>
   <h2>一、实现方式</h2>
   <table>
     <tr><th>方式</th><th>成本</th><th>适合</th></tr>
@@ -349,7 +359,8 @@ img{max-width:100%;}
     <li>对比使用与未使用两组用户，观察四周</li>
     <li>退货率没降先查模型尺寸是否准确</li>
   </ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -364,7 +375,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=AR 产品预览：3D 与 AR 怎么提升转化&url=https://kuajingtools.top/posts/ar-product-viewer.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=AR 产品预览：3D 与 AR 怎么提升转化&url=https://kuajingtools.top/posts/ar-product-viewer.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/anti-money-laundering-kyc.html"><span class="pn-label">← 上一篇</span><span class="pn-title">跨境收款 KYC：为什么会被要求补充资料</span></a><a class="pn-item pn-next" href="/posts/australia-gst-registration.html"><span class="pn-label">下一篇 →</span><span class="pn-title">澳洲 GST 注册与申报：跨境卖家需要知道的事</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">转化</span><a href="/posts/ab-testing.html">A/B 测试入门：怎么测才有效</a></div><div class="related-item"><span class="tag">转化</span><a href="/posts/cro-checklist.html">转化率优化清单：20 个能立刻改的点</a></div><div class="related-item"><span class="tag">转化</span><a href="/posts/cro-homepage-optimization.html">首页转化优化：访客三秒内要知道什么</a></div></div></section>
   
   <div class="cta">

@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/meta-conversions-api.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/meta-conversions-api.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/meta-conversions-api.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -72,6 +73,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -297,6 +305,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -316,8 +325,9 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/meta-conversions-api.html">Read in English →</a></p>
 
-  <p>iOS 隐私政策与浏览器 cookie 限制之后，只靠浏览器<a href="/posts/facebook-pixel.html">像素</a>回传事件，数据会大量丢失。Meta Conversions API（CAPI）让服务器直接把事件发给 Meta，和像素互补。</p>
+<p>iOS 隐私政策与浏览器 cookie 限制之后，只靠浏览器<a href="/posts/facebook-pixel.html">像素</a>回传事件，数据会大量丢失。Meta Conversions API（CAPI）让服务器直接把事件发给 Meta，和像素互补。</p>
   <h2>一、CAPI 和像素的区别</h2>
   <table>
     <tr><th>维度</th><th>像素</th><th>CAPI</th></tr>
@@ -359,7 +369,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Meta Conversions API 与服务器端追踪：怎么配&url=https://kuajingtools.top/posts/meta-conversions-api.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Meta Conversions API 与服务器端追踪：怎么配&url=https://kuajingtools.top/posts/meta-conversions-api.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/mercado-libre-advanced.html"><span class="pn-label">← 上一篇</span><span class="pn-title">美客多（Mercado Libre）进阶运营：广告、促销与物流</span></a><a class="pn-item pn-next" href="/posts/mexico-rfc-tax-id.html"><span class="pn-label">下一篇 →</span><span class="pn-title">墨西哥 RFC 税号：跨境卖家注册与使用指南</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-citation-tracking.html">怎么追踪品牌在 AI 回答里的引用</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/ai-search-traffic-analytics.html">怎么在 GA4 里识别 AI 搜索流量</a></div><div class="related-item"><span class="tag">数据</span><a href="/posts/analytics-setup.html">数据分析入门：GA4 怎么装、看什么</a></div></div></section>
   
   <div class="cta">

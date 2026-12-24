@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "美国销售税各州差异：什么时候需要注册和代收", "description": "解释美国销售税的经济关联规则、各州税率差异与平台代扣代缴机制，帮卖家判断自己是否需要注册税号。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/us-sales-tax-by-state.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "合规"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "美国销售税各州差异：什么时候需要注册和代收", "description": "美国没有统一的增值税，销售税由各州自行规定。卖家最关心的问题是：我到底要不要注册、要不要自己收税。答案取决于销售额、订单量和平台是否代扣。本文讲清经济关联的基本逻辑、平台代扣的影响、常见误区等要点。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/us-sales-tax-by-state.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "合规"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -317,7 +325,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>美国没有统一的增值税，销售税由各州自行规定。卖家最关心的问题是：我到底要不要注册、要不要自己收税。答案取决于销售额、订单量和<a href="/posts/amazon-vat-eu.html">平台</a>是否代扣。</p>
+<p>美国没有统一的增值税，销售税由各州自行规定。卖家最关心的问题是：我到底要不要注册、要不要自己收税。答案取决于销售额、订单量和<a href="/posts/amazon-vat-eu.html">平台</a>是否代扣。</p>
   <h2>一、经济关联的基本逻辑</h2>
   <p>当卖家在某个州的销售额或订单量超过该州设定的门槛时，就构成经济关联，需要在该州注册并代收销售税。不同州的门槛不同，常见的是按销售额或交易笔数二选一。具体数值以各州<a href="/posts/us-sales-tax-nexus.html">税务</a>部门最新公告为准。</p>
   <h2>二、平台代扣的影响</h2>
@@ -357,7 +365,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=美国销售税各州差异：什么时候需要注册和代收&url=https://kuajingtools.top/posts/us-sales-tax-by-state.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=美国销售税各州差异：什么时候需要注册和代收&url=https://kuajingtools.top/posts/us-sales-tax-by-state.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/us-llc-tax-obligations.html"><span class="pn-label">← 上一篇</span><span class="pn-title">美国 LLC 的税务义务：联邦、州与申报要点</span></a><a class="pn-item pn-next" href="/posts/us-sales-tax-nexus.html"><span class="pn-label">下一篇 →</span><span class="pn-title">美国销售税 Nexus：跨境卖家什么时候需要注册缴税</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">合规</span><a href="/posts/ai-content-policy.html">AI 内容与平台政策：哪些能做，哪些会被罚</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-dumping-duty.html">反倾销税入门：跨境卖家如何判断风险</a></div><div class="related-item"><span class="tag">合规</span><a href="/posts/anti-money-laundering-kyc.html">跨境收款 KYC：为什么会被要求补充资料</a></div></div></section>
   
   <div class="cta">

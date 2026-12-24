@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI 客服落地：从 FAQ 到工单自动分派", "description": "AI 客服的落地路径与效果评估。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/customer-support-ai.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "AI"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI 客服落地：从 FAQ 到工单自动分派", "description": "跨境客服的痛点是「时差 + 语言 + 重复」。美国客户凌晨发来的问题，中国团队第二天才看到；一个「我的包裹到哪了」的问题，每天要回答几十遍。本文讲清 AI 客服能解决什么问题、AI 客服的三种形态、怎么搭建等要点。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/customer-support-ai.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "AI"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -353,7 +361,8 @@ img{max-width:100%;}
   <p>建议：核心的 20 个问答，人工翻译成英语和西班牙语（覆盖美国市场 80% 的用户），其他语言靠 AI 自动翻译。</p>
 <h2>延伸阅读</h2>
 <ul><li><a href="/posts/ai-shopping-feed-optimization.html">产品 Feed 的 AI 可读性优化</a></li><li><a href="/posts/ai-translation-quality-check.html">AI 翻译质量检查</a></li><li><a href="/posts/ai-translation.html">AI 翻译</a></li></ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -369,7 +378,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=AI 客服落地：从 FAQ 到工单自动分派&url=https://kuajingtools.top/posts/customer-support-ai.html" target="_blank" rel="noopener">微博</a>
   </div>
   <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/customer-research.html"><span class="pn-label">← 上一篇</span><span class="pn-title">用户调研：怎么问出真实需求</span></a><a class="pn-item pn-next" href="/posts/customs-clearance.html"><span class="pn-label">下一篇 →</span><span class="pn-title">清关入门：报关、关税与常见卡关原因</span></a></nav>
-  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent.html">AI Agent：能自动干活的智能体</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-copywriting.html">AI 文案工具：写广告语和产品描述</a></div></div></section>
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">AI</span><a href="/posts/agentic-commerce-guide.html">代理电商（Agentic Commerce）是什么：AI 购物代理怎么改变流量入口</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-ad-creative-generation.html">AI 广告素材生成：效率提升与质量把关</a></div><div class="related-item"><span class="tag">AI</span><a href="/posts/ai-agent-product-data.html">给 AI 代理准备产品数据：属性、库存、价格 API</a></div></div></section>
   
   <div class="cta">
     <h3>想第一时间看到新内容？</h3>

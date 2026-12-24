@@ -72,6 +72,13 @@ img{max-width:100%;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
 .hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
 .hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
 .hero .stat span{font-size:13px;color:var(--muted);}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
@@ -286,7 +293,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Klaviyo 与 Mailchimp 对比：独立站邮件工具怎么选", "description": "两款主流邮件营销工具在自动化、电商集成与价格上的差异，帮你按阶段选型。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/klaviyo-vs-mailchimp.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "独立站"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Klaviyo 与 Mailchimp 对比：独立站邮件工具怎么选", "description": "邮件营销是独立站复购的核心渠道。Klaviyo 和 Mailchimp 是最常见的两个选择，前者偏电商深度，后者偏通用易用。本文讲清核心差异、价格逻辑、怎么选等要点。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/klaviyo-vs-mailchimp.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "独立站"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -297,6 +304,7 @@ img{max-width:100%;}
     <nav class="site-nav" id="siteNav">
       <a href="/">首页</a>
       <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
       <a href="/about.html">关于我们</a>
       <a href="/author.html">编辑部</a>
       <a class="lang-switch" href="/en/">EN</a>
@@ -317,7 +325,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p><a href="/posts/email-marketing-tools.html">邮件</a>营销是独立站复购的核心渠道。Klaviyo 和 Mailchimp 是最常见的两个选择，前者偏电商深度，后者偏通用易用。</p>
+<p><a href="/posts/email-marketing-tools.html">邮件</a>营销是独立站复购的核心渠道。Klaviyo 和 Mailchimp 是最常见的两个选择，前者偏电商深度，后者偏通用易用。</p>
   <h2>一、核心差异</h2>
   <table>
     <tr><th>维度</th><th>Klaviyo</th><th>Mailchimp</th></tr>
@@ -354,7 +362,8 @@ img{max-width:100%;}
     <li>月订单过百再迁 Klaviyo</li>
     <li>迁移时保留历史数据</li>
   </ul>
-</article>
+
+    </article>
     <aside class="article-aside">
     <div class="toc" id="toc">
       <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
@@ -369,7 +378,7 @@ img{max-width:100%;}
     <a class="share-btn" href="https://twitter.com/intent/tweet?text=Klaviyo 与 Mailchimp 对比：独立站邮件工具怎么选&url=https://kuajingtools.top/posts/klaviyo-vs-mailchimp.html" target="_blank" rel="noopener">X / Twitter</a>
     <a class="share-btn" href="https://service.weibo.com/share/share.php?title=Klaviyo 与 Mailchimp 对比：独立站邮件工具怎么选&url=https://kuajingtools.top/posts/klaviyo-vs-mailchimp.html" target="_blank" rel="noopener">微博</a>
   </div>
-  
+  <nav class="prevnext"><a class="pn-item pn-prev" href="/posts/keyword-research.html"><span class="pn-label">← 上一篇</span><span class="pn-title">关键词研究实操：怎么找到「有搜索量、竞争低」的词</span></a><a class="pn-item pn-next" href="/posts/kpi-system.html"><span class="pn-label">下一篇 →</span><span class="pn-title">KPI 体系：团队该考核什么</span></a></nav>
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">独立站</span><a href="/posts/bigcommerce-vs-shopify.html">BigCommerce 与 Shopify 对比：谁更适合你</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/independent-site-traffic.html">独立站流量从哪来：五种获客渠道成本对比</a></div><div class="related-item"><span class="tag">独立站</span><a href="/posts/shopify-abandoned-cart.html">弃单挽回：邮件、短信与弹窗的组合</a></div></div></section>
   
   <div class="cta">
