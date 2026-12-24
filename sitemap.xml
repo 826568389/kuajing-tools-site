@@ -2403,6 +2403,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-animation-guide.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/posts/threejs-ar-webxr.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-ar-webxr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-ar-webxr.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/posts/threejs-buffergeometry-index.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-buffergeometry-index.html"/>
@@ -2413,6 +2419,12 @@
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-camera-controls.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-camera-controls.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-canvas-texture.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-canvas-texture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-canvas-texture.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/threejs-common-errors.html</loc>
@@ -2457,6 +2469,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-lighting-materials.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/posts/threejs-line-fat.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-line-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-line-fat.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-loading-progress.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-loading-progress.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-loading-progress.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/posts/threejs-material-defaults.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-material-defaults.html"/>
@@ -2475,10 +2499,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-orbitcontrols-defaults.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/posts/threejs-outline-highlight.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-outline-highlight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-outline-highlight.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/posts/threejs-performance-optimization.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-performance-optimization.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-performance-optimization.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-points-particles.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-points-particles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-points-particles.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-postprocessing-bloom.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-postprocessing-bloom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-postprocessing-bloom.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/threejs-product-configurator.html</loc>
@@ -2499,6 +2541,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/posts/threejs-rounded-box.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-rounded-box.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-rounded-box.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/posts/threejs-shopify-integration.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-shopify-integration.html"/>
@@ -2509,6 +2557,18 @@
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-source-code-map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-source-code-map.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-text-3d.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-text-3d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-text-3d.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/posts/threejs-transform-controls.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-transform-controls.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-transform-controls.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/posts/threejs-upgrade-checklist.html</loc>
@@ -3607,6 +3667,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-animation-guide.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-ar-webxr.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-ar-webxr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-ar-webxr.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/en/posts/threejs-buffergeometry-index.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-buffergeometry-index.html"/>
@@ -3617,6 +3683,12 @@
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-camera-controls.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-camera-controls.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-canvas-texture.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-canvas-texture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-canvas-texture.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/threejs-common-errors.html</loc>
@@ -3661,6 +3733,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-lighting-materials.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-line-fat.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-line-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-line-fat.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-loading-progress.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-loading-progress.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-loading-progress.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/en/posts/threejs-material-defaults.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-material-defaults.html"/>
@@ -3679,10 +3763,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-orbitcontrols-defaults.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-outline-highlight.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-outline-highlight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-outline-highlight.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/en/posts/threejs-performance-optimization.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-performance-optimization.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-performance-optimization.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-points-particles.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-points-particles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-points-particles.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-postprocessing-bloom.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-postprocessing-bloom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-postprocessing-bloom.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/threejs-product-configurator.html</loc>
@@ -3703,6 +3805,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html"/>
   </url>
   <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-rounded-box.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-rounded-box.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-rounded-box.html"/>
+  </url>
+  <url>
     <loc>https://kuajingtools.top/en/posts/threejs-shopify-integration.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-shopify-integration.html"/>
@@ -3713,6 +3821,18 @@
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-source-code-map.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-source-code-map.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-text-3d.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-text-3d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-text-3d.html"/>
+  </url>
+  <url>
+    <loc>https://kuajingtools.top/en/posts/threejs-transform-controls.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/threejs-transform-controls.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/threejs-transform-controls.html"/>
   </url>
   <url>
     <loc>https://kuajingtools.top/en/posts/threejs-upgrade-checklist.html</loc>

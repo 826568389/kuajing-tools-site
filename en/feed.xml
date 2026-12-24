@@ -176,6 +176,20 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>Three.js TransformControls: Drag to Move, Rotate and Scale Objects</title>
+<link>https://kuajingtools.top/en/posts/threejs-transform-controls.html</link>
+<guid>https://kuajingtools.top/en/posts/threejs-transform-controls.html</guid>
+<description>Want to drag, rotate and scale objects in a 3D scene? TransformControls provides ready-made handles. Here is usage, the source methods, and resolving the conflict with OrbitControls.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>3D Text in Three.js: TextGeometry and FontLoader</title>
+<link>https://kuajingtools.top/en/posts/threejs-text-3d.html</link>
+<guid>https://kuajingtools.top/en/posts/threejs-text-3d.html</guid>
+<description>Need text inside a 3D scene? Here is TextGeometry, how to load a typeface JSON font, the defaults in the source, and how it compares with HTML overlays.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>Reading the Three.js Source: Where to Start in r170</title>
 <link>https://kuajingtools.top/en/posts/threejs-source-code-map.html</link>
 <guid>https://kuajingtools.top/en/posts/threejs-source-code-map.html</guid>
@@ -190,31 +204,17 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>Rounded Boxes in Three.js: RoundedBoxGeometry Parameters and Source Details</title>
+<link>https://kuajingtools.top/en/posts/threejs-rounded-box.html</link>
+<guid>https://kuajingtools.top/en/posts/threejs-rounded-box.html</guid>
+<description>The most common product shape is a box with rounded corners. Here is RoundedBoxGeometry, how the source handles segments and radius, and when to use it over BoxGeometry.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>Three.js Picking: Clickable Model Parts and HTML Hotspot Labels</title>
 <link>https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html</link>
 <guid>https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html</guid>
 <description>A 3D viewer that only rotates is half a product. Here is how Raycaster works, how to detect which part was clicked, how to position HTML hotspots, and what changes on mobile.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Three.js r170: WebGL vs WebGPU Builds, Size and When to Choose</title>
-<link>https://kuajingtools.top/en/posts/threejs-r170-webgpu.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-r170-webgpu.html</guid>
-<description>r170 ships both WebGL and WebGPU builds. Here is how they compare in size (675KB vs 800KB minified), structure and use case, so you can pick the right one.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Building a Three.js Product Configurator: Colour, Material and Size Switching</title>
-<link>https://kuajingtools.top/en/posts/threejs-product-configurator.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-product-configurator.html</guid>
-<description>A 3D configurator lets shoppers change colour, finish and size themselves. Here is how to name parts, swap materials in code, map options to SKUs and connect to the cart.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Three.js Performance: Eight Ways to Keep Mobile at 30 FPS</title>
-<link>https://kuajingtools.top/en/posts/threejs-performance-optimization.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-performance-optimization.html</guid>
-<description>A 3D page that runs smoothly on a laptop can crawl on a phone. Here are eight practical fixes ordered by return on effort, from pixel ratio to disposal.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>
