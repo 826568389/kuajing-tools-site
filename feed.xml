@@ -8,6 +8,13 @@
 <lastBuildDate>2026-12-20</lastBuildDate>
 <atom:link href="https://kuajingtools.top/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Zoho Inventory 评测：多仓、多平台订单与库存同步能力</title>
+<link>https://kuajingtools.top/posts/zoho-inventory.html</link>
+<guid>https://kuajingtools.top/posts/zoho-inventory.html</guid>
+<description>评测 Zoho Inventory 在多渠道订单同步、批次序列号、库存调拨与报表能力上的表现，并说明它与跨境卖家的适配点。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>知乎引流实操：回答、文章、想法，哪个渠道转化最好</title>
 <link>https://kuajingtools.top/posts/zhihu-traffic.html</link>
 <guid>https://kuajingtools.top/posts/zhihu-traffic.html</guid>
@@ -36,10 +43,31 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>YouTube 频道变现门槛、收入构成与内容策略</title>
+<link>https://kuajingtools.top/posts/youtube-monetization.html</link>
+<guid>https://kuajingtools.top/posts/youtube-monetization.html</guid>
+<description>梳理 YouTube 合作伙伴计划的申请条件、YPP 与 MPP 的差异、收入来源结构，并给出小频道达到变现门槛的内容与投放策略。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>YouTube Shopping 广告：视频到商品页的转化链路</title>
+<link>https://kuajingtools.top/posts/youtube-ads-shopping.html</link>
+<guid>https://kuajingtools.top/posts/youtube-ads-shopping.html</guid>
+<description>说明 YouTube 购物广告的素材要求、落地路径设计，以及如何评估视频广告在长决策周期商品上的价值。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>小红书起号：新号前 30 天该做什么</title>
 <link>https://kuajingtools.top/posts/xiaohongshu-operations.html</link>
 <guid>https://kuajingtools.top/posts/xiaohongshu-operations.html</guid>
 <description>小红书是「内容推荐 + 搜索」双驱动的平台。新号没有粉丝基础，靠的是「内容被推荐」和「被搜索到」。所以起号阶段的核心是：发对内容、被推荐、被搜到。本文讲清小红书起号的逻辑、前 30 天的节奏、账号定位怎么定等要点。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>WooCommerce 订阅插件选型：续订、试用与会员场景</title>
+<link>https://kuajingtools.top/posts/woocommerce-subscriptions.html</link>
+<guid>https://kuajingtools.top/posts/woocommerce-subscriptions.html</guid>
+<description>对比主流 WooCommerce 订阅方案在订阅周期、试用、续订邮件与支付失败重试方面的能力，给出选型判断标准。</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
@@ -183,38 +211,10 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
-<title>Upwork 提案模板：提高中标率的写法</title>
-<link>https://kuajingtools.top/posts/upwork-proposal-template.html</link>
-<guid>https://kuajingtools.top/posts/upwork-proposal-template.html</guid>
-<description>客户发一个职位，平均收到 20-50 份提案。他只会看前 3 行——如果前 3 行是「Dear Sir, I am a professional designer with 5 years experience」，直接跳。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Upwork 接单：Profile 和提案怎么写</title>
-<link>https://kuajingtools.top/posts/upwork-profile.html</link>
-<guid>https://kuajingtools.top/posts/upwork-profile.html</guid>
-<description>在 Upwork，客户看到你的资料只有 10 秒。他看三样：标题（你是做什么的）、简介前两句（你能解决什么问题）、评价（别人信不信你）。本文讲清 Upwork 资料为什么决定接单、资料结构、优化步骤等要点。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>美国 UL 认证：电气产品安全测试怎么准备</title>
-<link>https://kuajingtools.top/posts/ul-certification-guide.html</link>
-<guid>https://kuajingtools.top/posts/ul-certification-guide.html</guid>
-<description>UL 认证在美国市场有很高的认可度，虽然多数品类并非法律强制，但大型渠道和平台常把它作为上架要求。提前了解流程，能少走弯路。本文讲清 UL 认证的性质、适用产品、流程与费用影响因素等要点。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>英国 UKCA 标志：适用范围与过渡期安排</title>
-<link>https://kuajingtools.top/posts/ukca-mark-guide.html</link>
-<guid>https://kuajingtools.top/posts/ukca-mark-guide.html</guid>
-<description>英国脱欧后推出了 UKCA 标志，用于替代部分产品的 CE 标志。很多卖家关心的是：现在还能不能用 CE，什么时候必须换。本文讲清适用范围、与 CE 的关系、办理要点等要点。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>英国 VAT 注册：什么时候必须注册、怎么申报</title>
-<link>https://kuajingtools.top/posts/uk-vat-registration.html</link>
-<guid>https://kuajingtools.top/posts/uk-vat-registration.html</guid>
-<description>英国脱欧后，VAT 规则对跨境卖家有单独要求。只要向英国消费者销售商品并存储在英国的库存，通常就需要注册英国 VAT。本文讲清什么时候必须注册、注册需要什么、申报周期与税率等要点。</description>
+<title>美国 CPSC 召回应对：产品责任与召回处理流程</title>
+<link>https://kuajingtools.top/posts/us-cpsc-recall.html</link>
+<guid>https://kuajingtools.top/posts/us-cpsc-recall.html</guid>
+<description>说明美国消费品安全委员会的召回机制、卖家在召回中的责任边界，以及收到召回通知后的处置步骤。</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>
