@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>羊来牧场 · 养一只属于自己的羊，慢慢来</title>
+<meta name="description" content="羊来牧场是一个 3D 网页养羊小游戏：不用下载，打开网页就能玩。喂草成长、每日打卡、全国省份排名，15 级品种从土羔羊养到阿拉尚羊。">
+<meta property="og:title" content="羊来牧场 · 养一只属于自己的羊，慢慢来">
+<meta property="og:description" content="3D 网页养羊小游戏：每天喂一把草、打个卡，看自己的羊一点点长大。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/shot-farm.jpg">
+<link rel="canonical" href="https://kuajingtools.top/sheepcome.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/sheepcome.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/sheepcome.html">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+:root{
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-2:#f1f5f9; --bg:#ffffff; --bg-soft:#f8fafc;
+  --accent:#1d4ed8; --accent-2:#3b82f6; --accent-soft:#eff6ff;
+  --gold:#b45309; --radius:14px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;font-size:16px;
+}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.2px;}
+.brand:hover{text-decoration:none;}
+.brand .logo{
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
+}
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
+.brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
+.site-nav{display:flex;align-items:center;gap:6px;}
+.site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
+.site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
+.site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+.lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;margin-left:10px;}
+.lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
+
+/* hero */
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
+.hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
+.hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
+.hero .stat span{font-size:13px;color:var(--muted);}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
+
+/* section */
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-size:22px;margin:0;letter-spacing:-.2px;}
+.section-head .more{font-size:13.5px;color:var(--muted);}
+
+/* topic chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;}
+.chip{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);
+  padding:7px 14px;border-radius:999px;}
+.chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
+}
+.card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;margin-bottom:12px;align-self:flex-start;}
+.card h3{font-size:17px;line-height:1.45;margin:0 0 8px;font-weight:700;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--accent);text-decoration:none;}
+.card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+.card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+.card-thumb{display:block;margin:-20px -20px 14px;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:var(--bg-soft);}
+.card-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;transition:transform .25s ease;}
+.card:hover .card-thumb img{transform:scale(1.03);}
+
+
+/* list (all articles) */
+.post-list{display:flex;flex-direction:column;}
+.post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);align-items:flex-start;}
+.post-thumb{flex:none;width:132px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--bg-soft);display:block;}
+.post-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+.post-item .tag{flex:none;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;height:fit-content;margin-top:3px;}
+.post-item .body{min-width:0;}
+.post-item a.title{color:var(--ink);font-size:17px;font-weight:650;}
+.post-item a.title:hover{color:var(--accent);text-decoration:none;}
+.post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
+
+/* article */
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.breadcrumb a{color:var(--muted);}
+.breadcrumb a:hover{color:var(--accent);}
+.article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
+.article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
+  padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+.article-meta .pill{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px;}
+.article-body h2{font-size:23px;margin:38px 0 14px;letter-spacing:-.2px;line-height:1.4;}
+.article-body h3{font-size:18px;margin:26px 0 10px;}
+.article-body p{margin:0 0 16px;}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px;}
+.article-body li{margin:7px 0;}
+.article-body table{border-collapse:collapse;width:100%;margin:18px 0 22px;font-size:14.5px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+.article-body th{background:var(--bg-soft);font-weight:700;color:var(--ink-2);}
+.article-body tr:last-child td{border-bottom:none;}
+.article-body blockquote{margin:20px 0;padding:14px 18px;background:var(--bg-soft);border-left:3px solid var(--accent);
+  border-radius:0 8px 8px 0;color:var(--ink-2);}
+.article-body pre{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:10px;
+  overflow-x:auto;font-size:13.5px;line-height:1.65;margin:18px 0 22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+.article-body pre code{background:none;padding:0;color:inherit;font-size:inherit;}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+
+/* cta */
+.cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.cta h3{margin:0 0 8px;font-size:18px;}
+.cta p{margin:0;color:var(--muted);font-size:14px;}
+
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
+.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+.site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
+.site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
+.site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .site-footer .cols{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:32px;}
+}
+@media(max-width:640px){
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
+  .site-header .container{height:56px;}
+  .hero h1{font-size:25px;letter-spacing:-.2px;}
+  .hero p.lead{font-size:15.5px;}
+  .hero .stats{gap:18px;}
+  .hero .stat b{font-size:22px;}
+  .container{padding:0 18px;}
+  .card{padding:16px;}
+  .card h3{font-size:16px;}
+  .article-wrap{padding:24px 18px 56px;}
+  .article-body h2{font-size:20px;margin:28px 0 10px;}
+  .article-body p,.article-body li{font-size:15.5px;}
+  .article-body table{font-size:13.5px;}
+  .subscribe{padding:22px 18px;}
+  .subscribe h2{font-size:19px;}
+  .prevnext{grid-template-columns:1fr;}
+  .pn-next{text-align:left;}
+  .related-grid{grid-template-columns:1fr;}
+
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:27px;}
+  .hero .stats{gap:22px;}
+  .article-head h1{font-size:26px;}
+  .site-footer .cols{grid-template-columns:1fr;}
+}
+
+.promo-hero{padding:56px 0 44px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.promo-hero h1{font-size:40px;line-height:1.25;margin:14px 0 12px;letter-spacing:-.5px;}
+.promo-hero h1 em{font-style:normal;color:var(--accent);}
+.promo-hero .lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.promo-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center;}
+.promo-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;
+  font-size:16px;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none;}
+.promo-btn:hover{background:#1e40af;color:#fff;text-decoration:none;}
+.promo-btn-ghost{border:1px solid var(--line);color:var(--ink-2);background:#fff;font-size:14.5px;
+  font-weight:600;padding:12px 22px;border-radius:999px;text-decoration:none;}
+.promo-btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+.promo-note{font-size:13px;color:var(--muted-2);margin-top:12px;}
+.promo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.promo-card{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;}
+.promo-card .num{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:1px;}
+.promo-card h3{font-size:17px;margin:8px 0 8px;}
+.promo-card p{font-size:14px;color:var(--muted);margin:0;}
+.promo-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.promo-shots figure{margin:0;}
+.promo-shots img{display:block;width:100%;height:240px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid var(--line);}
+.promo-shots figcaption{font-size:13px;color:var(--muted);margin-top:8px;}
+.promo-scan{display:flex;gap:28px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);
+  border-radius:16px;padding:24px;background:var(--bg-soft);}
+.promo-scan img{width:180px;height:180px;display:block;border-radius:10px;background:#fff;border:1px solid var(--line);}
+.promo-scan h3{font-size:20px;margin:0 0 8px;}
+.promo-scan p{font-size:14.5px;color:var(--muted);margin:0 0 14px;max-width:520px;}
+.promo-faq dt{font-weight:700;margin:18px 0 6px;}
+.promo-faq dd{margin:0;color:var(--muted);font-size:14.5px;}
+.promo-links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.promo-link{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;display:block;}
+.promo-link strong{display:block;color:var(--ink);font-size:14.5px;margin-bottom:6px;}
+.promo-link span{font-size:13px;color:var(--muted);}
+.promo-link:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
+@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr;}
+  .promo-hero h1{font-size:28px;}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><img class="logo-img" src="/assets/logo.svg" alt="ReviewKit" width="32" height="32">ReviewKit<span class="en">REVIEWKIT</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="菜单">☰</button>
+    <nav class="site-nav" id="siteNav">
+      <a href="/">首页</a>
+      <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
+      <a href="/about.html">关于我们</a>
+      <a href="/author.html">编辑部</a>
+      <a class="lang-switch" href="/en/">EN</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="promo-hero">
+    <div class="container">
+      <span class="eyebrow">3D 网页养羊小游戏 · 不用下载</span>
+      <h1>养一只属于自己的羊，<em>慢慢来</em></h1>
+      <p class="lead">羊来牧场是一个打开网页就能玩的 3D 养羊小游戏。每天喂一把草、打个卡，看自己的羊一点点长大，还能和全国各地的牧友比一比。</p>
+      <div class="promo-cta">
+        <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">立即进入牧场 →</a>
+        <a class="promo-btn-ghost" href="#scan">微信扫码也可以</a>
+      </div>
+      <p class="promo-note">不必追赶，不必忙碌。不用下载，打开网页就能进牧场看看它。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>每天来牧场，做三件小事</h2><span class="more">不用赶时间，喂一把草、打个卡，剩下的交给牧场的风</span></div>
+      <div class="promo-grid">
+        <div class="promo-card"><span class="num">01</span><h3>喂草成长</h3><p>每天添一把草，看它一点点长大。15 级品种，从普通土羔羊一路养到阿拉尚羊。</p></div>
+        <div class="promo-card"><span class="num">02</span><h3>每日打卡</h3><p>来牧场打个卡，把日子过得有一点盼头。连续打卡每天多领一点吃食，当月满勤还有额外奖励。</p></div>
+        <div class="promo-card"><span class="num">03</span><h3>全国省份排名</h3><p>看看你家的羊养在哪，和各地牧友比一比。按 IP 自动落到你所在省份的农场。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>先看看，牧场长什么样</h2><span class="more">3D 牧场里的草坡、栅栏和羊群，进去就能遇见</span></div>
+      <div class="promo-shots">
+        <figure><img src="/assets/sheepcome/shot-farm.jpg" alt="羊来牧场 3D 牧场全景：草坡、木栅栏和散落的羊群" loading="lazy" width="963" height="1049"><figcaption>牧场全景：草坡、木栅栏、温室和散落的羊群</figcaption></figure>
+        <figure><img src="/assets/sheepcome/shot-hill.jpg" alt="羊来牧场 3D 羊群互动场景：几只白羊围在草堆与木桶旁吃草" loading="lazy" width="963" height="760"><figcaption>羊群互动：白羊们围在草堆与木桶旁低头吃草</figcaption></figure>
+        <figure><img src="/assets/sheepcome/shot-sheep.jpg" alt="羊来牧场 3D 草地养成场景：一只白羊站在新长出的草地上" loading="lazy" width="720" height="520"><figcaption>草地养成：近看一只羊站在新长出的草地上</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>牧场是活的</h2><span class="more">真实季节 · 24 节气 · 实时天气</span></div>
+      <div class="promo-grid">
+        <div class="promo-card"><h3>四季自动切换</h3><p>按真实月份切换春夏秋冬，草色、天空、阳光跟着变。</p></div>
+        <div class="promo-card"><h3>24 节气与传感器</h3><p>气象站、温室 CO₂、水肥机的读数随节气刷新。</p></div>
+        <div class="promo-card"><h3>实时天气</h3><p>按所在省份省会的实时天气，晴天阳光更足、下雨会真的下雨、下雪地面会积雪。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;" id="scan">
+    <div class="container">
+      <div class="promo-scan">
+        <img src="/assets/sheepcome/qr-sheepcome.png" alt="羊来牧场微信扫码登录二维码" width="180" height="180">
+        <div>
+          <h3>微信扫码登录</h3>
+          <p>用微信扫一扫，登录之后就能进入羊来牧场，看看你的那只羊今天长得怎么样了。也可以直接点按钮进入。</p>
+          <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">立即进入牧场 →</a>
+          <p class="promo-note">扫不出来？直接点上面的按钮进入。手机上请使用微信扫码。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>常见问题</h2></div>
+      <dl class="promo-faq">
+        <dt>要下载吗？要注册吗？</dt>
+        <dd>不用下载，打开网页就能玩。游客也能直接进，登录可以用微信扫码、Google、GitHub、邮箱等方式。</dd>
+        <dt>怎么玩？</dt>
+        <dd>WASD 或方向键移动，Shift 加速，走到草丛边自动吃草。吃草累计够了就升级，解锁新品种。</dd>
+        <dt>一天能玩多久？</dt>
+        <dd>每天吃草有上限（初始 60 丛，越高级越少，最低 15 丛），次日 0 点重置。慢慢养，不用赶。</dd>
+        <dt>有广告或内购吗？</dt>
+        <dd>没有广告，也没有内购。</dd>
+        <dt>手机上能玩吗？</dt>
+        <dd>能，手机浏览器打开后用微信扫码登录即可。</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>想了解它怎么做的？</h2><a class="more" href="/posts.html">全部文章 →</a></div>
+      <div class="promo-links">
+        <a class="promo-link" href="/posts/sheepcome-case-study.html"><strong>「羊来牧场」案例拆解</strong><span>15 级品种、每日上限、打卡与省份排名</span></a>
+        <a class="promo-link" href="/posts/sheepcome-threejs-renderer-setup.html"><strong>Three.js 场景初始化</strong><span>渲染器、相机、灯光参数逐行拆</span></a>
+        <a class="promo-link" href="/posts/sheepcome-instanced-mesh-farm.html"><strong>InstancedMesh 铺满牧场</strong><span>520 丛草与 378 株秧苗</span></a>
+        <a class="promo-link" href="/posts/sheepcome-retention-design.html"><strong>4 个留存机制</strong><span>每日上限、连续打卡、省份排名、多人在线</span></a>
+        <a class="promo-link" href="/posts/sheepcome-season-weather-system.html"><strong>季节与天气系统</strong><span>真实季节、24 节气、实时天气</span></a>
+        <a class="promo-link" href="/posts/sheepcome-launch-domains.html"><strong>上线要准备几个域名</strong><span>落地页、主站、平台三级域名</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>现在就去牧场看看</h2>
+          <p>不用下载，打开网页就有一只羊在等你。</p>
+        </div>
+        <div class="subscribe-actions">
+          <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">立即进入牧场 →</a>
+          <a class="promo-btn-ghost" href="https://sheepcome.com/" target="_blank" rel="noopener">游戏主站</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo.svg" alt="ReviewKit" width="28" height="28">ReviewKit</a>
+        <p class="about">ReviewKit：面向跨境出海从业者的工具评测与 AI 评测。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+        <div class="social-row">
+          <a href="/feed.xml" title="RSS">RSS</a>
+          <a href="/en/" title="English site">EN</a>
+          <a href="/author.html" title="编辑部">编辑部</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="/posts.html">全部文章</a>
+        <a href="/posts.html?tag=跨境">跨境平台</a>
+        <a href="/posts.html?tag=独立站">独立站</a>
+        <a href="/posts.html?tag=SEO">SEO 增长</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="/about.html">关于我们</a>
+        <a href="/about.html#contact">联系我们</a>
+        <a href="/about.html#disclaimer">免责声明</a>
+        <a href="/feed.xml">RSS 订阅</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ReviewKit · kuajingtools.top</span>
+      <span>专注跨境出海工具与增长方法</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+</body>
+</html>

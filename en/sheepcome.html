@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheepcome · Raise a sheep that just daydreams</title>
+<meta name="description" content="Sheepcome is a 3D sheep-raising browser game: no download, no sign-up wall. Feed, check in, climb 15 breeds and compare with players across the country.">
+<meta property="og:title" content="Sheepcome · Raise a sheep that just daydreams">
+<meta property="og:description" content="A 3D browser sheep game: feed a handful of grass each day and watch your sheep grow.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/shot-farm.jpg">
+<link rel="canonical" href="https://kuajingtools.top/en/sheepcome.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/sheepcome.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/sheepcome.html">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+:root{
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-2:#f1f5f9; --bg:#ffffff; --bg-soft:#f8fafc;
+  --accent:#1d4ed8; --accent-2:#3b82f6; --accent-soft:#eff6ff;
+  --radius:14px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;font-size:16px;
+}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.2px;}
+.brand:hover{text-decoration:none;}
+.brand .logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:14px;font-weight:800;}
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
+.brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
+.site-nav{display:flex;align-items:center;gap:6px;}
+.site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
+.site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
+.site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+.lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;margin-left:10px;}
+.lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
+
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
+.hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:660px;margin:0;}
+.hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
+.hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
+.hero .stat span{font-size:13px;color:var(--muted);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
+
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-size:22px;margin:0;letter-spacing:-.2px;}
+.section-head .more{font-size:13.5px;color:var(--muted);}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;}
+.chip{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);
+  padding:7px 14px;border-radius:999px;}
+.chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;}
+.card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;margin-bottom:12px;align-self:flex-start;}
+.card h3{font-size:17px;line-height:1.45;margin:0 0 8px;font-weight:700;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--accent);text-decoration:none;}
+.card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+.card-thumb{display:block;margin:-20px -20px 14px;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:var(--bg-soft);}
+.card-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;transition:transform .25s ease;}
+.card:hover .card-thumb img{transform:scale(1.03);}
+
+
+.post-list{display:flex;flex-direction:column;}
+.post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);align-items:flex-start;}
+.post-thumb{flex:none;width:132px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--bg-soft);display:block;}
+.post-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+.post-item .tag{flex:none;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;height:fit-content;margin-top:3px;}
+.post-item .body{min-width:0;}
+.post-item a.title{color:var(--ink);font-size:17px;font-weight:650;}
+.post-item a.title:hover{color:var(--accent);text-decoration:none;}
+.post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
+
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.breadcrumb a{color:var(--muted);}
+.article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
+.article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
+  padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+.article-meta .pill{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px;}
+.article-body h2{font-size:23px;margin:38px 0 14px;letter-spacing:-.2px;line-height:1.4;}
+.article-body h3{font-size:18px;margin:26px 0 10px;}
+.article-body p{margin:0 0 16px;}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px;}
+.article-body li{margin:7px 0;}
+.article-body table{border-collapse:collapse;width:100%;margin:18px 0 22px;font-size:14.5px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+.article-body th{background:var(--bg-soft);font-weight:700;color:var(--ink-2);}
+.article-body tr:last-child td{border-bottom:none;}
+.article-body pre{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:10px;
+  overflow-x:auto;font-size:13.5px;line-height:1.65;margin:18px 0 22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+.article-body pre code{background:none;padding:0;color:inherit;font-size:inherit;}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+
+.cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.cta h3{margin:0 0 8px;font-size:18px;}
+.cta p{margin:0;color:var(--muted);font-size:14px;}
+
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
+.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+.site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
+.site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:360px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
+.site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .site-footer .cols{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:32px;}
+}
+@media(max-width:640px){
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:27px;}
+  .article-head h1{font-size:26px;}
+  .site-footer .cols{grid-template-columns:1fr;}
+}
+
+.promo-hero{padding:56px 0 44px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.promo-hero h1{font-size:40px;line-height:1.25;margin:14px 0 12px;letter-spacing:-.5px;}
+.promo-hero h1 em{font-style:normal;color:var(--accent);}
+.promo-hero .lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.promo-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center;}
+.promo-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;
+  font-size:16px;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none;}
+.promo-btn:hover{background:#1e40af;color:#fff;text-decoration:none;}
+.promo-btn-ghost{border:1px solid var(--line);color:var(--ink-2);background:#fff;font-size:14.5px;
+  font-weight:600;padding:12px 22px;border-radius:999px;text-decoration:none;}
+.promo-btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+.promo-note{font-size:13px;color:var(--muted-2);margin-top:12px;}
+.promo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.promo-card{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;}
+.promo-card .num{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:1px;}
+.promo-card h3{font-size:17px;margin:8px 0 8px;}
+.promo-card p{font-size:14px;color:var(--muted);margin:0;}
+.promo-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.promo-shots figure{margin:0;}
+.promo-shots img{display:block;width:100%;height:240px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid var(--line);}
+.promo-shots figcaption{font-size:13px;color:var(--muted);margin-top:8px;}
+.promo-scan{display:flex;gap:28px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);
+  border-radius:16px;padding:24px;background:var(--bg-soft);}
+.promo-scan img{width:180px;height:180px;display:block;border-radius:10px;background:#fff;border:1px solid var(--line);}
+.promo-scan h3{font-size:20px;margin:0 0 8px;}
+.promo-scan p{font-size:14.5px;color:var(--muted);margin:0 0 14px;max-width:520px;}
+.promo-faq dt{font-weight:700;margin:18px 0 6px;}
+.promo-faq dd{margin:0;color:var(--muted);font-size:14.5px;}
+.promo-links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.promo-link{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;display:block;}
+.promo-link strong{display:block;color:var(--ink);font-size:14.5px;margin-bottom:6px;}
+.promo-link span{font-size:13px;color:var(--muted);}
+.promo-link:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
+@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr;}
+  .promo-hero h1{font-size:28px;}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/en/"><img class="logo-img" src="/assets/logo-en.svg" alt="ReviewKit" width="32" height="32">ReviewKit<span class="en">CROSS-BORDER</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+    <nav class="site-nav" id="siteNav">
+      <a href="/en/">Home</a>
+      <a href="/en/posts.html">Articles</a>
+      <a href="/en/search.html">Search</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/author.html">Team</a>
+      <a class="lang-switch" href="/">中文</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="promo-hero">
+    <div class="container">
+      <span class="eyebrow">3D browser game · No download</span>
+      <h1>Raise a sheep that <em>just daydreams</em></h1>
+      <p class="lead">Sheepcome is a 3D sheep-raising game you play in the browser. Feed a handful of grass each day, check in, and watch your sheep grow - then see how your province ranks.</p>
+      <div class="promo-cta">
+        <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">Enter the pasture →</a>
+        <a class="promo-btn-ghost" href="#scan">Or scan with WeChat</a>
+      </div>
+      <p class="promo-note">No rush, no hustle. No download - open the page and the pasture is already there.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Three small things to do each day</h2><span class="more">No hurry - feed, check in, and let the wind do the rest</span></div>
+      <div class="promo-grid">
+        <div class="promo-card"><span class="num">01</span><h3>Feed and grow</h3><p>Add a handful of grass each day and watch it grow. 15 breeds, from a plain local lamb up to the Arashan.</p></div>
+        <div class="promo-card"><span class="num">02</span><h3>Daily check-in</h3><p>Check in to collect feed tokens. Streaks pay a little more each day, and a full month pays a bonus.</p></div>
+        <div class="promo-card"><span class="num">03</span><h3>Province leaderboard</h3><p>See where your sheep lives and how your province compares. Your farm is picked from your IP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>Take a look at the pasture</h2><span class="more">Grass, fences and sheep - all waiting inside</span></div>
+      <div class="promo-shots">
+        <figure><img src="/assets/sheepcome/shot-farm.jpg" alt="Sheepcome 3D pasture overview: grass slope, wooden fence and scattered sheep" loading="lazy" width="963" height="1049"><figcaption>Pasture overview: grass slope, wooden fence, greenhouse and sheep</figcaption></figure>
+        <figure><img src="/assets/sheepcome/shot-hill.jpg" alt="Sheepcome 3D sheep interaction: white sheep eating around a hay pile and barrel" loading="lazy" width="963" height="760"><figcaption>Sheep interaction: white sheep grazing around the hay pile</figcaption></figure>
+        <figure><img src="/assets/sheepcome/shot-sheep.jpg" alt="Sheepcome 3D grass growth: a white sheep standing on newly grown grass" loading="lazy" width="720" height="520"><figcaption>Grass growth: a sheep standing on newly grown grass</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>The pasture is alive</h2><span class="more">Real seasons · 24 solar terms · live weather</span></div>
+      <div class="promo-grid">
+        <div class="promo-card"><h3>Seasons follow the calendar</h3><p>Spring, summer, autumn and winter switch by real month - grass, sky and sunlight change with them.</p></div>
+        <div class="promo-card"><h3>Solar terms and sensors</h3><p>Weather station, greenhouse CO2 and irrigation readings refresh with each solar term.</p></div>
+        <div class="promo-card"><h3>Live weather</h3><p>Your provincial capital's weather drives the sky: sun when clear, rain when raining, snow on the ground below zero.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;" id="scan">
+    <div class="container">
+      <div class="promo-scan">
+        <img src="/assets/sheepcome/qr-sheepcome.png" alt="Sheepcome WeChat login QR code" width="180" height="180">
+        <div>
+          <h3>Sign in with a WeChat scan</h3>
+          <p>Scan with WeChat and you are in - then check how your sheep is doing today. Or just press the button.</p>
+          <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">Enter the pasture →</a>
+          <p class="promo-note">Cannot scan? Use the button above. On mobile, use WeChat to scan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>FAQ</h2></div>
+      <dl class="promo-faq">
+        <dt>Do I need to download or register?</dt>
+        <dd>No download - it runs in the browser. Guests can play right away; sign in with WeChat, Google, GitHub or email.</dd>
+        <dt>How do I play?</dt>
+        <dd>WASD or arrow keys to move, Shift to sprint, walk near grass to eat. Eating enough unlocks the next breed.</dd>
+        <dt>How long can I play each day?</dt>
+        <dd>Daily grazing is capped (60 clumps at first, fewer at higher stages, floor 15) and resets at midnight. Take your time.</dd>
+        <dt>Any ads or in-app purchases?</dt>
+        <dd>No ads and no in-app purchases.</dd>
+        <dt>Does it work on mobile?</dt>
+        <dd>Yes - open it in a mobile browser and sign in with a WeChat scan.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>How it was built</h2><a class="more" href="/en/posts.html">All articles →</a></div>
+      <div class="promo-links">
+        <a class="promo-link" href="/en/posts/sheepcome-case-study.html"><strong>Sheepcome case study</strong><span>15 breeds, daily caps, streaks and province ranks</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-threejs-renderer-setup.html"><strong>Three.js setup</strong><span>Renderer, camera and lights line by line</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-instanced-mesh-farm.html"><strong>InstancedMesh pasture</strong><span>520 grass clumps and 378 seedlings</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-retention-design.html"><strong>4 retention mechanics</strong><span>Daily cap, streaks, leaderboard, multiplayer</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-season-weather-system.html"><strong>Seasons and weather</strong><span>Real seasons, solar terms, live weather</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-launch-domains.html"><strong>How many domains to launch</strong><span>Landing page, main site, platform subdomain</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>Go and see the pasture</h2>
+          <p>No download - a sheep is already waiting.</p>
+        </div>
+        <div class="subscribe-actions">
+          <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">Enter the pasture →</a>
+          <a class="promo-btn-ghost" href="https://sheepcome.com/" target="_blank" rel="noopener">Main site</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/en/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo-en.svg" alt="ReviewKit" width="28" height="28">ReviewKit</a>
+        <p class="about">ReviewKit is a practical guide for cross-border sellers and founders: tool reviews, marketplace playbooks and growth methods covering Shopify, Amazon, TikTok Shop, SEO, paid ads and AI productivity tools.</p>
+        <div class="social-row">
+          <a href="/en/feed.xml" title="RSS">RSS</a>
+          <a href="/" title="Chinese site">中文</a>
+          <a href="/en/author.html" title="Team">Team</a>
+        </div>
+      </div>
+      <div>
+        <h4>Content</h4>
+        <a href="/en/posts.html">All articles</a>
+        <a href="/en/posts.html?tag=Cross-Border">Cross-Border</a>
+        <a href="/en/posts.html?tag=Ecommerce">Ecommerce</a>
+        <a href="/en/posts.html?tag=SEO">SEO</a>
+      </div>
+      <div>
+        <h4>About</h4>
+        <a href="/en/about.html">About us</a>
+        <a href="/en/about.html#contact">Contact</a>
+        <a href="/en/about.html#disclaimer">Disclaimer</a>
+        <a href="/en/feed.xml">RSS feed</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ReviewKit · kuajingtools.top</span>
+      <span>Practical cross-border guides, published daily</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+</body>
+</html>
