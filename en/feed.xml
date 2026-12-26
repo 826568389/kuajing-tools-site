@@ -78,6 +78,13 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>Walmart Connect API: Scope, Endpoints and Common Pitfalls</title>
+<link>https://kuajingtools.top/en/posts/walmart-connect-api.html</link>
+<guid>https://kuajingtools.top/en/posts/walmart-connect-api.html</guid>
+<description>What the Walmart Connect API actually covers for sellers, how authentication works, and the practical limits most integrations hit first.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>Voice of Customer Research: Mining Reviews for Better Messaging</title>
 <link>https://kuajingtools.top/en/posts/voice-of-customer-research.html</link>
 <guid>https://kuajingtools.top/en/posts/voice-of-customer-research.html</guid>
@@ -96,6 +103,13 @@
 <link>https://kuajingtools.top/en/posts/us-tariff-2026-seller.html</link>
 <guid>https://kuajingtools.top/en/posts/us-tariff-2026-seller.html</guid>
 <description>US import tariffs and de minimis thresholds have shifted repeatedly. Here is how cost passes through and how to reprice.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>Marketplace Facilitator Laws and What Sellers Still Have to Do</title>
+<link>https://kuajingtools.top/en/posts/us-sales-tax-marketplace-facilitator.html</link>
+<guid>https://kuajingtools.top/en/posts/us-sales-tax-marketplace-facilitator.html</guid>
+<description>How marketplace facilitator rules shift sales tax collection, and the obligations that remain with sellers under these laws.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
@@ -201,20 +215,6 @@
 <link>https://kuajingtools.top/en/posts/threejs-shopify-integration.html</link>
 <guid>https://kuajingtools.top/en/posts/threejs-shopify-integration.html</guid>
 <description>There are three ways to put a 3D viewer on a Shopify product page: theme files, an app embed, or an iframe. Here is how they compare, plus a performance budget.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Rounded Boxes in Three.js: RoundedBoxGeometry Parameters and Source Details</title>
-<link>https://kuajingtools.top/en/posts/threejs-rounded-box.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-rounded-box.html</guid>
-<description>The most common product shape is a box with rounded corners. Here is RoundedBoxGeometry, how the source handles segments and radius, and when to use it over BoxGeometry.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Three.js Picking: Clickable Model Parts and HTML Hotspot Labels</title>
-<link>https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-raycaster-interaction.html</guid>
-<description>A 3D viewer that only rotates is half a product. Here is how Raycaster works, how to detect which part was clicked, how to position HTML hotspots, and what changes on mobile.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>

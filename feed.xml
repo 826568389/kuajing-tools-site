@@ -71,6 +71,13 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>WooCommerce 无头架构实测：与 WordPress 解耦后的真实收益</title>
+<link>https://kuajingtools.top/posts/woocommerce-headless-performance.html</link>
+<guid>https://kuajingtools.top/posts/woocommerce-headless-performance.html</guid>
+<description>实测 WooCommerce 走 Headless 架构后的性能与运营变化，分析前后台解耦带来的速度和编辑自由度的实际提升，同时说明这类架构隐藏的维护成本。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>WooCommerce 建站：适合什么类型的卖家</title>
 <link>https://kuajingtools.top/posts/woocommerce-guide.html</link>
 <guid>https://kuajingtools.top/posts/woocommerce-guide.html</guid>
@@ -103,6 +110,13 @@
 <link>https://kuajingtools.top/posts/webinar-marketing.html</link>
 <guid>https://kuajingtools.top/posts/webinar-marketing.html</guid>
 <description>Webinar（线上研讨会）适合「高客单、需要教育市场」的产品：软件、课程、B2B 服务、$200 以上的耐用品。它的优势是「一次触达几百人，还能实时答疑」——这是短视频和图文做不到的。</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>Core Web Vitals 优化实操：INP、LCP、CLS 的定位与修复顺序</title>
+<link>https://kuajingtools.top/posts/web-vitals-optimization-checklist.html</link>
+<guid>https://kuajingtools.top/posts/web-vitals-optimization-checklist.html</guid>
+<description>按真实影响权重排列的 Core Web Vitals 优化步骤，说明如何用真实用户数据定位问题，以及 LCP、INP、CLS 各自最常见的原因与修复手段。</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
@@ -201,20 +215,6 @@
 <link>https://kuajingtools.top/posts/us-llc-tax-obligations.html</link>
 <guid>https://kuajingtools.top/posts/us-llc-tax-obligations.html</guid>
 <description>注册美国 LLC 只是第一步，后续的税务申报和年审才是长期成本。搞清楚有哪些义务、什么时候到期，可以避免罚款和账户异常。本文讲清主要税务义务、LLC 类型与申报、常见风险等要点。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>美国 de minimis 免税额度变化：对小包卖家的影响</title>
-<link>https://kuajingtools.top/posts/us-de-minimis-change.html</link>
-<guid>https://kuajingtools.top/posts/us-de-minimis-change.html</guid>
-<description>美国此前对单票 800 美元以下的进口包裹给予 de minimis 免税。近年来这一政策持续收紧，直邮小包的成本结构随之变化。本文讲清变化要点、对卖家的影响、应对方式等要点。</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>美国 CPSC 召回应对：产品责任与召回处理流程</title>
-<link>https://kuajingtools.top/posts/us-cpsc-recall.html</link>
-<guid>https://kuajingtools.top/posts/us-cpsc-recall.html</guid>
-<description>说明美国消费品安全委员会的召回机制、卖家在召回中的责任边界，以及收到召回通知后的处置步骤。</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>
