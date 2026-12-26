@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sheepcome · Raise a sheep that just daydreams</title>
-<meta name="description" content="Sheepcome is a 3D sheep-raising browser game: no download, no sign-up wall. Feed, check in, climb 15 breeds and compare with players across the country.">
+<meta name="description" content="Sheepcome is a 3D sheep-raising browser game: no download, no sign-up wall. Feed, check in, 15 breeds, province rankings, live weather and day/night, plus a barn you can walk into.">
 <meta property="og:title" content="Sheepcome · Raise a sheep that just daydreams">
-<meta property="og:description" content="A 3D browser sheep game: feed a handful of grass each day and watch your sheep grow.">
+<meta property="og:description" content="A 3D browser sheep game: feed, check in, watch the moon, unlock 15 breeds.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/shot-farm.jpg">
+<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/farm-day.jpg">
 <link rel="canonical" href="https://kuajingtools.top/en/sheepcome.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/sheepcome.html">
 <link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/sheepcome.html">
@@ -224,8 +224,15 @@ img{max-width:100%;}
 .promo-link strong{display:block;color:var(--ink);font-size:14.5px;margin-bottom:6px;}
 .promo-link span{font-size:13px;color:var(--muted);}
 .promo-link:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
-@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}}
+.promo-breeds{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+.promo-breed{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;}
+.promo-breed .t{font-size:11px;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+.promo-breed .n{font-size:13.5px;font-weight:700;color:var(--ink);margin:3px 0 2px;line-height:1.35;}
+.promo-breed .p{font-size:12px;color:var(--muted-2);}
+@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}
+  .promo-breeds{grid-template-columns:repeat(3,1fr);}}
 @media(max-width:640px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr;}
+  .promo-breeds{grid-template-columns:repeat(2,1fr);}
   .promo-hero h1{font-size:28px;}}
 </style>
 </head>
@@ -247,9 +254,9 @@ img{max-width:100%;}
 <main>
   <section class="promo-hero">
     <div class="container">
-      <span class="eyebrow">3D browser game · No download</span>
+      <span class="eyebrow">3D browser game · 15 breeds</span>
       <h1>Raise a sheep that <em>just daydreams</em></h1>
-      <p class="lead">Sheepcome is a 3D sheep-raising game you play in the browser. Feed a handful of grass each day, check in, and watch your sheep grow - then see how your province ranks.</p>
+      <p class="lead">Sheepcome is a 3D sheep-raising game you play in the browser. Feed, check in, watch the moon, unlock 15 breeds - and step into the barn for a quiet minute.</p>
       <div class="promo-cta">
         <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">Enter the pasture →</a>
         <a class="promo-btn-ghost" href="#scan">Or scan with WeChat</a>
@@ -260,33 +267,63 @@ img{max-width:100%;}
 
   <section class="section">
     <div class="container">
-      <div class="section-head"><h2>Three small things to do each day</h2><span class="more">No hurry - feed, check in, and let the wind do the rest</span></div>
+      <div class="section-head"><h2>A few small things to do each day</h2><span class="more">No hurry - feed, check in, browse the codex, let the wind do the rest</span></div>
       <div class="promo-grid">
-        <div class="promo-card"><span class="num">01</span><h3>Feed and grow</h3><p>Add a handful of grass each day and watch it grow. 15 breeds, from a plain local lamb up to the Arashan.</p></div>
-        <div class="promo-card"><span class="num">02</span><h3>Daily check-in</h3><p>Check in to collect feed tokens. Streaks pay a little more each day, and a full month pays a bonus.</p></div>
-        <div class="promo-card"><span class="num">03</span><h3>Province leaderboard</h3><p>See where your sheep lives and how your province compares. Your farm is picked from your IP.</p></div>
+        <div class="promo-card"><span class="num">01</span><h3>Feed and grow</h3><p>Add a handful of grass each day and watch it grow.</p></div>
+        <div class="promo-card"><span class="num">02</span><h3>Daily check-in</h3><p>Check in to collect feed tokens; streaks pay a little more each day.</p></div>
+        <div class="promo-card"><span class="num">03</span><h3>Province leaderboard</h3><p>See where your sheep lives and how your province compares.</p></div>
+        <div class="promo-card"><span class="num">04</span><h3>15 sheep breeds</h3><p>From a plain local lamb up to the Arashan - coat, horns and size all change.</p></div>
+        <div class="promo-card"><span class="num">05</span><h3>Live weather and day/night</h3><p>Weather by your city: sun, rain, snow, sunset and moonrise, with stars at night.</p></div>
+        <div class="promo-card"><span class="num">06</span><h3>The barn</h3><p>Push the door open: fireplace, piano, tea table and a cat.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:8px;">
     <div class="container">
-      <div class="section-head"><h2>Take a look at the pasture</h2><span class="more">Grass, fences and sheep - all waiting inside</span></div>
+      <div class="section-head"><h2>Take a look at the pasture</h2><span class="more">Day, night, snow, barn and the national map - all inside</span></div>
       <div class="promo-shots">
-        <figure><img src="/assets/sheepcome/shot-farm.jpg" alt="Sheepcome 3D pasture overview: grass slope, wooden fence and scattered sheep" loading="lazy" width="963" height="1049"><figcaption>Pasture overview: grass slope, wooden fence, greenhouse and sheep</figcaption></figure>
-        <figure><img src="/assets/sheepcome/shot-hill.jpg" alt="Sheepcome 3D sheep interaction: white sheep eating around a hay pile and barrel" loading="lazy" width="963" height="760"><figcaption>Sheep interaction: white sheep grazing around the hay pile</figcaption></figure>
-        <figure><img src="/assets/sheepcome/shot-sheep.jpg" alt="Sheepcome 3D grass growth: a white sheep standing on newly grown grass" loading="lazy" width="720" height="520"><figcaption>Grass growth: a sheep standing on newly grown grass</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-day.jpg" alt="Sheepcome 3D daytime pasture: grass slope, greenhouse and flock" loading="lazy" width="1200" height="750"><figcaption>Daytime pasture: grass slope, fence, greenhouse and flock</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-night.jpg" alt="Sheepcome 3D night pasture: yellow moon, stars and lit pens" loading="lazy" width="1200" height="750"><figcaption>Night and moon phases: the moon waxes by date, stars twinkle</figcaption></figure>
+        <figure><img src="/assets/sheepcome/breeds.jpg" alt="Sheepcome 15 breed codex cards" loading="lazy" width="1200" height="750"><figcaption>Breed codex: 15 cards with type, rarity and reference price</figcaption></figure>
+        <figure><img src="/assets/sheepcome/barn.jpg" alt="Sheepcome barn interior: fireplace, bookshelf, tea table and cat" loading="lazy" width="1200" height="750"><figcaption>Barn interior: a small hut outside, a warm wood room inside</figcaption></figure>
+        <figure><img src="/assets/sheepcome/map.jpg" alt="Sheepcome 3D national province map" loading="lazy" width="1200" height="750"><figcaption>National pasture map: see where your sheep lives</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-snow.jpg" alt="Sheepcome 3D snowy pasture" loading="lazy" width="963" height="1049"><figcaption>Snowy pasture: snow cover and falling snow, sheep still grazing</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:8px;">
     <div class="container">
-      <div class="section-head"><h2>The pasture is alive</h2><span class="more">Real seasons · 24 solar terms · live weather</span></div>
+      <div class="section-head"><h2>The 15-breed codex</h2><span class="more">From a local lamb to the Arashan</span></div>
+      <div class="promo-breeds">
+        <div class="promo-breed"><div class="t">Common</div><div class="n">Local lamb</div><div class="p">380</div></div>
+        <div class="promo-breed"><div class="t">Common</div><div class="n">Local goat</div><div class="p">680</div></div>
+        <div class="promo-breed"><div class="t">Common</div><div class="n">Hu sheep lamb</div><div class="p">1,200</div></div>
+        <div class="promo-breed"><div class="t">Fine</div><div class="n">Small-tailed Han</div><div class="p">1,800</div></div>
+        <div class="promo-breed"><div class="t">Fine</div><div class="n">Saanen dairy goat</div><div class="p">3,200</div></div>
+        <div class="promo-breed"><div class="t">Fine</div><div class="n">Dorper</div><div class="p">5,500</div></div>
+        <div class="promo-breed"><div class="t">Rare</div><div class="n">Angora goat</div><div class="p">8,800</div></div>
+        <div class="promo-breed"><div class="t">Rare</div><div class="n">Merino</div><div class="p">12,000</div></div>
+        <div class="promo-breed"><div class="t">Rare</div><div class="n">Icelandic sheep</div><div class="p">22,000</div></div>
+        <div class="promo-breed"><div class="t">Very rare</div><div class="n">Jacob sheep (4 horns)</div><div class="p">36,000</div></div>
+        <div class="promo-breed"><div class="t">Very rare</div><div class="n">Valais Blacknose</div><div class="p">58,000</div></div>
+        <div class="promo-breed"><div class="t">Very rare</div><div class="n">Altay fat-tailed</div><div class="p">86,000</div></div>
+        <div class="promo-breed"><div class="t">Precious</div><div class="n">Blue-faced Leicester</div><div class="p">150,000</div></div>
+        <div class="promo-breed"><div class="t">Legendary</div><div class="n">Rudolph sheep</div><div class="p">320,000</div></div>
+        <div class="promo-breed"><div class="t">Ceiling</div><div class="n">Arashan</div><div class="p">1,280,000</div></div>
+      </div>
+      <p class="promo-note">Note: prices are for in-game display only and do not represent real market values. The game offers no selling, trading or purchasing.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>The pasture is alive</h2><span class="more">Real seasons · 24 solar terms · live weather · day/night</span></div>
       <div class="promo-grid">
         <div class="promo-card"><h3>Seasons follow the calendar</h3><p>Spring, summer, autumn and winter switch by real month - grass, sky and sunlight change with them.</p></div>
         <div class="promo-card"><h3>Solar terms and sensors</h3><p>Weather station, greenhouse CO2 and irrigation readings refresh with each solar term.</p></div>
-        <div class="promo-card"><h3>Live weather</h3><p>Your provincial capital's weather drives the sky: sun when clear, rain when raining, snow on the ground below zero.</p></div>
+        <div class="promo-card"><h3>Live weather and day/night</h3><p>Your city's weather drives the sky. At night it deepens to blue, the moon waxes by date and the stars come out.</p></div>
       </div>
     </div>
   </section>
@@ -315,6 +352,8 @@ img{max-width:100%;}
         <dd>WASD or arrow keys to move, Shift to sprint, walk near grass to eat. Eating enough unlocks the next breed.</dd>
         <dt>How long can I play each day?</dt>
         <dd>Daily grazing is capped (60 clumps at first, fewer at higher stages, floor 15) and resets at midnight. Take your time.</dd>
+        <dt>What is inside the barn?</dt>
+        <dd>A warm wood room: fireplace, bookshelf, piano, tea table, bed, hay pile, fish tank and a cat - plus a spiral stair down to a basement.</dd>
         <dt>Any ads or in-app purchases?</dt>
         <dd>No ads and no in-app purchases.</dd>
         <dt>Does it work on mobile?</dt>
@@ -328,11 +367,14 @@ img{max-width:100%;}
       <div class="section-head"><h2>How it was built</h2><a class="more" href="/en/posts.html">All articles →</a></div>
       <div class="promo-links">
         <a class="promo-link" href="/en/posts/sheepcome-case-study.html"><strong>Sheepcome case study</strong><span>15 breeds, daily caps, streaks and province ranks</span></a>
-        <a class="promo-link" href="/en/posts/sheepcome-threejs-renderer-setup.html"><strong>Three.js setup</strong><span>Renderer, camera and lights line by line</span></a>
-        <a class="promo-link" href="/en/posts/sheepcome-instanced-mesh-farm.html"><strong>InstancedMesh pasture</strong><span>520 grass clumps and 378 seedlings</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-breed-codex.html"><strong>The 15-breed codex</strong><span>Rarity, reference prices and look parameters</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-moon-phases.html"><strong>Moon phases</strong><span>A 29.53-day synodic month and a moon shader</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-barn-interior.html"><strong>Inside the barn</strong><span>5x4x3 outside, 16x11 inside</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-sheep-chat.html"><strong>Sheep chat</strong><span>4 scripts of 50+ lines each</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-bgm-player.html"><strong>Pasture music</strong><span>4 original tracks + 6 playlists</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-night-cycle.html"><strong>Day, night and weather</strong><span>Sunset, moonrise and stars</span></a>
+        <a class="promo-link" href="/en/posts/sheepcome-rename-relaunch.html"><strong>The relaunch</strong><span>Rename, 6 gameplay points, codex, 6 screenshots</span></a>
         <a class="promo-link" href="/en/posts/sheepcome-retention-design.html"><strong>4 retention mechanics</strong><span>Daily cap, streaks, leaderboard, multiplayer</span></a>
-        <a class="promo-link" href="/en/posts/sheepcome-season-weather-system.html"><strong>Seasons and weather</strong><span>Real seasons, solar terms, live weather</span></a>
-        <a class="promo-link" href="/en/posts/sheepcome-launch-domains.html"><strong>How many domains to launch</strong><span>Landing page, main site, platform subdomain</span></a>
       </div>
     </div>
   </section>

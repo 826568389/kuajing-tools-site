@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配 · ReviewKit</title>
+<title>从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配 · ReviewKit</title>
 <meta name="description" content="一个真实上线的 3D 网页小游戏，WebGLRenderer、PerspectiveCamera、OrbitControls 和四盏灯的参数是怎么定的？逐行拆 sheepcome.com 的 main.js。">
-<meta property="og:title" content="从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配">
+<meta property="og:title" content="从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配">
 <meta property="og:description" content="一个真实上线的 3D 网页小游戏，WebGLRenderer、PerspectiveCamera、OrbitControls 和四盏灯的参数是怎么定的？逐行拆 sheepcome.com 的 main.js。">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
@@ -296,7 +296,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配", "description": "一个真实上线的 3D 网页小游戏，WebGLRenderer、PerspectiveCamera、OrbitControls 和四盏灯的参数是怎么定的？逐行拆 sheepcome.com 的 main.js。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "建站"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配", "description": "一个真实上线的 3D 网页小游戏，WebGLRenderer、PerspectiveCamera、OrbitControls 和四盏灯的参数是怎么定的？逐行拆 sheepcome.com 的 main.js。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "建站"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -317,7 +317,7 @@ img{max-width:100%;}
 <main class="article-wrap">
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/posts.html">全部文章</a> / 建站</div>
   <div class="article-head">
-    <h1>从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配</h1>
+    <h1>从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配</h1>
     <div class="article-meta">
       <span class="pill">建站</span>
       <span>2026-12-25</span>
@@ -328,7 +328,7 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>很多人学 Three.js 卡在「能跑起来，但画面不好看」。羊来牧场是一个真实上线的 3D 网页小游戏，它的初始化代码不长，但每个参数都有理由。下面按渲染器、相机、控制器、灯光四块拆。</p>
+  <p>很多人学 Three.js 卡在「能跑起来，但画面不好看」。羊来了是一个真实上线的 3D 网页小游戏，它的初始化代码不长，但每个参数都有理由。下面按渲染器、相机、控制器、灯光四块拆。</p>
   <h2>一、渲染器：几行定基调</h2>
   <pre><code>const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -409,8 +409,8 @@ labelRenderer.domElement.style.pointerEvents = 'none';</code></pre>
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
-    <a class="share-btn" href="https://twitter.com/intent/tweet?text=从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配&url=https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html" target="_blank" rel="noopener">X / Twitter</a>
-    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=从羊来牧场源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配&url=https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html" target="_blank" rel="noopener">微博</a>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?text=从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配&url=https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html" target="_blank" rel="noopener">X / Twitter</a>
+    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=从羊来了源码看 Three.js 场景初始化：渲染器、相机、灯光怎么配&url=https://kuajingtools.top/posts/sheepcome-threejs-renderer-setup.html" target="_blank" rel="noopener">微博</a>
   </div>
   
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">建站</span><a href="/posts/bigcommerce-multistore.html">BigCommerce Multi-Store 多店铺架构与品牌隔离实践</a></div><div class="related-item"><span class="tag">建站</span><a href="/posts/domain-hosting-guide.html">建站成本清单：域名、托管、CDN，一年到底要花多少钱</a></div><div class="related-item"><span class="tag">建站</span><a href="/posts/figma-conversion.html">Figma 转 Shopify 页面落地：设计交付规范与还原度控制</a></div></div></section>

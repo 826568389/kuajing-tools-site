@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>羊来牧场 · 养一只属于自己的羊，慢慢来</title>
-<meta name="description" content="羊来牧场是一个 3D 网页养羊小游戏：不用下载，打开网页就能玩。喂草成长、每日打卡、全国省份排名，15 级品种从土羔羊养到阿拉尚羊。">
-<meta property="og:title" content="羊来牧场 · 养一只属于自己的羊，慢慢来">
-<meta property="og:description" content="3D 网页养羊小游戏：每天喂一把草、打个卡，看自己的羊一点点长大。">
+<title>羊来了 · 养一只属于自己的羊，慢慢来</title>
+<meta name="description" content="羊来了是一个 3D 网页养羊小游戏：不用下载，打开网页就能玩。喂草成长、每日打卡、15 个羊品种图鉴、全国省份排名、实时天气与昼夜月相，还能进谷仓小屋坐一会儿。">
+<meta property="og:title" content="羊来了 · 养一只属于自己的羊，慢慢来">
+<meta property="og:description" content="3D 网页养羊小游戏：喂草、打卡、看月相，15 个品种等你解锁。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/shot-farm.jpg">
+<meta property="og:image" content="https://kuajingtools.top/assets/sheepcome/farm-day.jpg">
 <link rel="canonical" href="https://kuajingtools.top/sheepcome.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/sheepcome.html">
 <link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/sheepcome.html">
@@ -262,8 +262,15 @@ img{max-width:100%;}
 .promo-link strong{display:block;color:var(--ink);font-size:14.5px;margin-bottom:6px;}
 .promo-link span{font-size:13px;color:var(--muted);}
 .promo-link:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
-@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}}
+.promo-breeds{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+.promo-breed{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;}
+.promo-breed .t{font-size:11px;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+.promo-breed .n{font-size:13.5px;font-weight:700;color:var(--ink);margin:3px 0 2px;line-height:1.35;}
+.promo-breed .p{font-size:12px;color:var(--muted-2);}
+@media(max-width:900px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr 1fr;}
+  .promo-breeds{grid-template-columns:repeat(3,1fr);}}
 @media(max-width:640px){.promo-grid,.promo-shots,.promo-links{grid-template-columns:1fr;}
+  .promo-breeds{grid-template-columns:repeat(2,1fr);}
   .promo-hero h1{font-size:28px;}}
 </style>
 </head>
@@ -285,9 +292,9 @@ img{max-width:100%;}
 <main>
   <section class="promo-hero">
     <div class="container">
-      <span class="eyebrow">3D 网页养羊小游戏 · 不用下载</span>
+      <span class="eyebrow">3D 网页养羊小游戏 · 15 个品种</span>
       <h1>养一只属于自己的羊，<em>慢慢来</em></h1>
-      <p class="lead">羊来牧场是一个打开网页就能玩的 3D 养羊小游戏。每天喂一把草、打个卡，看自己的羊一点点长大，还能和全国各地的牧友比一比。</p>
+      <p class="lead">羊来了是一个打开网页就能玩的 3D 养羊小游戏。喂草、打卡、看月相，15 个品种等你解锁；还能进谷仓小屋坐一会儿，看看全国牧场地图。</p>
       <div class="promo-cta">
         <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">立即进入牧场 →</a>
         <a class="promo-btn-ghost" href="#scan">微信扫码也可以</a>
@@ -298,33 +305,63 @@ img{max-width:100%;}
 
   <section class="section">
     <div class="container">
-      <div class="section-head"><h2>每天来牧场，做三件小事</h2><span class="more">不用赶时间，喂一把草、打个卡，剩下的交给牧场的风</span></div>
+      <div class="section-head"><h2>每天来牧场，做几件小事</h2><span class="more">不用赶时间，喂一把草、打个卡、翻翻品种图鉴，剩下的交给牧场的风</span></div>
       <div class="promo-grid">
-        <div class="promo-card"><span class="num">01</span><h3>喂草成长</h3><p>每天添一把草，看它一点点长大。15 级品种，从普通土羔羊一路养到阿拉尚羊。</p></div>
-        <div class="promo-card"><span class="num">02</span><h3>每日打卡</h3><p>来牧场打个卡，把日子过得有一点盼头。连续打卡每天多领一点吃食，当月满勤还有额外奖励。</p></div>
-        <div class="promo-card"><span class="num">03</span><h3>全国省份排名</h3><p>看看你家的羊养在哪，和各地牧友比一比。按 IP 自动落到你所在省份的农场。</p></div>
+        <div class="promo-card"><span class="num">01</span><h3>喂草成长</h3><p>每天添一把草，看它一点点长大。</p></div>
+        <div class="promo-card"><span class="num">02</span><h3>每日打卡</h3><p>来牧场打个卡，把日子过得有一点盼头。</p></div>
+        <div class="promo-card"><span class="num">03</span><h3>全国省份排名</h3><p>看看你家的羊养在哪，和各地牧友比一比。</p></div>
+        <div class="promo-card"><span class="num">04</span><h3>15 个羊品种</h3><p>从土羔羊一路吃到阿拉尚羊，毛色、角型、体型都会变。</p></div>
+        <div class="promo-card"><span class="num">05</span><h3>实时天气与昼夜</h3><p>按你所在城市换天气：晴雨雪、日落月升，夜里还有星星和月亮。</p></div>
+        <div class="promo-card"><span class="num">06</span><h3>谷仓小屋</h3><p>推门进去别有洞天：壁炉、钢琴、茶桌和一只猫。</p></div>
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:8px;">
     <div class="container">
-      <div class="section-head"><h2>先看看，牧场长什么样</h2><span class="more">3D 牧场里的草坡、栅栏和羊群，进去就能遇见</span></div>
+      <div class="section-head"><h2>先看看，牧场长什么样</h2><span class="more">白天、夜晚、雪天、谷仓和全国地图，进去都能逛到</span></div>
       <div class="promo-shots">
-        <figure><img src="/assets/sheepcome/shot-farm.jpg" alt="羊来牧场 3D 牧场全景：草坡、木栅栏和散落的羊群" loading="lazy" width="963" height="1049"><figcaption>牧场全景：草坡、木栅栏、温室和散落的羊群</figcaption></figure>
-        <figure><img src="/assets/sheepcome/shot-hill.jpg" alt="羊来牧场 3D 羊群互动场景：几只白羊围在草堆与木桶旁吃草" loading="lazy" width="963" height="760"><figcaption>羊群互动：白羊们围在草堆与木桶旁低头吃草</figcaption></figure>
-        <figure><img src="/assets/sheepcome/shot-sheep.jpg" alt="羊来牧场 3D 草地养成场景：一只白羊站在新长出的草地上" loading="lazy" width="720" height="520"><figcaption>草地养成：近看一只羊站在新长出的草地上</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-day.jpg" alt="羊来了 3D 牧场白天全景：草坡、温室和羊群" loading="lazy" width="1200" height="750"><figcaption>白天牧场：草坡、木栅栏、温室和散落的羊群</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-night.jpg" alt="羊来了 3D 牧场夜景：黄色月亮、星星和亮着灯的羊圈" loading="lazy" width="1200" height="750"><figcaption>夜晚与月相：月亮按日期圆缺，满天星星还在闪</figcaption></figure>
+        <figure><img src="/assets/sheepcome/breeds.jpg" alt="羊来了 15 个羊品种图鉴卡片" loading="lazy" width="1200" height="750"><figcaption>品种图鉴：15 张卡片，每只羊都有品种、类型和参考价位</figcaption></figure>
+        <figure><img src="/assets/sheepcome/barn.jpg" alt="羊来了谷仓内部：壁炉、书架、茶桌和猫" loading="lazy" width="1200" height="750"><figcaption>谷仓内部：外面看是小谷仓，推门进去是一间暖木大屋</figcaption></figure>
+        <figure><img src="/assets/sheepcome/map.jpg" alt="羊来了 3D 全国省份地图" loading="lazy" width="1200" height="750"><figcaption>全国牧场地图：看看你家的羊养在哪</figcaption></figure>
+        <figure><img src="/assets/sheepcome/farm-snow.jpg" alt="羊来了 3D 雪天牧场" loading="lazy" width="963" height="1049"><figcaption>雪天牧场：下雪时铺满雪地、飘着雪花，羊群照样在圈里吃草</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:8px;">
     <div class="container">
-      <div class="section-head"><h2>牧场是活的</h2><span class="more">真实季节 · 24 节气 · 实时天气</span></div>
+      <div class="section-head"><h2>15 个品种图鉴</h2><span class="more">从土羔羊到阿拉尚羊，一共 15 个品种</span></div>
+      <div class="promo-breeds">
+        <div class="promo-breed"><div class="t">常见</div><div class="n">普通土羔羊</div><div class="p">¥380</div></div>
+        <div class="promo-breed"><div class="t">常见</div><div class="n">普通土山羊</div><div class="p">¥680</div></div>
+        <div class="promo-breed"><div class="t">常见</div><div class="n">湖羊羔羊</div><div class="p">¥1,200</div></div>
+        <div class="promo-breed"><div class="t">优良</div><div class="n">小尾寒羊</div><div class="p">¥1,800</div></div>
+        <div class="promo-breed"><div class="t">优良</div><div class="n">萨能奶山羊</div><div class="p">¥3,200</div></div>
+        <div class="promo-breed"><div class="t">优良</div><div class="n">杜泊羊</div><div class="p">¥5,500</div></div>
+        <div class="promo-breed"><div class="t">稀有</div><div class="n">安哥拉山羊</div><div class="p">¥8,800</div></div>
+        <div class="promo-breed"><div class="t">稀有</div><div class="n">美利奴羊</div><div class="p">¥12,000</div></div>
+        <div class="promo-breed"><div class="t">稀有</div><div class="n">冰岛羊</div><div class="p">¥22,000</div></div>
+        <div class="promo-breed"><div class="t">珍稀</div><div class="n">雅各布羊（四角羊）</div><div class="p">¥36,000</div></div>
+        <div class="promo-breed"><div class="t">珍稀</div><div class="n">瓦莱黑鼻羊</div><div class="p">¥58,000</div></div>
+        <div class="promo-breed"><div class="t">珍稀</div><div class="n">阿勒泰大尾羊</div><div class="p">¥86,000</div></div>
+        <div class="promo-breed"><div class="t">名贵</div><div class="n">蓝脸莱斯特</div><div class="p">¥150,000</div></div>
+        <div class="promo-breed"><div class="t">传说</div><div class="n">拉多姆羊</div><div class="p">¥320,000</div></div>
+        <div class="promo-breed"><div class="t">天花板</div><div class="n">阿拉尚羊 Arashan</div><div class="p">¥1,280,000</div></div>
+      </div>
+      <p class="promo-note">说明：以上价位仅为游戏内展示参考，不代表真实行情；游戏内不提供任何售卖、交易或购买功能。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="section-head"><h2>牧场是活的</h2><span class="more">真实季节 · 24 节气 · 实时天气 · 昼夜月相</span></div>
       <div class="promo-grid">
         <div class="promo-card"><h3>四季自动切换</h3><p>按真实月份切换春夏秋冬，草色、天空、阳光跟着变。</p></div>
         <div class="promo-card"><h3>24 节气与传感器</h3><p>气象站、温室 CO₂、水肥机的读数随节气刷新。</p></div>
-        <div class="promo-card"><h3>实时天气</h3><p>按所在省份省会的实时天气，晴天阳光更足、下雨会真的下雨、下雪地面会积雪。</p></div>
+        <div class="promo-card"><h3>实时天气与昼夜</h3><p>按所在城市的实时天气换场景；夜里天空变深蓝，月亮按日期圆缺，星星会闪。</p></div>
       </div>
     </div>
   </section>
@@ -332,10 +369,10 @@ img{max-width:100%;}
   <section class="section" style="padding-top:8px;" id="scan">
     <div class="container">
       <div class="promo-scan">
-        <img src="/assets/sheepcome/qr-sheepcome.png" alt="羊来牧场微信扫码登录二维码" width="180" height="180">
+        <img src="/assets/sheepcome/qr-sheepcome.png" alt="羊来了微信扫码登录二维码" width="180" height="180">
         <div>
           <h3>微信扫码登录</h3>
-          <p>用微信扫一扫，登录之后就能进入羊来牧场，看看你的那只羊今天长得怎么样了。也可以直接点按钮进入。</p>
+          <p>用微信扫一扫，登录之后就能进入羊来了，看看你的那只羊今天长得怎么样了。也可以直接点按钮进入。</p>
           <a class="promo-btn" href="https://go.sheepcome.com/" target="_blank" rel="noopener">立即进入牧场 →</a>
           <p class="promo-note">扫不出来？直接点上面的按钮进入。手机上请使用微信扫码。</p>
         </div>
@@ -353,6 +390,8 @@ img{max-width:100%;}
         <dd>WASD 或方向键移动，Shift 加速，走到草丛边自动吃草。吃草累计够了就升级，解锁新品种。</dd>
         <dt>一天能玩多久？</dt>
         <dd>每天吃草有上限（初始 60 丛，越高级越少，最低 15 丛），次日 0 点重置。慢慢养，不用赶。</dd>
+        <dt>谷仓里有什么？</dt>
+        <dd>推门进去是一间暖木大屋：壁炉、书架、钢琴、茶桌、小床、干草堆、鱼缸和一只猫，还有通往地下室的螺旋楼梯。</dd>
         <dt>有广告或内购吗？</dt>
         <dd>没有广告，也没有内购。</dd>
         <dt>手机上能玩吗？</dt>
@@ -365,12 +404,15 @@ img{max-width:100%;}
     <div class="container">
       <div class="section-head"><h2>想了解它怎么做的？</h2><a class="more" href="/posts.html">全部文章 →</a></div>
       <div class="promo-links">
-        <a class="promo-link" href="/posts/sheepcome-case-study.html"><strong>「羊来牧场」案例拆解</strong><span>15 级品种、每日上限、打卡与省份排名</span></a>
-        <a class="promo-link" href="/posts/sheepcome-threejs-renderer-setup.html"><strong>Three.js 场景初始化</strong><span>渲染器、相机、灯光参数逐行拆</span></a>
-        <a class="promo-link" href="/posts/sheepcome-instanced-mesh-farm.html"><strong>InstancedMesh 铺满牧场</strong><span>520 丛草与 378 株秧苗</span></a>
+        <a class="promo-link" href="/posts/sheepcome-case-study.html"><strong>「羊来了」案例拆解</strong><span>15 级品种、每日上限、打卡与省份排名</span></a>
+        <a class="promo-link" href="/posts/sheepcome-breed-codex.html"><strong>15 个品种图鉴</strong><span>稀有度、参考价位与外观参数</span></a>
+        <a class="promo-link" href="/posts/sheepcome-moon-phases.html"><strong>月相怎么算</strong><span>29.53 天朔望月与月亮着色器</span></a>
+        <a class="promo-link" href="/posts/sheepcome-barn-interior.html"><strong>谷仓内部</strong><span>5×4×3 外面，16×11 里面</span></a>
+        <a class="promo-link" href="/posts/sheepcome-sheep-chat.html"><strong>羊羊相遇对话</strong><span>4 套剧本、每套 50+ 句</span></a>
+        <a class="promo-link" href="/posts/sheepcome-bgm-player.html"><strong>牧场背景音乐</strong><span>4 首自研曲目 + 6 个歌单</span></a>
+        <a class="promo-link" href="/posts/sheepcome-night-cycle.html"><strong>昼夜与实时天气</strong><span>日落月升、夜里星星和月亮</span></a>
+        <a class="promo-link" href="/posts/sheepcome-rename-relaunch.html"><strong>改名与改版复盘</strong><span>从「羊来牧场」到「羊来了」</span></a>
         <a class="promo-link" href="/posts/sheepcome-retention-design.html"><strong>4 个留存机制</strong><span>每日上限、连续打卡、省份排名、多人在线</span></a>
-        <a class="promo-link" href="/posts/sheepcome-season-weather-system.html"><strong>季节与天气系统</strong><span>真实季节、24 节气、实时天气</span></a>
-        <a class="promo-link" href="/posts/sheepcome-launch-domains.html"><strong>上线要准备几个域名</strong><span>落地页、主站、平台三级域名</span></a>
       </div>
     </div>
   </section>

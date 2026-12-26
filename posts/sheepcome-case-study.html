@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草 · ReviewKit</title>
-<meta name="description" content="15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来牧场这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。">
-<meta property="og:title" content="「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草">
-<meta property="og:description" content="15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来牧场这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。">
+<title>「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草 · ReviewKit</title>
+<meta name="description" content="15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来了这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。">
+<meta property="og:title" content="「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草">
+<meta property="og:description" content="15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来了这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -296,7 +296,7 @@ img{max-width:100%;}
 </style>
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草", "description": "15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来牧场这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/sheepcome-case-study.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "建站"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草", "description": "15 级品种、每日吃草上限、连续打卡、省份排名——拆解羊来了这款 3D 网页养羊小游戏的产品设计与技术选型，附可直接体验的入口。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/sheepcome-case-study.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "建站"}]}]}</script>
 </head>
 <body>
 <div class="read-progress" id="readProgress"></div>
@@ -317,7 +317,7 @@ img{max-width:100%;}
 <main class="article-wrap">
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/posts.html">全部文章</a> / 建站</div>
   <div class="article-head">
-    <h1>「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草</h1>
+    <h1>「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草</h1>
     <div class="article-meta">
       <span class="pill">建站</span>
       <span>2026-12-25</span>
@@ -328,10 +328,10 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-  <p>羊来牧场（sheepcome.com）是一个打开网页就能玩的 3D 养羊小游戏：不用下载、不用注册，进去就有一只羊在草地上等你。本文从产品机制和技术实现两个角度拆一遍，看看一个轻量网页小游戏是怎么把「看一眼」变成「每天来」的。</p>
+  <p>羊来了（sheepcome.com）是一个打开网页就能玩的 3D 养羊小游戏：不用下载、不用注册，进去就有一只羊在草地上等你。本文从产品机制和技术实现两个角度拆一遍，看看一个轻量网页小游戏是怎么把「看一眼」变成「每天来」的。</p>
   <p>想直接体验，<a href="/posts/sheepcome-launch-domains.html">入口</a>是 <a href="https://go.sheepcome.com/" target="_blank" rel="noopener">go.sheepcome.com</a> ，点「立即进入牧场」会跳到游戏主站。</p>
   <h2>一、它解决的是什么问题</h2>
-  <p>大多数网页小游戏的问题不是不好玩，而是「玩一次就忘」。羊来牧场把目标定得很小：每天来喂一把草、打个卡，看自己的羊长大一点。标语写得很直白——「不必追赶，不必忙碌，养一只属于自己发呆的羊」。</p>
+  <p>大多数网页小游戏的问题不是不好玩，而是「玩一次就忘」。羊来了把目标定得很小：每天来喂一把草、打个卡，看自己的羊长大一点。标语写得很直白——「不必追赶，不必忙碌，养一只属于自己发呆的羊」。</p>
   <ul>
     <li>不用下载：浏览器打开即玩，移动端用微信扫码登录</li>
     <li>不用学习：WASD 或方向键移动，走到草丛边自动吃草</li>
@@ -380,15 +380,15 @@ img{max-width:100%;}
     <h2>六、实机画面</h2>
   <p>下面是牧场里的三张实机截图：雪地里的牧场全景、羊群在草堆旁吃草、以及一只羊站在新长出的草地上。</p>
   <figure style="margin:18px 0 22px;">
-    <img src="/assets/sheepcome/shot-farm.jpg" alt="羊来牧场 3D 牧场全景：草坡、木栅栏和散落的羊群" loading="lazy" width="963" height="1049" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
+    <img src="/assets/sheepcome/shot-farm.jpg" alt="羊来了 3D 牧场全景：草坡、木栅栏和散落的羊群" loading="lazy" width="963" height="1049" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
     <figcaption style="font-size:13px;color:var(--muted);margin-top:8px;">牧场全景：草坡、木栅栏、温室和散落的羊群</figcaption>
   </figure>
   <figure style="margin:18px 0 22px;">
-    <img src="/assets/sheepcome/shot-hill.jpg" alt="羊来牧场 3D 羊群互动场景：几只白羊围在草堆与木桶旁吃草" loading="lazy" width="963" height="760" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
+    <img src="/assets/sheepcome/shot-hill.jpg" alt="羊来了 3D 羊群互动场景：几只白羊围在草堆与木桶旁吃草" loading="lazy" width="963" height="760" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
     <figcaption style="font-size:13px;color:var(--muted);margin-top:8px;">羊群互动：白羊们围在草堆与木桶旁低头吃草</figcaption>
   </figure>
   <figure style="margin:18px 0 22px;">
-    <img src="/assets/sheepcome/shot-sheep.jpg" alt="羊来牧场 3D 草地养成场景：一只白羊站在新长出的草地上" loading="lazy" width="720" height="520" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
+    <img src="/assets/sheepcome/shot-sheep.jpg" alt="羊来了 3D 草地养成场景：一只白羊站在新长出的草地上" loading="lazy" width="720" height="520" style="display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid var(--line);">
     <figcaption style="font-size:13px;color:var(--muted);margin-top:8px;">草地养成：近看一只羊站在新长出的草地上</figcaption>
   </figure>
   <h2>七、值得抄的三点</h2>
@@ -412,8 +412,8 @@ img{max-width:100%;}
   <div class="share-row">
     <span class="share-label">分享：</span>
     <button class="share-btn" id="copyLink" type="button">复制链接</button>
-    <a class="share-btn" href="https://twitter.com/intent/tweet?text=「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草&url=https://kuajingtools.top/posts/sheepcome-case-study.html" target="_blank" rel="noopener">X / Twitter</a>
-    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=「羊来牧场」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草&url=https://kuajingtools.top/posts/sheepcome-case-study.html" target="_blank" rel="noopener">微博</a>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?text=「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草&url=https://kuajingtools.top/posts/sheepcome-case-study.html" target="_blank" rel="noopener">X / Twitter</a>
+    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=「羊来了」案例拆解：一个 Three.js 3D 网页小游戏，怎么让人每天回来喂一把草&url=https://kuajingtools.top/posts/sheepcome-case-study.html" target="_blank" rel="noopener">微博</a>
   </div>
   
   <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">建站</span><a href="/posts/bigcommerce-multistore.html">BigCommerce Multi-Store 多店铺架构与品牌隔离实践</a></div><div class="related-item"><span class="tag">建站</span><a href="/posts/domain-hosting-guide.html">建站成本清单：域名、托管、CDN，一年到底要花多少钱</a></div><div class="related-item"><span class="tag">建站</span><a href="/posts/figma-conversion.html">Figma 转 Shopify 页面落地：设计交付规范与还原度控制</a></div></div></section>
