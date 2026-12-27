@@ -71,6 +71,13 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>Warehouse Slotting and Pick Path Optimization for Small Operations</title>
+<link>https://kuajingtools.top/en/posts/warehouse-slotting-pick-path.html</link>
+<guid>https://kuajingtools.top/en/posts/warehouse-slotting-pick-path.html</guid>
+<description>How to reduce travel time in a small warehouse without a full warehouse management system, using ABC classification and simple layout rules.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>Warehouse Receiving: The Process That Prevents Inventory Errors</title>
 <link>https://kuajingtools.top/en/posts/warehouse-receiving-process.html</link>
 <guid>https://kuajingtools.top/en/posts/warehouse-receiving-process.html</guid>
@@ -208,13 +215,6 @@
 <link>https://kuajingtools.top/en/posts/threejs-source-code-map.html</link>
 <guid>https://kuajingtools.top/en/posts/threejs-source-code-map.html</guid>
 <description>The three.js package unpacks to 678 source files and 361 addon modules. Here is a directory map and a reading order from the renderer down to materials.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Adding a Three.js Viewer to Shopify: Three Approaches and a Speed Budget</title>
-<link>https://kuajingtools.top/en/posts/threejs-shopify-integration.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-shopify-integration.html</guid>
-<description>There are three ways to put a 3D viewer on a Shopify product page: theme files, an app embed, or an iframe. Here is how they compare, plus a performance budget.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>

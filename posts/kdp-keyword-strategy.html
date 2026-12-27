@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KDP 关键词策略：7 个技巧让新书被 Amazon 找到 · ReviewKit</title>
+<meta name="description" content="KDP 最常见的失败不是写得不好，而是没人找得到。这篇讲关键词的底层逻辑、七条实操技巧，以及如何用数据持续优化你的关键词列表。">
+<meta property="og:title" content="KDP 关键词策略：7 个技巧让新书被 Amazon 找到">
+<meta property="og:description" content="KDP 最常见的失败不是写得不好，而是没人找得到。这篇讲关键词的底层逻辑、七条实操技巧，以及如何用数据持续优化你的关键词列表。">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://kuajingtools.top/assets/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
+<link rel="canonical" href="https://kuajingtools.top/posts/kdp-keyword-strategy.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/kdp-keyword-strategy.html">
+<style>
+:root{
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-2:#f1f5f9; --bg:#ffffff; --bg-soft:#f8fafc;
+  --accent:#1d4ed8; --accent-2:#3b82f6; --accent-soft:#eff6ff;
+  --gold:#b45309; --radius:14px; --radius-sm:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;font-size:16px;
+}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.2px;}
+.brand:hover{text-decoration:none;}
+.brand .logo{
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;font-size:15px;font-weight:800;
+}
+.brand .logo-img{width:32px;height:32px;border-radius:8px;display:block;flex:none;}
+.brand .en{font-size:11px;color:var(--muted-2);font-weight:600;letter-spacing:1.5px;margin-left:2px;}
+.site-nav{display:flex;align-items:center;gap:6px;}
+.site-nav a{color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;}
+.site-nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--accent);}
+.site-nav a.active{color:var(--accent);background:var(--accent-soft);}
+.lang-switch{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;margin-left:10px;}
+.lang-switch:hover{color:var(--accent);border-color:#bfdbfe;text-decoration:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  font-size:18px;line-height:1;padding:7px 10px;color:var(--ink-2);cursor:pointer;}
+
+/* hero */
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 320px at 85% -10%,rgba(59,130,246,.10),transparent 70%),
+  radial-gradient(600px 260px at 0% 0%,rgba(29,78,216,.06),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero-art{display:block;width:100%;max-width:520px;justify-self:end;}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #dbeafe;padding:5px 12px;border-radius:999px;letter-spacing:.4px;}
+.hero h1{font-size:42px;line-height:1.22;margin:18px 0 14px;letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:640px;margin:0;}
+.hero .stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-top:24px;}
+.hero-search input{flex:1;padding:13px 18px;border:1px solid var(--line);border-radius:12px;
+  font-size:15.5px;outline:none;background:#fff;color:var(--ink);}
+.hero-search input:focus{border-color:#93c5fd;box-shadow:0 0 0 3px rgba(59,130,246,.12);}
+.hero-search button{padding:0 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.hero-search button:hover{background:#1e40af;}
+.hero .stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.3px;}
+.hero .stat span{font-size:13px;color:var(--muted);}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-art{display:none;}}
+
+/* section */
+.section{padding:44px 0;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-size:22px;margin:0;letter-spacing:-.2px;}
+.section-head .more{font-size:13.5px;color:var(--muted);}
+
+/* topic chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;}
+.chip{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);
+  padding:7px 14px;border-radius:999px;}
+.chip:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 20px 18px;transition:.18s ease;
+}
+.card:hover{border-color:#bfdbfe;box-shadow:var(--shadow);transform:translateY(-2px);}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;margin-bottom:12px;align-self:flex-start;}
+.card h3{font-size:17px;line-height:1.45;margin:0 0 8px;font-weight:700;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--accent);text-decoration:none;}
+.card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;}
+.card .card-meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+.card .meta{margin-top:14px;font-size:12px;color:var(--muted-2);}
+.card-thumb{display:block;margin:-20px -20px 14px;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:var(--bg-soft);}
+.card-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;transition:transform .25s ease;}
+.card:hover .card-thumb img{transform:scale(1.03);}
+
+
+/* list (all articles) */
+.post-list{display:flex;flex-direction:column;}
+.post-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);align-items:flex-start;}
+.post-thumb{flex:none;width:132px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--bg-soft);display:block;}
+.post-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/630;}
+.post-item .tag{flex:none;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+  padding:3px 9px;border-radius:6px;height:fit-content;margin-top:3px;}
+.post-item .body{min-width:0;}
+.post-item a.title{color:var(--ink);font-size:17px;font-weight:650;}
+.post-item a.title:hover{color:var(--accent);text-decoration:none;}
+.post-item p{color:var(--muted);font-size:13.5px;margin:5px 0 0;}
+
+/* article */
+.article-wrap{max-width:760px;margin:0 auto;padding:36px 24px 72px;}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.breadcrumb a{color:var(--muted);}
+.breadcrumb a:hover{color:var(--accent);}
+.article-head h1{font-size:34px;line-height:1.3;margin:0 0 14px;letter-spacing:-.4px;}
+.article-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);
+  padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+.article-meta .pill{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px;}
+.article-body h2{font-size:23px;margin:38px 0 14px;letter-spacing:-.2px;line-height:1.4;}
+.article-body h3{font-size:18px;margin:26px 0 10px;}
+.article-body p{margin:0 0 16px;}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px;}
+.article-body li{margin:7px 0;}
+.article-body table{border-collapse:collapse;width:100%;margin:18px 0 22px;font-size:14.5px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+.article-body th{background:var(--bg-soft);font-weight:700;color:var(--ink-2);}
+.article-body tr:last-child td{border-bottom:none;}
+.article-body blockquote{margin:20px 0;padding:14px 18px;background:var(--bg-soft);border-left:3px solid var(--accent);
+  border-radius:0 8px 8px 0;color:var(--ink-2);}
+.article-body pre{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:10px;
+  overflow-x:auto;font-size:13.5px;line-height:1.65;margin:18px 0 22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+.article-body pre code{background:none;padding:0;color:inherit;font-size:inherit;}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+
+/* cta */
+.cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.cta h3{margin:0 0 8px;font-size:18px;}
+.cta p{margin:0;color:var(--muted);font-size:14px;}
+
+/* subscribe */
+.subscribe{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:30px 28px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
+  border:1px solid #dbeafe;}
+.subscribe h2{font-size:22px;margin:0 0 8px;}
+.subscribe p{margin:0;color:var(--muted);font-size:14.5px;}
+.subscribe-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-primary{background:var(--accent);color:#fff;font-size:14px;font-weight:700;padding:10px 20px;
+  border-radius:999px;text-decoration:none;}
+.btn-primary:hover{background:#1e40af;text-decoration:none;color:#fff;}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);font-size:14px;font-weight:600;padding:10px 20px;
+  border-radius:999px;text-decoration:none;background:#fff;}
+.btn-ghost:hover{border-color:#bfdbfe;color:var(--accent);text-decoration:none;}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 30px;margin-top:20px;}
+.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;}
+.site-footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted-2);margin:0 0 12px;}
+.site-footer a{display:block;color:var(--ink-2);font-size:14px;margin:6px 0;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer .about{font-size:13.5px;color:var(--muted);line-height:1.7;max-width:340px;}
+.social-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.social-row a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;margin:0;}
+.social-row a:hover{color:var(--accent);border-color:#bfdbfe;background:var(--accent-soft);text-decoration:none;}
+.site-footer .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted-2);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .site-footer .cols{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:32px;}
+}
+@media(max-width:640px){
+  .grid,.grid-2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .site-nav{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:8px 18px 14px;gap:2px;box-shadow:0 12px 24px -16px rgba(15,23,42,.25);}
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:10px 12px;}
+  .site-header .container{position:relative;}
+  .site-header .container{height:56px;}
+  .hero h1{font-size:25px;letter-spacing:-.2px;}
+  .hero p.lead{font-size:15.5px;}
+  .hero .stats{gap:18px;}
+  .hero .stat b{font-size:22px;}
+  .container{padding:0 18px;}
+  .card{padding:16px;}
+  .card h3{font-size:16px;}
+  .article-wrap{padding:24px 18px 56px;}
+  .article-body h2{font-size:20px;margin:28px 0 10px;}
+  .article-body p,.article-body li{font-size:15.5px;}
+  .article-body table{font-size:13.5px;}
+  .subscribe{padding:22px 18px;}
+  .subscribe h2{font-size:19px;}
+  .prevnext{grid-template-columns:1fr;}
+  .pn-next{text-align:left;}
+  .related-grid{grid-template-columns:1fr;}
+
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:27px;}
+  .hero .stats{gap:22px;}
+  .article-head h1{font-size:26px;}
+  .site-footer .cols{grid-template-columns:1fr;}
+}
+
+
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
+  background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .08s linear;}
+.article-wrap{max-width:100%;position:relative;}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 760px minmax(0,1fr);gap:0;align-items:start;}
+.article-body{grid-column:2;max-width:760px;width:100%;}
+.article-aside{grid-column:3;justify-self:end;align-self:start;width:248px;margin-right:24px;position:sticky;top:88px;z-index:40;}
+.page-views{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;}
+.page-views b{font-weight:700;color:var(--ink-2);}
+.article-aside .toc{background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 16px 14px;box-shadow:var(--shadow);}
+.toc{position:relative;border-left:2px solid var(--line);padding:2px 0 2px 16px;}
+.toc-title{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted-2);letter-spacing:1px;margin-bottom:10px;}
+.toc-pct{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:0;font-variant-numeric:tabular-nums;}
+.toc-progress{height:3px;border-radius:999px;background:var(--line-2);overflow:hidden;margin:0 0 12px;}
+.toc-progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#1d4ed8,#3b82f6);transition:width .12s linear;}
+.toc ul{list-style:none;margin:0;padding:0;}
+.toc li{margin:7px 0;line-height:1.45;}
+.toc a{display:block;color:var(--muted);font-size:13px;text-decoration:none;padding:2px 0 2px 10px;margin-left:-10px;border-radius:4px;transition:color .15s ease,background .15s ease;}
+.toc a:hover{color:var(--accent);}
+.toc a.active{color:var(--accent);font-weight:700;background:var(--accent-soft);}
+.toc .toc-sub{padding-left:12px;}
+.toc .toc-sub a{font-size:12.5px;}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:36px 0 0;
+  padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.share-label{font-size:13px;color:var(--muted);}
+.share-btn{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--bg-soft);
+  border:1px solid var(--line);padding:7px 14px;border-radius:999px;cursor:pointer;text-decoration:none;}
+.share-btn:hover{border-color:#bfdbfe;color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.related{margin:36px 0 0;}
+.related h2{font-size:19px;margin:0 0 16px;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.related-item{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;transition:.18s ease;}
+.related-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);}
+.related-item .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:2px 8px;border-radius:5px;margin-bottom:8px;}
+.related-item a{display:block;color:var(--ink);font-size:14.5px;font-weight:650;line-height:1.5;}
+.related-item a:hover{color:var(--accent);text-decoration:none;}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 0;}
+.pn-item{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;background:#fff;text-decoration:none;transition:.18s ease;}
+.pn-item:hover{border-color:#bfdbfe;box-shadow:var(--shadow);text-decoration:none;}
+.pn-label{font-size:12px;color:var(--muted-2);font-weight:600;}
+.pn-title{font-size:14.5px;color:var(--ink);font-weight:650;line-height:1.45;}
+.pn-next{text-align:right;}
+.back-top{position:fixed;right:24px;bottom:24px;width:42px;height:42px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:18px;line-height:1;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;}
+.back-top.show{display:flex;}
+.ad-slot{margin:28px 0;padding:16px;border:1px dashed var(--line);border-radius:12px;
+  background:var(--bg-soft);text-align:center;min-height:90px;}
+.affiliate-disclosure{font-size:12.5px;color:var(--muted);background:var(--bg-soft);
+  border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 20px;}
+.aff-link{font-weight:600;}
+.article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+.share-row,.prevnext,.related,.cta,.ad-slot{max-width:760px;margin-left:auto;margin-right:auto;}
+@media(max-width:1320px){
+  .article-layout{display:block;}
+  .article-aside{display:none;}
+  .article-body{margin-left:auto;margin-right:auto;}
+  .article-head,.breadcrumb{max-width:760px;margin-left:auto;margin-right:auto;}
+}
+@media(max-width:900px){
+  .related-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
+
+</style>
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "KDP 关键词策略：7 个技巧让新书被 Amazon 找到", "description": "KDP 最常见的失败不是写得不好，而是没人找得到。这篇讲关键词的底层逻辑、七条实操技巧，以及如何用数据持续优化你的关键词列表。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-CN", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kuajingtools.top/posts/kdp-keyword-strategy.html"}, "author": {"@type": "Organization", "name": "ReviewKit"}, "publisher": {"@type": "Organization", "name": "ReviewKit"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://kuajingtools.top/"}, {"@type": "ListItem", "position": 2, "name": "全部文章", "item": "https://kuajingtools.top/posts.html"}, {"@type": "ListItem", "position": 3, "name": "KDP"}]}]}</script>
+</head>
+<body>
+<div class="read-progress" id="readProgress"></div>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><img class="logo-img" src="/assets/logo.svg" alt="ReviewKit" width="32" height="32">ReviewKit<span class="en">REVIEWKIT</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="菜单">☰</button>
+    <nav class="site-nav" id="siteNav">
+      <a href="/">首页</a>
+      <a href="/posts.html">全部文章</a>
+      <a href="/search.html">搜索</a>
+      <a href="/about.html">关于我们</a>
+      <a href="/author.html">编辑部</a>
+      <a class="lang-switch" href="/en/">EN</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/posts.html">全部文章</a> / KDP</div>
+  <div class="article-head">
+    <h1>KDP 关键词策略：7 个技巧让新书被 Amazon 找到</h1>
+    <div class="article-meta">
+      <span class="pill">KDP</span>
+      <span>2026-12-27</span>
+      <span>约 8 分钟阅读</span>
+      <span class="page-views">阅读 <b id="pageViews">—</b> 次</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <article class="article-body" id="articleBody">
+
+<p><a href="/posts/kdp-print-cost-pricing.html">KDP</a> 新书最大的问题不是销量为零，而是<strong>销量为零且没有任何数据告诉你为什么</strong>。因为 Amazon 不公开搜索排名算法，作者只能通过几个间接信号来推断。很多作者写完书、填完关键词、然后等三个月，结果是零曝光。</p>
+<p>关键词是 KDP 唯一一个你可以主动优化且直接影响曝光的变量。这篇讲底层逻辑和实操技巧。</p>
+<h2>底层逻辑：关键词不是标签，是搜索词</h2>
+<p>Amazon 关键词后台有 7 个槽位，每槽 50 字符，合计约 350 字符。这 350 字符不是七个<a href="/posts/amazon-fba-prep-standards.html">标签</a>，是<strong>一张给 Amazon 系统的说明</strong>，告诉它你的书应该出现在哪些搜索查询下。</p>
+<p>三个必须理解的规则：</p>
+<ul>
+<li><strong>不要重复书名里的词</strong>。书名与副标题已经在标题字段里了，重复浪费槽位。</li>
+<li><strong>不要用品牌名</strong>。用其他畅销作者的名字做关键词违反 Amazon 政策，可能导致下架。</li>
+<li><strong>词序不影响</strong>。但词组的组合方式会影响命中率，尽量用完整的常见搭配而不是孤立单词。</li>
+</ul>
+<h2>七个实操技巧</h2>
+<ol>
+<li><strong>用「买家搜索词」而不是「你写的分类」</strong>。你写的分类决定书放在哪个货架（发现路径），买家搜索词决定书出现在哪个结果页（搜索路径）。两者都要做，但搜索词的优先级更高。来源：Amazon 搜索框下拉、竞品书详情页的关键词、搜索结果广告（如果你在投 Book Ads）。</li>
+<li><strong>把 350 字符用满</strong>。大量作者只填了不到一半。重复写同样的话没有意义，但把 7 个槽位填满不同词组的组合，能显著扩大匹配面。</li>
+<li><strong>按「核心词 + 修饰词」组合</strong>。比如核心词「journal」可以组合为「journal for anxiety」「anxiety journal」等不同搭配，覆盖不同的长尾查询。</li>
+<li><strong>分槽位放不同层级</strong>：1-2 个槽放高流量核心词，3-4 个放中等竞争的长尾组合，5-7 个放低竞争的长尾。分层能兼顾曝光量与转化率。</li>
+<li><strong>同时写进书内的可见位置</strong>。副标题、以及书的前几页出现的关键词，本身也会被索引。这与后台关键词形成双重覆盖。</li>
+<li><strong>关注类目选择</strong>。类目决定了「最佳 sellers 榜」的曝光机会，也是转化率的重要参考。选类目时看这个类目下畅销书有没有明显强者——如果有，说明类目头部效应强。</li>
+<li><strong>每 30-45 天更新一次</strong>。Amazon 允许每 3 天更新一次关键词，但频繁改动会导致你的书在索引里「不稳定」。一个月调一次是较好的节奏。</li>
+</ol>
+<h2>用数据优化关键词</h2>
+<p>关键词调整必须基于数据，否则就是拍脑袋。可用的信号：</p>
+
+<table>
+<tr><th>信号</th><th>数据来源</th><th>说明什么</th></tr>
+<tr><td>搜索关键词报告</td><td>KDP 控制台</td><td>你的书被哪些<a href="/posts/amazon-advertising-negative-keyword-list.html">搜索词</a>触发了</td></tr>
+<tr><td>页面浏览次数</td><td>KDP 控制台</td><td>曝光的总量变化</td></tr>
+<tr><td>销售转化率</td><td>页面浏览 ÷ 订单</td><td>关键词带来的流量是否精准</td></tr>
+<tr><td>Book Ads 搜索词</td><td>广告后台</td><td>用户实际在搜什么</td></tr>
+<tr><td>竞品关键词</td><td>竞品详情页</td><td>同类书覆盖了哪些词</td></tr>
+</table>
+
+<p>关键判断逻辑：<strong>曝光低但转化率高</strong>说明关键词太窄或竞争太强，需要拓展；<strong>曝光高但转化率低</strong>说明关键词太泛，引来了不匹配的人；<strong>曝光和转化都低</strong>说明书本身的内容或封面有问题，不是关键词问题。<strong>先排除第三种，再优化第一种和第二种</strong>，顺序不能反。</p>
+<h2>实操补充：90 天的关键词迭代节奏</h2>
+<ol>
+<li><strong>第 1-2 周</strong>：定版关键词列表。核心词 2 个 + 长尾组合 12-15 个，覆盖 7 个槽位。</li>
+<li><strong>第 3-6 周</strong>：先不动关键词，观察自然曝光。把页浏览数作为基线记下来。</li>
+<li><strong>第 7-10 周</strong>：第一次调整。保留表现最好的 3-4 个词，替换掉没有带来任何浏览的词，引入新词。<strong>一次只改一部分</strong>，全部重写等于没有对照。</li>
+<li><strong>第 11-13 周</strong>：第二次调整，看是否有第二轮提升。如果连续两轮调整后指标不再改善，说明问题在书本身（封面、简介、评价数），应转向那里。</li>
+</ol>
+<p>最后一个提醒：关键词能带来曝光，但<strong>封面决定点击率，简介和前几页决定转化</strong>。如果一个书曝光不错但转化很差，调整关键词是治标，正确的动作是重做封面。</p>
+
+    </article>
+    <aside class="article-aside">
+    <div class="toc" id="toc">
+      <div class="toc-title">目录<span class="toc-pct" id="tocPct">0%</span></div>
+      <div class="toc-progress"><span id="tocBar"></span></div>
+      <ul id="tocList"></ul>
+    </div>
+    </aside>
+  </div>
+  <div class="share-row">
+    <span class="share-label">分享：</span>
+    <button class="share-btn" id="copyLink" type="button">复制链接</button>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?text=KDP 关键词策略：7 个技巧让新书被 Amazon 找到&url=https://kuajingtools.top/posts/kdp-keyword-strategy.html" target="_blank" rel="noopener">X / Twitter</a>
+    <a class="share-btn" href="https://service.weibo.com/share/share.php?title=KDP 关键词策略：7 个技巧让新书被 Amazon 找到&url=https://kuajingtools.top/posts/kdp-keyword-strategy.html" target="_blank" rel="noopener">微博</a>
+  </div>
+  
+  <section class="related"><h2>相关阅读</h2><div class="related-grid"><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-ads-basics.html">Amazon Ads 投书广告：新手入门</a></div><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-author-platform.html">KDP 作者平台：建立读者邮件列表</a></div><div class="related-item"><span class="tag">KDP</span><a href="/posts/kdp-book-cover-design.html">KDP 封面设计：影响点击率的关键要素</a></div></div></section>
+  
+  <div class="cta">
+    <h3>想第一时间看到新内容？</h3>
+    <p>本站持续更新跨境出海工具测评与增长方法，收藏书签 <strong>kuajingtools.top</strong>，或从「全部文章」按主题浏览。</p>
+  </div>
+</main>
+<button class="back-top" id="backTop" type="button" aria-label="返回顶部">↑</button>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px;"><img class="logo-img" src="/assets/logo.svg" alt="ReviewKit" width="28" height="28">ReviewKit</a>
+        <p class="about">ReviewKit：面向跨境出海从业者的工具评测与 AI 评测。覆盖独立站、亚马逊、TikTok Shop、SEO、广告投放与 AI 效率工具。</p>
+        <div class="social-row">
+          <a href="/feed.xml" title="RSS">RSS</a>
+          <a href="/en/" title="English site">EN</a>
+          <a href="/author.html" title="编辑部">编辑部</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="/posts.html">全部文章</a>
+        <a href="/posts.html?tag=跨境">跨境平台</a>
+        <a href="/posts.html?tag=独立站">独立站</a>
+        <a href="/posts.html?tag=SEO">SEO 增长</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="/about.html">关于我们</a>
+        <a href="/about.html#contact">联系我们</a>
+        <a href="/about.html#disclaimer">免责声明</a>
+        <a href="/feed.xml">RSS 订阅</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ReviewKit · kuajingtools.top</span>
+      <span>专注跨境出海工具与增长方法</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var t = document.getElementById('navToggle');
+  var n = document.getElementById('siteNav');
+  if(t && n) t.addEventListener('click', function(){ n.classList.toggle('open'); });
+})();
+</script>
+<script>
+(function(){
+  var bar = document.getElementById('readProgress');
+  var body = document.getElementById('articleBody');
+  function onScroll(){
+    if(!bar || !body) return;
+    var top = body.getBoundingClientRect().top + window.pageYOffset;
+    var h = body.offsetHeight - window.innerHeight;
+    var p = h > 0 ? (window.pageYOffset - top) / h : 0;
+    bar.style.width = Math.max(0, Math.min(1, p)) * 100 + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // 自动目录（滚动高亮 + 阅读进度）
+  var tocList = document.getElementById('tocList');
+  var heads = body ? body.querySelectorAll('h2, h3') : [];
+  var tocLinks = [];
+  if(tocList && heads.length){
+    for(var i=0;i<heads.length;i++){
+      var h = heads[i];
+      var id = 'sec-' + i;
+      h.id = id;
+      var li = document.createElement('li');
+      li.className = h.tagName === 'H3' ? 'toc-sub' : 'toc-item';
+      var a = document.createElement('a');
+      a.href = '#' + id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      tocList.appendChild(li);
+      tocLinks.push(a);
+    }
+    var tocBar = document.getElementById('tocBar');
+    var tocPct = document.getElementById('tocPct');
+    var activeIdx = -1;
+    function updateToc(){
+      var idx = 0;
+      var y = window.pageYOffset + 120;
+      for(var j=0;j<heads.length;j++){
+        if(heads[j].getBoundingClientRect().top + window.pageYOffset <= y) idx = j;
+      }
+      if(idx !== activeIdx){
+        if(activeIdx >= 0 && tocLinks[activeIdx]) tocLinks[activeIdx].classList.remove('active');
+        if(tocLinks[idx]) tocLinks[idx].classList.add('active');
+        activeIdx = idx;
+      }
+      if(tocBar && body){
+        var t = body.getBoundingClientRect().top + window.pageYOffset;
+        var hh = body.offsetHeight - window.innerHeight;
+        var pp = hh > 0 ? (window.pageYOffset - t) / hh : 0;
+        pp = Math.max(0, Math.min(1, pp));
+        tocBar.style.width = (pp * 100).toFixed(1) + '%';
+        if(tocPct) tocPct.textContent = Math.round(pp * 100) + '%';
+      }
+    }
+    window.addEventListener('scroll', updateToc, {passive:true});
+    window.addEventListener('resize', updateToc);
+    updateToc();
+  } else if(document.getElementById('toc')){
+    document.getElementById('toc').style.display = 'none';
+  }
+
+  // 复制链接
+  var btn = document.getElementById('copyLink');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '已复制';
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+        });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(t);
+        btn.textContent = '已复制';
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+      }
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var el = document.getElementById('pageViews');
+  if(!el) return;
+  var KEY = 'kuajingtools-site/kdp-keyword-strategy';
+  fetch('https://abacus.jasoncameron.dev/hit/' + KEY)
+    .then(function(r){ return r.json(); })
+    .then(function(d){ if(d && typeof d.value === 'number'){ el.textContent = Number(d.value).toLocaleString('zh-CN'); } })
+    .catch(function(){});
+})();
+</script>
+</body>
+</html>
