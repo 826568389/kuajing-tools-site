@@ -22,6 +22,13 @@
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
+<title>Choosing a WMS: A Selection Checklist for Own Warehouses and Overseas Warehouses</title>
+<link>https://kuajingtools.top/en/posts/wms-warehouse-management-system.html</link>
+<guid>https://kuajingtools.top/en/posts/wms-warehouse-management-system.html</guid>
+<description>Once SKUs and orders multiply, spreadsheets stop working for the warehouse. What a WMS covers, how to evaluate it, its relationship with the ERP, and a rollout cadence.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
 <title>Win-Back Email Campaigns: Bringing Dormant Buyers Back</title>
 <link>https://kuajingtools.top/en/posts/win-back-email-campaign.html</link>
 <guid>https://kuajingtools.top/en/posts/win-back-email-campaign.html</guid>
@@ -61,6 +68,20 @@
 <link>https://kuajingtools.top/en/posts/weee-battery-compliance-guide.html</link>
 <guid>https://kuajingtools.top/en/posts/weee-battery-compliance-guide.html</guid>
 <description>Electricals and products with batteries carry registration, labelling and take-back obligations. Here is what online sellers must do in each EU market.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>WeChat Channels E-commerce: Live Selling Inside the WeChat Ecosystem</title>
+<link>https://kuajingtools.top/en/posts/wechat-channels-ecommerce.html</link>
+<guid>https://kuajingtools.top/en/posts/wechat-channels-ecommerce.html</guid>
+<description>WeChat Channels is not a Douyin clone. Distribution runs on the social graph, and conversion happens in Official Accounts, groups and Work WeChat. Here is how to set it up.</description>
+<pubDate>2026-12-20</pubDate>
+</item>
+<item>
+<title>Webflow for E-commerce: Where Design Freedom Ends and Commerce Begins</title>
+<link>https://kuajingtools.top/en/posts/webflow-ecommerce-guide.html</link>
+<guid>https://kuajingtools.top/en/posts/webflow-ecommerce-guide.html</guid>
+<description>Webflow suits design-led brand sites. A clear look at its CMS, commerce features, SEO capability, pricing structure and the sellers it fits.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 <item>
@@ -194,27 +215,6 @@
 <link>https://kuajingtools.top/en/posts/threejs-upgrade-checklist.html</link>
 <guid>https://kuajingtools.top/en/posts/threejs-upgrade-checklist.html</guid>
 <description>Upgrading three.js often breaks rendering without any code change. Here is an actionable checklist covering colour space, WebGL1 removal, light units and tone mapping defaults.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Three.js TransformControls: Drag to Move, Rotate and Scale Objects</title>
-<link>https://kuajingtools.top/en/posts/threejs-transform-controls.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-transform-controls.html</guid>
-<description>Want to drag, rotate and scale objects in a 3D scene? TransformControls provides ready-made handles. Here is usage, the source methods, and resolving the conflict with OrbitControls.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>3D Text in Three.js: TextGeometry and FontLoader</title>
-<link>https://kuajingtools.top/en/posts/threejs-text-3d.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-text-3d.html</guid>
-<description>Need text inside a 3D scene? Here is TextGeometry, how to load a typeface JSON font, the defaults in the source, and how it compares with HTML overlays.</description>
-<pubDate>2026-12-20</pubDate>
-</item>
-<item>
-<title>Reading the Three.js Source: Where to Start in r170</title>
-<link>https://kuajingtools.top/en/posts/threejs-source-code-map.html</link>
-<guid>https://kuajingtools.top/en/posts/threejs-source-code-map.html</guid>
-<description>The three.js package unpacks to 678 source files and 361 addon modules. Here is a directory map and a reading order from the renderer down to materials.</description>
 <pubDate>2026-12-20</pubDate>
 </item>
 </channel></rss>
