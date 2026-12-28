@@ -144,7 +144,10 @@ img{max-width:100%;}
 .article-body tr:last-child td{border-bottom:none;}
 .article-body blockquote{margin:20px 0;padding:14px 18px;background:var(--bg-soft);border-left:3px solid var(--accent);
   border-radius:0 8px 8px 0;color:var(--ink-2);}
-.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;}
+.article-body pre{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:10px;
+  overflow-x:auto;font-size:13.5px;line-height:1.65;margin:18px 0 22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+.article-body pre code{background:none;padding:0;color:inherit;font-size:inherit;}
+.article-body code{background:var(--bg-soft);padding:2px 6px;border-radius:5px;font-size:.92em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
 
 /* cta */
 .cta{margin:44px 0 0;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(135deg,#eff6ff,#f8fafc);
@@ -271,7 +274,7 @@ img{max-width:100%;}
   <section class="search-hero">
     <div class="container">
       <h1>搜索文章</h1>
-      <p class="sub">共 539 篇实操文章，输入关键词全文搜索。</p>
+      <p class="sub">共 852 篇实操文章，输入关键词全文搜索。</p>
       <form class="search-form" id="searchForm" action="/search.html" method="get">
         <input id="searchInput" type="search" name="q" placeholder="搜索标题、内容或主题，例如：亚马逊 FBA" autocomplete="off">
         <button type="submit">搜索</button>
