@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/ecommerce-data-consistency-audit.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ecommerce-data-consistency-audit.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/b2b-marketplace-listing-data-standards.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,20 +328,22 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/b2b-marketplace-listing-data-standards.html">Read in English →</a></p>
+
 
 <p>独立站的常见事故有三个：卖出去不存在的库存、结算页价格与订单价格不一致、支付成功但订单状态没更新。它们的共同点是都发生在多个系统之间，而每个系统单独看都没错。</p>
 <h2>三个系统与它们的边界</h2>
 <table>
 <tr><th>系统</th><th>负责</th><th>典型不一致</th></tr>
-<tr><td>前台商城</td><td>展示、购物车、结账</td><td>缓存未刷新，展示的是旧库存</td></tr>
+<tr><td>前台商城</td><td>展示、购物车、结账</td><td><a href="/posts/ai-workflow-model-routing.html">缓存</a>未刷新，展示的是旧库存</td></tr>
 <tr><td>后台 <a href="/posts/erp-for-ecommerce.html">ERP</a> / <a href="/posts/warehouse-operations-efficiency.html">WMS</a></td><td>库存、订单、发货</td><td>更新延迟，扣减动作滞后</td></tr>
 <tr><td>支付网关</td><td>支付状态</td><td>回调延迟或丢失，订单卡在待支付</td></tr>
 </table>
-<p>问题的根源通常不是系统有 bug，而是没有为「延迟」和「失败」设计处理路径。系统之间的数据从来不是瞬时一致的，任何一个依赖「读到最新值」的逻辑，都会在高并发或异常时出错。</p>
+<p>问题的根源通常不是系统有 bug，而是没有为「延迟」和「失败」设计<a href="/posts/returns-portal-implementation.html">处理路径</a>。系统之间的数据从来不是瞬时一致的，任何一个依赖「读到最新值」的逻辑，都会在高并发或异常时出错。</p>
 <h2>库存一致性：宁可少卖不可超卖</h2>
 <p>库存处理有两种策略，各有明确场景：</p>
 <ul>
-<li><strong>下单即扣（预留）</strong>：提交订单时立刻锁定库存。优点是几乎不会超卖；缺点是恶意下单会占用库存，需要设置超时释放机制。</li>
+<li><strong>下单即扣（预留）</strong>：提交订单时立刻锁定库存。优点是几乎不会<a href="/posts/ecommerce-unit-economics.html">超卖</a>；缺点是恶意下单会占用库存，需要设置超时释放机制。</li>
 <li><strong>付款后扣</strong>：支付成功才扣库存。库存利用率高，但会有超卖风险。</li>
 </ul>
 <p>对于高单价或库存紧张的商品，下单即扣更安全；对于库存充足、转化率高的商品，付款后扣能提高可售数量。关键是：无论选哪种，都要处理好「下单后未付款」的释放，以及「支付成功但扣减失败」的补偿逻辑——后者必须能自动修复，否则会出现已付款但无法发货的单。</p>

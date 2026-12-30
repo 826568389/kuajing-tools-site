@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/ai-workflow-model-routing.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/ai-workflow-model-routing.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/edge-personalisation-cloudflare-workers.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,6 +328,8 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/edge-personalisation-cloudflare-workers.html">Read in English →</a></p>
+
 
 <p>把每个任务都丢给最贵的模型，是很多 AI 工作流看起来简单但成本失控的原因。实际上，绝大多数任务的难度差异极大，而价格差异也极大。</p>
 <h2>按任务难度分级路由</h2>
@@ -346,11 +349,11 @@ img{max-width:100%;}
 <ul>
 <li><strong>先做任务分类，再选模型</strong>：用一个极轻量的分类器（甚至关键词规则）判断任务类型，再分发到对应模型。</li>
 <li><strong>对高置信度任务直接用小模型</strong>：让小模型输出置信标记，低置信度的才升级到强模型重做。这是控制成本最有效的模式。</li>
-<li><strong>把强模型用于「验证」而非「生成」</strong>：小模型生成初稿，强模型只做校验和纠偏，比全程用强模型便宜得多。</li>
+<li><strong>把强模型用于「验证」而非「<a href="/posts/ai-image-generation.html">生成</a>」</strong>：小模型生成<a href="/posts/ai-content-workflow-seo.html">初稿</a>，强模型只做校验和纠偏，比全程用强模型便宜得多。</li>
 <li><strong>固定高频任务的模型版本</strong>：频繁更换模型版本会让输出质量波动，还会让你的测试基准失效。</li>
 </ul>
 <h2>上下文缓存的收益</h2>
-<p>如果工作流里每次都带着一份很长的系统提示词、知识片段或示例集，这些内容每次请求都在重复计费。缓存机制可以让重复的上下文部分按显著更低的价格计费。</p>
+<p>如果工作流里每次都带着一份很长的系统提示词、知识片段或示例集，这些内容每次请求都在重复计费。<a href="/posts/web-vitals-optimization-checklist.html">缓存</a>机制可以让重复的上下文部分按显著更低的价格计费。</p>
 <p>触发缓存的关键是<strong>前缀稳定性</strong>：缓存只对完全一致的开头部分生效。所以：</p>
 <ol>
 <li>把<strong>稳定内容放前面</strong>：系统提示词、长期不变的规则、示例集放最前面。</li>

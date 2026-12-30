@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/meta-pixel-conversions-api-deduplication.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/meta-pixel-conversions-api-deduplication.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/server-side-tracking-first-party-data.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,15 +328,17 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/server-side-tracking-first-party-data.html">Read in English →</a></p>
 
-<p>同时部署 Pixel 和 Conversions API 的目的很明确：弥补浏览器端被拦截造成的数据丢失。但如果两边参数口径不一致，平台拿到的是两套互相矛盾的数据，反而比只用浏览器端更糟。</p>
+
+<p>同时部署 Pixel 和 <a href="/posts/meta-conversions-api.html">Conversions API</a> 的目的很明确：弥补浏览器端被拦截造成的数据丢失。但如果两边参数口径不一致，平台拿到的是两套互相矛盾的数据，反而比只用浏览器端更糟。</p>
 <h2>两端口径差异的常见来源</h2>
 
 <table>
 <tr><th>差异来源</th><th>浏览器端表现</th><th>服务器端表现</th><th>影响</th></tr>
 <tr><td>事件命名</td><td>Purchase（下划线/驼峰混用）</td><td>purchase</td><td>无法归因，转化被拆成两段</td></tr>
 <tr><td>金额字段</td><td>value=129.00</td><td>value=129 或含税不同</td><td>ROAS 计算偏离</td></tr>
-<tr><td>商品 ID</td><td>用 SKU 字符串</td><td>用商品 ID 数字</td><td>商品级转化归因失效</td></tr>
+<tr><td>商品 ID</td><td>用 <a href="/posts/inventory-abc-analysis.html">SKU</a> 字符串</td><td>用商品 ID 数字</td><td>商品级转化归因失效</td></tr>
 <tr><td>时间戳</td><td>点击时记录</td><td>服务器接收时生成</td><td>事件顺序错乱</td></tr>
 <tr><td>币种</td><td>USD</td><td>未传或传 USD</td><td><a href="/posts/cross-border-financial-reporting.html">多币种</a>店铺 ROAS 偏差</td></tr>
 </table>
@@ -343,7 +346,7 @@ img{max-width:100%;}
 <p>其中时间戳和币种两项最隐蔽。事件时间戳如果用服务器接收时间，会比真实购买时间晚几十秒到几分钟，在短时间内多次下单的场景下会造成顺序错误；币种缺失则会让混合币种账户的 ROAS 完全不可信。</p>
 <h2>去重是怎么工作的</h2>
 <p>平台用事件 ID 来识别同一次转化被上报两次。当浏览器端和服务器端上报同一个事件时，两边必须携带完全相同的 event_id，平台才把它们合并为一次转化，并保留更完整的参数（通常是优先采用服务端数据）。</p>
-<p>常见的错误是只在服务端生成 event_id，而浏览器端用空值或随机值。这会导致同一笔订单被计为两次转化，平台学到「转化更频繁」，出价模型随即抬高出价——这正是双埋点做错后 ROAS 反而变差的主要原因。</p>
+<p>常见的错误是只在服务端生成 event_id，而浏览器端用空值或随机值。这会导致同一笔订单被计为两次转化，平台学到「转化更频繁」，出价模型随即抬高出价——这正是双<a href="/posts/ga4-custom-event-design.html">埋点</a>做错后 ROAS 反而变差的主要原因。</p>
 <h2>排查数据一致性的方法</h2>
 <ol>
 <li><strong>在事件管理器里做并行比对</strong>：抽样 20-30 笔真实订单，对比两端口径的事件名、金额、币种、商品 ID、event_id。</li>

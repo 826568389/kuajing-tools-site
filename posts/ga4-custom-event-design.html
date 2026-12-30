@@ -328,13 +328,13 @@ img{max-width:100%;}
   <div class="article-layout">
     <article class="article-body" id="articleBody">
 
-<p>GA4 的自定义事件一多，就会出现典型病症：事件列表长得看不到底，报表里的数据对不上业务认知，最后大家放弃用 GA4 做分析，转而回到手拉 Excel。</p>
+<p>GA4 的<a href="/posts/ga4-ecommerce-setup.html">自定义事件</a>一多，就会出现典型病症：事件列表长得看不到底，报表里的数据对不上业务认知，最后大家放弃用 GA4 做分析，转而回到手拉 Excel。</p>
 <p>根因通常是埋点设计阶段没有定结构。事件一旦上线就很难改（历史数据会断裂），所以这个决定值得花时间。</p>
 <h2>事件分成三类，不要平铺</h2>
 
 <table>
 <tr><th>类别</th><th>命名方式</th><th>示例</th><th>数量控制</th></tr>
-<tr><td>自动采集事件</td><td>GA4 内置</td><td>page_view、session_start</td><td>不干预</td></tr>
+<tr><td>自动采集事件</td><td>GA4 内置</td><td>page_view、session_start</td><td>不<a href="/posts/freelance-client-churn-early-warning.html">干预</a></td></tr>
 <tr><td>关键转化事件</td><td>业务动作命名</td><td>purchase、generate_lead、add_to_cart</td><td>不超过 12 个</td></tr>
 <tr><td>分析用标记</td><td>带参数前缀</td><td>ui_engagement、feature_flag_view</td><td>不限但需参数化</td></tr>
 </table>
@@ -348,7 +348,7 @@ img{max-width:100%;}
 <li><strong>参数名沿用业务语言</strong>：不要用 <code>prm_3</code> 这种命名，三个月后没人记得它是什么。</li>
 </ul>
 <h2>触发时机的关键判断</h2>
-<p>同一业务动作在不同页面触发，含义可能完全不同。典型的分歧点是「加入<a href="/posts/checkout-friction-reduction.html">购物车</a>」：在商品详情页点加入、在购物车页改数量、在结账页勾选，都叫加购但意义不同。正确做法是区分事件或者用参数标记触发位置。</p>
+<p>同一业务动作在不同页面触发，含义可能完全不同。典型的分歧点是「加入<a href="/posts/checkout-friction-reduction.html">购物车</a>」：在商品详情页点加入、在<a href="/posts/cart-abandonment-recovery.html">购物车</a>页改数量、在结账页勾选，都叫加购但意义不同。正确做法是区分事件或者用参数标记触发位置。</p>
 <p>另一个<a href="/posts/product-page-faq-block.html">高频问题</a>是「购买」到底在哪一步触发。触发过早会把弃单算成购买，触发过晚会因为页面跳转丢失事件。跨境场景还多一层：支付跳转第三方页面时，用户返回率本身就有损耗，需要在服务器端补一次校验。</p>
 <h2>实操补充：上线前的三张清单</h2>
 <ol>

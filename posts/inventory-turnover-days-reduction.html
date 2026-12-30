@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/inventory-turnover-days-reduction.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/inventory-turnover-days-reduction.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/landed-cost-model-dtc.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,8 +328,10 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/landed-cost-model-dtc.html">Read in English →</a></p>
 
-<p>周转天数从 60 降到 40，看起来只是库存少了三分之一，实际影响的是现金释放、采购节奏、缺货风险和团队考核——是一次牵动全链路的结构调整，而且副作用往往比收益先出现。</p>
+
+<p><a href="/posts/inventory-abc-analysis.html">周转天数</a>从 60 降到 40，看起来只是库存少了三分之一，实际影响的是现金释放、采购节奏、缺货风险和团队考核——是一次牵动全链路的结构调整，而且副作用往往比收益先出现。</p>
 <h2>先拆公式，再谈目标</h2>
 
 <table>
@@ -344,7 +347,7 @@ img{max-width:100%;}
 <ol>
 <li><strong>先处理 D 类（贡献 20% 销售额但占 50%+ 库存）</strong>：这是最大的现金黑洞。判断标准是近 90 天零出库或出库极少。处理方式是清仓、打包、折价清库存，甚至直接报废（要算清报废的税务与账务影响）。</li>
 <li><strong>再处理 C 类</strong>：有一定销量但被同款替代的新旧版本共存，这里要做的是 SKU 合并，减少重复占用。</li>
-<li><strong>A 类最后动</strong>：这些是你的利润来源，动它们意味着提高断货风险。要动也只调安全库存参数，而不是直接砍量。</li>
+<li><strong>A 类最后动</strong>：这些是你的利润来源，动它们意味着提高断货风险。要动也只调<a href="/posts/amazon-inventory-planning-2026.html">安全库存</a>参数，而不是直接砍量。</li>
 </ol>
 <p>这个顺序的逻辑是：先动不影响收入的，再动影响效率但影响可控的，最后才碰影响收入的。</p>
 <h2>压缩后必须盯的三个指标</h2>
@@ -357,7 +360,7 @@ img{max-width:100%;}
 <ol>
 <li><strong>先做可见性</strong>：把在库、在途、已下单三个池子的数据打通并做到 SKU 级准确，很多「周转天数虚高」其实是数据口径问题。</li>
 <li><strong>先清库存不动采购</strong>：第一轮只处理滞销现货，验证现金回收速度，风险最低。</li>
-<li><strong>再调安全库存</strong>：用实际需求波动数据重新计算安全库存，而不是沿用拍脑袋的倍数。</li>
+<li><strong>再调安全库存</strong>：用实际<a href="/posts/overseas-warehouse-replenishment-timing.html">需求波动</a>数据重新计算安全库存，而不是沿用拍脑袋的倍数。</li>
 <li><strong>最后改采购节奏</strong>：把大单拆小、缩短补货周期，但要同步确认供应商产能支持。</li>
 <li><strong>每一步留一个观察期</strong>：至少一个完整销售周期，看缺货率和加急成本再决定是否继续。</li>
 </ol>

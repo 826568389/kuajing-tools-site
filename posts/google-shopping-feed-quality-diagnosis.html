@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/google-shopping-feed-quality-diagnosis.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/google-shopping-feed-quality-diagnosis.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/competitive-price-monitoring-setup.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,9 +328,11 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/competitive-price-monitoring-setup.html">Read in English →</a></p>
 
-<p>很多卖家遇到 Shopping 广告被拒，第一反应是逐条修改商品，但改完发现下一个商品继续被拒。这说明问题不在单个商品，而在 feed 的生成逻辑或底层数据源。</p>
-<p>本文给出一个从拒审信息反推根因的诊断顺序，帮你避免陷入逐个商品修补的循环。</p>
+
+<p>很多卖家遇到 Shopping 广告被拒，第一反应是逐条修改商品，但改完发现下一个商品继续被拒。这说明问题不在单个商品，而在 <a href="/posts/google-merchant-center-2026.html">feed</a> 的生成逻辑或底层数据源。</p>
+<p>本文给出一个从拒审信息反推根因的<a href="/posts/funnel-analysis-misreading.html">诊断顺序</a>，帮你避免陷入逐个商品修补的循环。</p>
 <h2>先读懂拒审原因的分类</h2>
 
 <table>
@@ -355,7 +358,7 @@ img{max-width:100%;}
 <ul>
 <li><strong>价格竞争力</strong>：确保 feed 中的价格确实对标同款商品，差距超过 10% 就会明显失去展示份额。</li>
 <li><strong>标题关键词</strong>：商品标题要有用户会搜索的属性词，避免全是内部命名。</li>
-<li><strong>库存同步频率</strong>：超卖是比拒审更贵的错误，它直接带来退款、差评和账户健康问题。</li>
+<li><strong>库存同步频率</strong>：<a href="/posts/ecommerce-data-consistency-audit.html">超卖</a>是比拒审更贵的错误，它直接带来退款、差评和账户健康问题。</li>
 </ul>
 <h2>实操补充：建立 feed 质量的日常监控</h2>
 <ol>

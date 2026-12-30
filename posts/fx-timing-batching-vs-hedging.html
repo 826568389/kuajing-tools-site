@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/fx-timing-batching-vs-hedging.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/fx-timing-batching-vs-hedging.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/ddp-vs-dap-cost-comparison.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,8 +328,10 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/ddp-vs-dap-cost-comparison.html">Read in English →</a></p>
 
-<p><a href="/posts/currency-risk-hedging-small-seller.html">汇率</a>波动是一个零和的运气游戏，而大多数卖家在这个问题上做的是随机决策——需要用钱了就换，账户余额多了就换一次。把它当成一个可管理的小规模问题，能得到比追求「猜准汇率」更稳定的结果。</p>
+
+<p><a href="/posts/currency-risk-hedging-small-seller.html">汇率</a>波动是一个零和的运气游戏，而大多数卖家在这个问题上做的是随机决策——需要用钱了就换，账户余额多了就换一次。把它当成一个可管理的小规模问题，能得到比追求「猜准<a href="/posts/multi-currency-pricing-strategy.html">汇率</a>」更稳定的结果。</p>
 <h2>先接受一件事：你无法预测汇率</h2>
 <p>任何声称能预判汇率走势并据此择时的做法，在实操中都不可靠。可靠的做法是把汇率当成一笔需要管理的成本，把它压到尽可能低，而不是赌方向。</p>
 <h2>批量结汇：规模化本身就是收益</h2>
@@ -336,7 +339,7 @@ img{max-width:100%;}
 <table>
 <tr><th>操作方式</th><th>年化成本影响</th><th>原因</th></tr>
 <tr><td>分散多次小额结汇</td><td>基准</td><td>每笔都承担固定手续费与点差</td></tr>
-<tr><td>按周期批量结汇</td><td>通常可省 0.3%-0.8%</td><td>固定费用摊薄，点差议价能力提升</td></tr>
+<tr><td>按周期<a href="/posts/multi-currency-collection-settlement-chain.html">批量结汇</a></td><td>通常可省 0.3%-0.8%</td><td>固定费用摊薄，点差议价能力提升</td></tr>
 <tr><td>合并多渠道后结汇</td><td>额外节省</td><td>减少操作次数与资金分散</td></tr>
 </table>
 <p>点差这件事很值得说清楚。零售汇率的点差可能是 0.5% 到 1.5%，而专业账户在批量交易时能拿到 0.05% 到 0.2%。年出口额 300 万的店铺，仅从点差节省上就可能拿到 1 万以上的收益，这还没算减少的操作成本与资金占用。</p>
@@ -351,7 +354,7 @@ img{max-width:100%;}
 <p>锁定的适用场景有明确的判断标准：</p>
 <ul>
 <li><strong>有明确的大额付款义务</strong>：已知未来某天要支付一笔大额货款或税款，汇率波动直接影响利润。</li>
-<li><strong>报价已确定但采购未付款</strong>：报价有效期短而汇率波动大时，先锁定一部分。</li>
+<li><strong><a href="/posts/freelance-pricing-value-based-transition.html">报价</a>已确定但采购未付款</strong>：报价有效期短而汇率波动大时，先锁定一部分。</li>
 <li><strong>利润率很薄的生意</strong>：毛利率 10% 的业务，2% 的汇率波动就吃掉两成利润，必须锁定。</li>
 <li><strong>结算周期长的业务</strong>：收到货款到最终付款间隔超过 90 天，中间的不确定性需要管理。</li>
 </ul>

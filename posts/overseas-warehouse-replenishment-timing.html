@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/overseas-warehouse-replenishment-timing.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/overseas-warehouse-replenishment-timing.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/choosing-3pl-cross-border-fulfillment.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,6 +328,8 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/choosing-3pl-cross-border-fulfillment.html">Read in English →</a></p>
+
 
 <p>海外仓的核心矛盾是：货放错了地方是钱，放对了地方也是钱，而放错地方的代价滞后几周才显现。很多团队靠固定周期补货，比如「每周一次、每次两周用量」，在销量平稳时没问题，一旦有波动就会同时出现<a href="/posts/amazon-inventory-planning-2026.html">断货</a>和积压。</p>
 <h2>用实际消耗速度反推，而不是用日历</h2>
@@ -340,7 +343,7 @@ img{max-width:100%;}
 
 <table>
 <tr><th>波动来源</th><th>影响</th><th>应对方式</th></tr>
-<tr><td>需求波动</td><td>出库速度不稳</td><td>按实际销量计算波动幅度设定缓冲</td></tr>
+<tr><td><a href="/posts/inventory-abc-analysis.html">需求波动</a></td><td>出库速度不稳</td><td>按实际销量计算波动幅度设定缓冲</td></tr>
 <tr><td>补货周期波动</td><td>到货时间不可控</td><td>用历史准时交付率的偏差放大缓冲</td></tr>
 <tr><td>促销计划</td><td>短期需求脉冲</td><td>单独建促销库存，不混入常规<a href="/posts/overseas-warehouse-replenishment.html">安全库存</a></td></tr>
 <tr><td>季节趋势</td><td>基准速度本身在变</td><td>按周更新基准，不用季度均值</td></tr>
@@ -349,14 +352,14 @@ img{max-width:100%;}
 <p>多数团队的安全库存是一个固定倍数，比如「两周用量」。问题在于两周用量本身在变——旺季的两周用量远高于淡季。更合理的做法是用「需求波动 + 补货周期波动」两部分计算，前者用销量的标准差，后者用历史到货天数与承诺天数的偏差。</p>
 <h2>ABC 分级对应不同的补货方式</h2>
 <ul>
-<li><strong>A 类（贡献 70% 销售额）</strong>：高频小批量补货，甚至可以考虑空运补尾；要求供应商备现货；设专人盯。</li>
+<li><strong>A 类（贡献 70% 销售额）</strong>：高频<a href="/posts/moq-negotiation-small-batch.html">小批量</a>补货，甚至可以考虑空运补尾；要求供应商备现货；设专人盯。</li>
 <li><strong>B 类</strong>：常规周期补货 + 常规安全库存。</li>
 <li><strong>C 类（长尾）</strong>：低频大批量补货，或直接从国内直发，不要放海外仓占用仓位。</li>
 </ul>
 <p>C 类放海外仓是典型的资源错配——它们贡献低、动销慢，却占用最贵的库存位置。把 C 类移出海外仓，往往能直接释放三成的仓容和资金占用。</p>
 <h2>实操补充：三个必须监控的指标</h2>
 <ol>
-<li><strong>周转天数</strong>：按 ABC 分层看，整体均值会掩盖 A 类的缺货和 C 类的积压并存。</li>
+<li><strong><a href="/posts/inventory-turnover-days-reduction.html">周转天数</a></strong>：按 ABC 分层看，整体均值会掩盖 A 类的缺货和 C 类的积压并存。</li>
 <li><strong>缺货率</strong>：分 SKU 统计，并把「有库存但被平台售罄」与「真缺货」区分开，前者是数据同步问题。</li>
 <li><strong>在库金额分布</strong>：看钱的集中度。如果 70% 的库存资金压在 10% 的 SKU 上，这 10% 就是最需要审视的对象。</li>
 </ol>

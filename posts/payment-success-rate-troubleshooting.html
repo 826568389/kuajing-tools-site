@@ -15,6 +15,7 @@
 <link rel="alternate" type="application/rss+xml" title="ReviewKit RSS" href="/feed.xml">
 <link rel="canonical" href="https://kuajingtools.top/posts/payment-success-rate-troubleshooting.html">
 <link rel="alternate" hreflang="zh-CN" href="https://kuajingtools.top/posts/payment-success-rate-troubleshooting.html">
+<link rel="alternate" hreflang="en" href="https://kuajingtools.top/en/posts/prepaid-card-fraud-controls.html">
 <style>
 :root{
   --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
@@ -327,6 +328,8 @@ img{max-width:100%;}
   </div>
   <div class="article-layout">
     <article class="article-body" id="articleBody">
+<p style="margin:0 0 18px;font-size:13.5px;"><a href="/en/posts/prepaid-card-fraud-controls.html">Read in English →</a></p>
+
 
 <p>「支付成功率低」是一个几乎没有行动指向的描述。同样是失败，可能是发卡行拒绝、可能是 <a href="/posts/payment-gateway.html">3DS</a> 验证没通过、可能是风控拦截、也可能只是网络超时。不同的原因对应完全不同的解法，必须先分类。</p>
 <h2>三类失败的区分方法</h2>
@@ -341,7 +344,7 @@ img{max-width:100%;}
 <h2>按顺序排查的四步</h2>
 <ol>
 <li><strong>先按失败原因分组统计</strong>：不要看总体成功率，要看每类原因的占比。占比最高的那个才是本阶段该解决的问题。</li>
-<li><strong>再按金额区间看</strong>：很多支付失败集中在特定价格带，通常是高风险区间（触发风控）或者极低价带（防欺诈规则）。</li>
+<li><strong>再按金额区间看</strong>：很多支付失败集中在特<a href="/posts/pricing-strategy-review.html">定价</a>格带，通常是高风险区间（触发风控）或者极低价带（防欺诈规则）。</li>
 <li><strong>再按新老客户看</strong>：新客失败率天然更高（无历史信任），这属于正常范围还是可优化项要看具体值。</li>
 <li><strong>最后看设备与浏览器分布</strong>：某些浏览器或设备上成功率显著偏低，通常是兼容性问题或 3DS 弹窗被拦截。</li>
 </ol>
@@ -358,7 +361,7 @@ img{max-width:100%;}
 <li><strong>各渠道成功率与金额占比</strong>：某个渠道成功率低但金额占比高，说明它值得投入改造。</li>
 <li><strong>失败到重试的转化</strong>：用户第一次失败后重试并成功的比例，反映错误提示与引导的有效性。</li>
 <li><strong>重复扣款率</strong>：这是技术事故的直接指标，通常由幂等键缺失或超时重试策略不当造成。</li>
-<li><strong>退款率与拒付率</strong>：支付成功不等于收入落袋，这两项决定了净收入。</li>
+<li><strong>退款率与<a href="/posts/chargeback-dispute-evidence-strategy.html">拒付</a>率</strong>：支付成功不等于收入落袋，这两项决定了净收入。</li>
 </ol>
 <p>最后提醒：不要用「提高成功率」的名义放松风控。放掉一笔可疑交易，可能带来的是一整笔拒赔加上账户受限，得不偿失。健康的路径是增加合法付款方式覆盖，让愿意付款的买家有更顺的路，而不是给不该放行的交易开门。</p>
 
